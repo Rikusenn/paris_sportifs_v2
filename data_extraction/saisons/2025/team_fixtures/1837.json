@@ -1,0 +1,4145 @@
+{
+    "get": "fixtures",
+    "parameters": {
+        "team": "1837",
+        "season": "2025"
+    },
+    "errors": [],
+    "results": 59,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "fixture": {
+                "id": 1386553,
+                "referee": "J. Bell",
+                "timezone": "UTC",
+                "date": "2025-08-09T11:30:00+00:00",
+                "timestamp": 1754739000,
+                "periods": {
+                    "first": 1754739000,
+                    "second": 1754742600
+                },
+                "venue": {
+                    "id": 585,
+                    "name": "St. Mary's Stadium",
+                    "city": "Southampton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 1",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 41,
+                    "name": "Southampton",
+                    "logo": "https://media.api-sports.io/football/teams/41.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386564,
+                "referee": "J. Busby",
+                "timezone": "UTC",
+                "date": "2025-08-16T11:30:00+00:00",
+                "timestamp": 1755343800,
+                "periods": {
+                    "first": 1755343800,
+                    "second": 1755347400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 2",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386585,
+                "referee": "F. Hallam",
+                "timezone": "UTC",
+                "date": "2025-08-23T14:00:00+00:00",
+                "timestamp": 1755957600,
+                "periods": {
+                    "first": 1755957600,
+                    "second": 1755961200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 3",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386588,
+                "referee": "T. Kirk",
+                "timezone": "UTC",
+                "date": "2025-08-30T14:00:00+00:00",
+                "timestamp": 1756562400,
+                "periods": {
+                    "first": 1756562400,
+                    "second": 1756566000
+                },
+                "venue": {
+                    "id": 559,
+                    "name": "The Den",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 4",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 58,
+                    "name": "Millwall",
+                    "logo": "https://media.api-sports.io/football/teams/58.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386610,
+                "referee": "B. Speedie",
+                "timezone": "UTC",
+                "date": "2025-09-13T14:00:00+00:00",
+                "timestamp": 1757772000,
+                "periods": {
+                    "first": 1757772000,
+                    "second": 1757775600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 5",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 72,
+                    "name": "QPR",
+                    "logo": "https://media.api-sports.io/football/teams/72.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386617,
+                "referee": "David Webb, England",
+                "timezone": "UTC",
+                "date": "2025-09-20T14:00:00+00:00",
+                "timestamp": 1758376800,
+                "periods": {
+                    "first": 1758376800,
+                    "second": 1758380400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Carrow Road",
+                    "city": "Norwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 6",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 71,
+                    "name": "Norwich",
+                    "logo": "https://media.api-sports.io/football/teams/71.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386633,
+                "referee": "Tom Nield, England",
+                "timezone": "UTC",
+                "date": "2025-09-27T11:30:00+00:00",
+                "timestamp": 1758972600,
+                "periods": {
+                    "first": 1758972600,
+                    "second": 1758976200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 7",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 69,
+                    "name": "Derby",
+                    "logo": "https://media.api-sports.io/football/teams/69.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386635,
+                "referee": "Elliot Bell, England",
+                "timezone": "UTC",
+                "date": "2025-09-30T18:45:00+00:00",
+                "timestamp": 1759257900,
+                "periods": {
+                    "first": 1759257900,
+                    "second": 1759261500
+                },
+                "venue": {
+                    "id": null,
+                    "name": "King Power Stadium",
+                    "city": "Leicester"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 8",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 46,
+                    "name": "Leicester",
+                    "logo": "https://media.api-sports.io/football/teams/46.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386648,
+                "referee": "Robert Madley, England",
+                "timezone": "UTC",
+                "date": "2025-10-03T19:00:00+00:00",
+                "timestamp": 1759518000,
+                "periods": {
+                    "first": 1759518000,
+                    "second": 1759521600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 9",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386663,
+                "referee": "Thomas Bramall, England",
+                "timezone": "UTC",
+                "date": "2025-10-18T14:00:00+00:00",
+                "timestamp": 1760796000,
+                "periods": {
+                    "first": 1760796000,
+                    "second": 1760799600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Bet365 Stadium",
+                    "city": "Stoke on Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 10",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 75,
+                    "name": "Stoke City",
+                    "logo": "https://media.api-sports.io/football/teams/75.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386682,
+                "referee": "Elliot Bell, England",
+                "timezone": "UTC",
+                "date": "2025-10-22T18:45:00+00:00",
+                "timestamp": 1761158700,
+                "periods": {
+                    "first": 1761158700,
+                    "second": 1761162300
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 11",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1338,
+                    "name": "Oxford United",
+                    "logo": "https://media.api-sports.io/football/teams/1338.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386689,
+                "referee": "Stephen Martin, England",
+                "timezone": "UTC",
+                "date": "2025-10-25T14:00:00+00:00",
+                "timestamp": 1761400800,
+                "periods": {
+                    "first": 1761400800,
+                    "second": 1761404400
+                },
+                "venue": {
+                    "id": 558,
+                    "name": "Riverside Stadium",
+                    "city": "Middlesbrough"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 12",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 70,
+                    "name": "Middlesbrough",
+                    "logo": "https://media.api-sports.io/football/teams/70.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386706,
+                "referee": "Anthony Backhouse, England",
+                "timezone": "UTC",
+                "date": "2025-10-31T20:00:00+00:00",
+                "timestamp": 1761940800,
+                "periods": {
+                    "first": 1761940800,
+                    "second": 1761944400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 13",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1346,
+                    "name": "Coventry",
+                    "logo": "https://media.api-sports.io/football/teams/1346.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386717,
+                "referee": "Robert Madley, England",
+                "timezone": "UTC",
+                "date": "2025-11-05T20:00:00+00:00",
+                "timestamp": 1762372800,
+                "periods": {
+                    "first": 1762372800,
+                    "second": 1762376400
+                },
+                "venue": {
+                    "id": 573,
+                    "name": "Fratton Park",
+                    "city": "Portsmouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 3
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 14",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1355,
+                    "name": "Portsmouth",
+                    "logo": "https://media.api-sports.io/football/teams/1355.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386722,
+                "referee": "Leigh Doughty, England",
+                "timezone": "UTC",
+                "date": "2025-11-08T15:00:00+00:00",
+                "timestamp": 1762614000,
+                "periods": {
+                    "first": 1762614000,
+                    "second": 1762617600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 15",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1335,
+                    "name": "Charlton",
+                    "logo": "https://media.api-sports.io/football/teams/1335.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386731,
+                "referee": "Dean Whitestone, England",
+                "timezone": "UTC",
+                "date": "2025-11-22T15:00:00+00:00",
+                "timestamp": 1763823600,
+                "periods": {
+                    "first": 1763823600,
+                    "second": 1763827200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Portman Road",
+                    "city": "Ipswich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 16",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 57,
+                    "name": "Ipswich",
+                    "logo": "https://media.api-sports.io/football/teams/57.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386753,
+                "referee": "Ruebyn Ricardo, England",
+                "timezone": "UTC",
+                "date": "2025-11-26T19:45:00+00:00",
+                "timestamp": 1764186300,
+                "periods": {
+                    "first": 1764186300,
+                    "second": 1764189900
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 56,
+                    "name": "Bristol City",
+                    "logo": "https://media.api-sports.io/football/teams/56.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386758,
+                "referee": "Tom Reeves, England",
+                "timezone": "UTC",
+                "date": "2025-11-29T15:00:00+00:00",
+                "timestamp": 1764428400,
+                "periods": {
+                    "first": 1764428400,
+                    "second": 1764432000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 18",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 67,
+                    "name": "Blackburn",
+                    "logo": "https://media.api-sports.io/football/teams/67.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386777,
+                "referee": "Lewis Smith, England",
+                "timezone": "UTC",
+                "date": "2025-12-06T15:00:00+00:00",
+                "timestamp": 1765033200,
+                "periods": {
+                    "first": 1765033200,
+                    "second": 1765036800
+                },
+                "venue": {
+                    "id": 574,
+                    "name": "Deepdale",
+                    "city": "Preston"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 19",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 59,
+                    "name": "Preston",
+                    "logo": "https://media.api-sports.io/football/teams/59.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386788,
+                "referee": "Andrew Kitchen, England",
+                "timezone": "UTC",
+                "date": "2025-12-10T20:00:00+00:00",
+                "timestamp": 1765396800,
+                "periods": {
+                    "first": 1765396800,
+                    "second": 1765400400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "MKM Stadium",
+                    "city": "Hull"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 20",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 64,
+                    "name": "Hull City",
+                    "logo": "https://media.api-sports.io/football/teams/64.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386798,
+                "referee": "Jacob Miles, England",
+                "timezone": "UTC",
+                "date": "2025-12-13T15:00:00+00:00",
+                "timestamp": 1765638000,
+                "periods": {
+                    "first": 1765638000,
+                    "second": 1765641600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 10
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 21",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 38,
+                    "name": "Watford",
+                    "logo": "https://media.api-sports.io/football/teams/38.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386803,
+                "referee": "Oliver Langford, England",
+                "timezone": "UTC",
+                "date": "2025-12-19T20:00:00+00:00",
+                "timestamp": 1766174400,
+                "periods": {
+                    "first": 1766174400,
+                    "second": 1766178000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Swansea.com Stadium",
+                    "city": "Swansea"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 22",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 76,
+                    "name": "Swansea",
+                    "logo": "https://media.api-sports.io/football/teams/76.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386818,
+                "referee": "Andrew Kitchen, England",
+                "timezone": "UTC",
+                "date": "2025-12-26T17:30:00+00:00",
+                "timestamp": 1766770200,
+                "periods": {
+                    "first": 1766770200,
+                    "second": 1766773800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 23",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 62,
+                    "name": "Sheffield Utd",
+                    "logo": "https://media.api-sports.io/football/teams/62.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 5,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "fulltime": {
+                    "home": 5,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386835,
+                "referee": "Ruebyn Ricardo, England",
+                "timezone": "UTC",
+                "date": "2025-12-29T19:45:00+00:00",
+                "timestamp": 1767037500,
+                "periods": {
+                    "first": 1767037500,
+                    "second": 1767041100
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 24",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 59,
+                    "name": "Preston",
+                    "logo": "https://media.api-sports.io/football/teams/59.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386845,
+                "referee": "Thomas Kirk, England",
+                "timezone": "UTC",
+                "date": "2026-01-01T12:30:00+00:00",
+                "timestamp": 1767270600,
+                "periods": {
+                    "first": 1767270600,
+                    "second": 1767274200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Ewood Park",
+                    "city": "Blackburn"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 25",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 67,
+                    "name": "Blackburn",
+                    "logo": "https://media.api-sports.io/football/teams/67.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386851,
+                "referee": "Matthew Corlett, England",
+                "timezone": "UTC",
+                "date": "2026-01-04T15:00:00+00:00",
+                "timestamp": 1767538800,
+                "periods": {
+                    "first": 1767538800,
+                    "second": 1767542400
+                },
+                "venue": {
+                    "id": 527,
+                    "name": "Pride Park",
+                    "city": "Derby"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 26",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 69,
+                    "name": "Derby",
+                    "logo": "https://media.api-sports.io/football/teams/69.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386864,
+                "referee": "Will Finnie, England",
+                "timezone": "UTC",
+                "date": "2026-01-17T15:00:00+00:00",
+                "timestamp": 1768662000,
+                "periods": {
+                    "first": 1768662000,
+                    "second": 1768665600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 27",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 71,
+                    "name": "Norwich",
+                    "logo": "https://media.api-sports.io/football/teams/71.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386881,
+                "referee": "Matt Donohue, England",
+                "timezone": "UTC",
+                "date": "2026-01-20T20:00:00+00:00",
+                "timestamp": 1768939200,
+                "periods": {
+                    "first": 1768939200,
+                    "second": 1768942800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 28",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 46,
+                    "name": "Leicester",
+                    "logo": "https://media.api-sports.io/football/teams/46.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386888,
+                "referee": "O. Langford",
+                "timezone": "UTC",
+                "date": "2026-01-24T15:00:00+00:00",
+                "timestamp": 1769266800,
+                "periods": {
+                    "first": 1769266800,
+                    "second": 1769270400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Loftus Road",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 29",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 72,
+                    "name": "QPR",
+                    "logo": "https://media.api-sports.io/football/teams/72.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386910,
+                "referee": "D. Webb",
+                "timezone": "UTC",
+                "date": "2026-01-31T12:30:00+00:00",
+                "timestamp": 1769862600,
+                "periods": {
+                    "first": 1769862600,
+                    "second": 1769866200
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 30",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386917,
+                "referee": "T. Robinson",
+                "timezone": "UTC",
+                "date": "2026-02-07T15:01:00+00:00",
+                "timestamp": 1770476460,
+                "periods": {
+                    "first": 1770476460,
+                    "second": 1770480060
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 31",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 58,
+                    "name": "Millwall",
+                    "logo": "https://media.api-sports.io/football/teams/58.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386924,
+                "referee": "R. Ricardo",
+                "timezone": "UTC",
+                "date": "2026-02-17T19:45:00+00:00",
+                "timestamp": 1771357500,
+                "periods": {
+                    "first": 1771357500,
+                    "second": 1771361100
+                },
+                "venue": {
+                    "id": 20106,
+                    "name": "Ashton Gate Stadium",
+                    "city": "Bristol"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 32",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 56,
+                    "name": "Bristol City",
+                    "logo": "https://media.api-sports.io/football/teams/56.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386943,
+                "referee": "L. Doughty",
+                "timezone": "UTC",
+                "date": "2026-02-21T15:00:00+00:00",
+                "timestamp": 1771686000,
+                "periods": {
+                    "first": 1771686000,
+                    "second": 1771689600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 33",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 57,
+                    "name": "Ipswich",
+                    "logo": "https://media.api-sports.io/football/teams/57.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 5,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 5,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386948,
+                "referee": "T. Reeves",
+                "timezone": "UTC",
+                "date": "2026-02-24T19:45:00+00:00",
+                "timestamp": 1771962300,
+                "periods": {
+                    "first": 1771962300,
+                    "second": 1771965900
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 34",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1355,
+                    "name": "Portsmouth",
+                    "logo": "https://media.api-sports.io/football/teams/1355.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386969,
+                "referee": "F. Hallam",
+                "timezone": "UTC",
+                "date": "2026-02-28T15:00:00+00:00",
+                "timestamp": 1772290800,
+                "periods": {
+                    "first": 1772290800,
+                    "second": 1772294400
+                },
+                "venue": {
+                    "id": 518,
+                    "name": "The Valley",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 35",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1335,
+                    "name": "Charlton",
+                    "logo": "https://media.api-sports.io/football/teams/1335.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386977,
+                "referee": "A. Herczeg",
+                "timezone": "UTC",
+                "date": "2026-03-17T19:45:00+00:00",
+                "timestamp": 1773776700,
+                "periods": {
+                    "first": 1773776700,
+                    "second": 1773780300
+                },
+                "venue": {
+                    "id": 596,
+                    "name": "Vicarage Road",
+                    "city": "Watford"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 36",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 38,
+                    "name": "Watford",
+                    "logo": "https://media.api-sports.io/football/teams/38.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386986,
+                "referee": "S. Martin",
+                "timezone": "UTC",
+                "date": "2026-03-10T19:45:00+00:00",
+                "timestamp": 1773171900,
+                "periods": {
+                    "first": 1773171900,
+                    "second": 1773175500
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 37",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 64,
+                    "name": "Hull City",
+                    "logo": "https://media.api-sports.io/football/teams/64.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1386996,
+                "referee": "T. Nield",
+                "timezone": "UTC",
+                "date": "2026-03-13T20:00:00+00:00",
+                "timestamp": 1773432000,
+                "periods": {
+                    "first": 1773432000,
+                    "second": 1773435600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 38",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 76,
+                    "name": "Swansea",
+                    "logo": "https://media.api-sports.io/football/teams/76.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387016,
+                "referee": "S. Allison",
+                "timezone": "UTC",
+                "date": "2026-03-21T15:00:00+00:00",
+                "timestamp": 1774105200,
+                "periods": {
+                    "first": 1774105200,
+                    "second": 1774108800
+                },
+                "venue": {
+                    "id": 581,
+                    "name": "Bramall Lane",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 39",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 62,
+                    "name": "Sheffield Utd",
+                    "logo": "https://media.api-sports.io/football/teams/62.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387027,
+                "referee": "R. Madley",
+                "timezone": "UTC",
+                "date": "2026-04-03T14:00:00+00:00",
+                "timestamp": 1775224800,
+                "periods": {
+                    "first": 1775224800,
+                    "second": 1775228400
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 40",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387037,
+                "referee": "G. Ward",
+                "timezone": "UTC",
+                "date": "2026-04-07T19:00:00+00:00",
+                "timestamp": 1775588400,
+                "periods": {
+                    "first": 1775588400,
+                    "second": 1775592000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 41",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 41,
+                    "name": "Southampton",
+                    "logo": "https://media.api-sports.io/football/teams/41.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 5
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 5
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387044,
+                "referee": "D. Webb",
+                "timezone": "UTC",
+                "date": "2026-04-12T11:00:00+00:00",
+                "timestamp": 1775991600,
+                "periods": {
+                    "first": 1775991600,
+                    "second": 1775995200
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 42",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387062,
+                "referee": "A. Herczeg",
+                "timezone": "UTC",
+                "date": "2026-04-18T14:00:00+00:00",
+                "timestamp": 1776520800,
+                "periods": {
+                    "first": 1776520800,
+                    "second": 1776524400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 43",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 75,
+                    "name": "Stoke City",
+                    "logo": "https://media.api-sports.io/football/teams/75.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387068,
+                "referee": "M. Donohue",
+                "timezone": "UTC",
+                "date": "2026-04-21T18:45:00+00:00",
+                "timestamp": 1776797100,
+                "periods": {
+                    "first": 1776797100,
+                    "second": 1776800700
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Kassam Stadium",
+                    "city": "Oxford"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 44",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1338,
+                    "name": "Oxford United",
+                    "logo": "https://media.api-sports.io/football/teams/1338.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387083,
+                "referee": "S. Allison",
+                "timezone": "UTC",
+                "date": "2026-04-26T11:00:00+00:00",
+                "timestamp": 1777201200,
+                "periods": {
+                    "first": 1777201200,
+                    "second": 1777204800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Coventry Building Society Arena",
+                    "city": "Coventry"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 45",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1346,
+                    "name": "Coventry",
+                    "logo": "https://media.api-sports.io/football/teams/1346.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387098,
+                "referee": "O. Langford",
+                "timezone": "UTC",
+                "date": "2026-05-02T11:30:00+00:00",
+                "timestamp": 1777721400,
+                "periods": {
+                    "first": 1777721400,
+                    "second": 1777725000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 46",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 70,
+                    "name": "Middlesbrough",
+                    "logo": "https://media.api-sports.io/football/teams/70.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1390389,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-07-11T09:30:00+00:00",
+                "timestamp": 1752226200,
+                "periods": {
+                    "first": 1752226200,
+                    "second": 1752229800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Marvel Stadium",
+                    "city": "Melbourne"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 1
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2025,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 944,
+                    "name": "Melbourne Victory",
+                    "logo": "https://media.api-sports.io/football/teams/944.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1390474,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-07-15T09:30:00+00:00",
+                "timestamp": 1752571800,
+                "periods": {
+                    "first": 1752571800,
+                    "second": 1752575400
+                },
+                "venue": {
+                    "id": 20808,
+                    "name": "Allianz Stadium",
+                    "city": "Sydney"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 2
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2025,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 943,
+                    "name": "Sydney",
+                    "logo": "https://media.api-sports.io/football/teams/943.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1390525,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-07-19T05:00:00+00:00",
+                "timestamp": 1752901200,
+                "periods": {
+                    "first": 1752901200,
+                    "second": 1752904800
+                },
+                "venue": {
+                    "id": 130,
+                    "name": "Sky Stadium",
+                    "city": "Wellington"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2025,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 942,
+                    "name": "Wellington Phoenix",
+                    "logo": "https://media.api-sports.io/football/teams/942.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1393290,
+                "referee": "Josh Smith, England",
+                "timezone": "UTC",
+                "date": "2025-08-12T18:45:00+00:00",
+                "timestamp": 1755024300,
+                "periods": {
+                    "first": 1755024300,
+                    "second": 1755027900
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 64,
+                    "name": "Hull City",
+                    "logo": "https://media.api-sports.io/football/teams/64.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": 5,
+                    "away": 3
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1436275,
+                "referee": "Adam Herczeg, England",
+                "timezone": "UTC",
+                "date": "2025-08-26T18:45:00+00:00",
+                "timestamp": 1756233900,
+                "periods": {
+                    "first": 1756233900,
+                    "second": 1756237500
+                },
+                "venue": {
+                    "id": 574,
+                    "name": "Deepdale",
+                    "city": "Preston"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 59,
+                    "name": "Preston",
+                    "logo": "https://media.api-sports.io/football/teams/59.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1457275,
+                "referee": "Simon Mather, England",
+                "timezone": "UTC",
+                "date": "2025-09-23T18:45:00+00:00",
+                "timestamp": 1758653100,
+                "periods": {
+                    "first": 1758653100,
+                    "second": 1758656700
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 53,
+                    "name": "Reading",
+                    "logo": "https://media.api-sports.io/football/teams/53.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1479616,
+                "referee": "Gavin Ward, England",
+                "timezone": "UTC",
+                "date": "2025-10-28T20:00:00+00:00",
+                "timestamp": 1761681600,
+                "periods": {
+                    "first": 1761681600,
+                    "second": 1761685200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "4th Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 43,
+                    "name": "Cardiff",
+                    "logo": "https://media.api-sports.io/football/teams/43.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1490821,
+                "referee": "P. Tierney",
+                "timezone": "UTC",
+                "date": "2026-01-09T19:30:00+00:00",
+                "timestamp": 1767987000,
+                "periods": {
+                    "first": 1767987000,
+                    "second": 1767990600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Round of 64",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 65,
+                    "name": "Nottingham Forest",
+                    "logo": "https://media.api-sports.io/football/teams/65.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": 4,
+                    "away": 3
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1506265,
+                "referee": "B. Speedie",
+                "timezone": "UTC",
+                "date": "2026-02-13T19:45:00+00:00",
+                "timestamp": 1771011900,
+                "periods": {
+                    "first": 1771011900,
+                    "second": 1771015500
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Round of 32",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 57,
+                    "name": "Ipswich",
+                    "logo": "https://media.api-sports.io/football/teams/57.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1523416,
+                "referee": "P. Bankes",
+                "timezone": "UTC",
+                "date": "2026-03-07T17:45:00+00:00",
+                "timestamp": 1772905500,
+                "periods": {
+                    "first": 1772905500,
+                    "second": 1772909100
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrexham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Round of 16",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 49,
+                    "name": "Chelsea",
+                    "logo": "https://media.api-sports.io/football/teams/49.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1589331,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-07-25T23:30:00+00:00",
+                "timestamp": 1785022200,
+                "periods": {
+                    "first": 1785022200,
+                    "second": 1785025800
+                },
+                "venue": {
+                    "id": 0,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 1022,
+                "name": "Premier League - Summer Series",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/1022.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 1",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 63,
+                    "name": "Leeds",
+                    "logo": "https://media.api-sports.io/football/teams/63.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1589333,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-07-29T23:30:00+00:00",
+                "timestamp": 1785367800,
+                "periods": {
+                    "first": 1785367800,
+                    "second": 1785371400
+                },
+                "venue": {
+                    "id": 0,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 3
+                }
+            },
+            "league": {
+                "id": 1022,
+                "name": "Premier League - Summer Series",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/1022.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 2",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 40,
+                    "name": "Liverpool",
+                    "logo": "https://media.api-sports.io/football/teams/40.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1589336,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2026-08-02T16:00:00+00:00",
+                "timestamp": 1785686400,
+                "periods": {
+                    "first": 1785686400,
+                    "second": 1785690000
+                },
+                "venue": {
+                    "id": 0,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 1022,
+                "name": "Premier League - Summer Series",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/1022.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 3",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 746,
+                    "name": "Sunderland",
+                    "logo": "https://media.api-sports.io/football/teams/746.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        }
+    ]
+}

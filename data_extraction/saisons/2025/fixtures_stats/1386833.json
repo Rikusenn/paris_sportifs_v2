@@ -1,0 +1,176 @@
+{
+    "get": "fixtures/statistics",
+    "parameters": {
+        "fixture": "1386833"
+    },
+    "errors": [],
+    "results": 2,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "team": {
+                "id": 58,
+                "name": "Millwall",
+                "logo": "https://media.api-sports.io/football/teams/58.png"
+            },
+            "statistics": [
+                {
+                    "type": "Shots on Goal",
+                    "value": 2
+                },
+                {
+                    "type": "Shots off Goal",
+                    "value": 2
+                },
+                {
+                    "type": "Total Shots",
+                    "value": 8
+                },
+                {
+                    "type": "Blocked Shots",
+                    "value": 4
+                },
+                {
+                    "type": "Shots insidebox",
+                    "value": 5
+                },
+                {
+                    "type": "Shots outsidebox",
+                    "value": 3
+                },
+                {
+                    "type": "Fouls",
+                    "value": 15
+                },
+                {
+                    "type": "Corner Kicks",
+                    "value": 1
+                },
+                {
+                    "type": "Offsides",
+                    "value": 0
+                },
+                {
+                    "type": "Ball Possession",
+                    "value": "42%"
+                },
+                {
+                    "type": "Yellow Cards",
+                    "value": 4
+                },
+                {
+                    "type": "Red Cards",
+                    "value": null
+                },
+                {
+                    "type": "Goalkeeper Saves",
+                    "value": 2
+                },
+                {
+                    "type": "Total passes",
+                    "value": 346
+                },
+                {
+                    "type": "Passes accurate",
+                    "value": 242
+                },
+                {
+                    "type": "Passes %",
+                    "value": "70%"
+                },
+                {
+                    "type": "expected_goals",
+                    "value": "0.63"
+                },
+                {
+                    "type": "goals_prevented",
+                    "value": "-0.67"
+                }
+            ]
+        },
+        {
+            "team": {
+                "id": 56,
+                "name": "Bristol City",
+                "logo": "https://media.api-sports.io/football/teams/56.png"
+            },
+            "statistics": [
+                {
+                    "type": "Shots on Goal",
+                    "value": 3
+                },
+                {
+                    "type": "Shots off Goal",
+                    "value": 5
+                },
+                {
+                    "type": "Total Shots",
+                    "value": 16
+                },
+                {
+                    "type": "Blocked Shots",
+                    "value": 8
+                },
+                {
+                    "type": "Shots insidebox",
+                    "value": 10
+                },
+                {
+                    "type": "Shots outsidebox",
+                    "value": 6
+                },
+                {
+                    "type": "Fouls",
+                    "value": 8
+                },
+                {
+                    "type": "Corner Kicks",
+                    "value": 8
+                },
+                {
+                    "type": "Offsides",
+                    "value": 3
+                },
+                {
+                    "type": "Ball Possession",
+                    "value": "58%"
+                },
+                {
+                    "type": "Yellow Cards",
+                    "value": 1
+                },
+                {
+                    "type": "Red Cards",
+                    "value": null
+                },
+                {
+                    "type": "Goalkeeper Saves",
+                    "value": 0
+                },
+                {
+                    "type": "Total passes",
+                    "value": 463
+                },
+                {
+                    "type": "Passes accurate",
+                    "value": 367
+                },
+                {
+                    "type": "Passes %",
+                    "value": "79%"
+                },
+                {
+                    "type": "expected_goals",
+                    "value": "0.96"
+                },
+                {
+                    "type": "goals_prevented",
+                    "value": "-0.67"
+                }
+            ]
+        }
+    ]
+}

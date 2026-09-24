@@ -1,0 +1,160 @@
+{
+    "get": "fixtures/statistics",
+    "parameters": {
+        "fixture": "595696"
+    },
+    "errors": [],
+    "results": 2,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "team": {
+                "id": 61,
+                "name": "Wigan",
+                "logo": "https://media.api-sports.io/football/teams/61.png"
+            },
+            "statistics": [
+                {
+                    "type": "Shots on Goal",
+                    "value": 3
+                },
+                {
+                    "type": "Shots off Goal",
+                    "value": 7
+                },
+                {
+                    "type": "Total Shots",
+                    "value": 12
+                },
+                {
+                    "type": "Blocked Shots",
+                    "value": 2
+                },
+                {
+                    "type": "Shots insidebox",
+                    "value": 10
+                },
+                {
+                    "type": "Shots outsidebox",
+                    "value": 2
+                },
+                {
+                    "type": "Fouls",
+                    "value": 17
+                },
+                {
+                    "type": "Corner Kicks",
+                    "value": 11
+                },
+                {
+                    "type": "Offsides",
+                    "value": 2
+                },
+                {
+                    "type": "Ball Possession",
+                    "value": "48%"
+                },
+                {
+                    "type": "Yellow Cards",
+                    "value": 0
+                },
+                {
+                    "type": "Red Cards",
+                    "value": 1
+                },
+                {
+                    "type": "Goalkeeper Saves",
+                    "value": 1
+                },
+                {
+                    "type": "Total passes",
+                    "value": 354
+                },
+                {
+                    "type": "Passes accurate",
+                    "value": 279
+                },
+                {
+                    "type": "Passes %",
+                    "value": "79%"
+                }
+            ]
+        },
+        {
+            "team": {
+                "id": 1353,
+                "name": "Swindon Town",
+                "logo": "https://media.api-sports.io/football/teams/1353.png"
+            },
+            "statistics": [
+                {
+                    "type": "Shots on Goal",
+                    "value": 5
+                },
+                {
+                    "type": "Shots off Goal",
+                    "value": 4
+                },
+                {
+                    "type": "Total Shots",
+                    "value": 17
+                },
+                {
+                    "type": "Blocked Shots",
+                    "value": 8
+                },
+                {
+                    "type": "Shots insidebox",
+                    "value": 9
+                },
+                {
+                    "type": "Shots outsidebox",
+                    "value": 8
+                },
+                {
+                    "type": "Fouls",
+                    "value": 4
+                },
+                {
+                    "type": "Corner Kicks",
+                    "value": 1
+                },
+                {
+                    "type": "Offsides",
+                    "value": 1
+                },
+                {
+                    "type": "Ball Possession",
+                    "value": "52%"
+                },
+                {
+                    "type": "Yellow Cards",
+                    "value": 1
+                },
+                {
+                    "type": "Red Cards",
+                    "value": 0
+                },
+                {
+                    "type": "Goalkeeper Saves",
+                    "value": 0
+                },
+                {
+                    "type": "Total passes",
+                    "value": 367
+                },
+                {
+                    "type": "Passes accurate",
+                    "value": 286
+                },
+                {
+                    "type": "Passes %",
+                    "value": "78%"
+                }
+            ]
+        }
+    ]
+}

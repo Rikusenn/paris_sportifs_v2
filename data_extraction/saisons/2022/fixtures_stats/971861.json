@@ -1,0 +1,160 @@
+{
+    "get": "fixtures/statistics",
+    "parameters": {
+        "fixture": "971861"
+    },
+    "errors": [],
+    "results": 2,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "team": {
+                "id": 57,
+                "name": "Ipswich",
+                "logo": "https://media.api-sports.io/football/teams/57.png"
+            },
+            "statistics": [
+                {
+                    "type": "Shots on Goal",
+                    "value": 10
+                },
+                {
+                    "type": "Shots off Goal",
+                    "value": 10
+                },
+                {
+                    "type": "Total Shots",
+                    "value": 26
+                },
+                {
+                    "type": "Blocked Shots",
+                    "value": 6
+                },
+                {
+                    "type": "Shots insidebox",
+                    "value": 16
+                },
+                {
+                    "type": "Shots outsidebox",
+                    "value": 10
+                },
+                {
+                    "type": "Fouls",
+                    "value": 11
+                },
+                {
+                    "type": "Corner Kicks",
+                    "value": 8
+                },
+                {
+                    "type": "Offsides",
+                    "value": 0
+                },
+                {
+                    "type": "Ball Possession",
+                    "value": "76%"
+                },
+                {
+                    "type": "Yellow Cards",
+                    "value": 3
+                },
+                {
+                    "type": "Red Cards",
+                    "value": null
+                },
+                {
+                    "type": "Goalkeeper Saves",
+                    "value": 1
+                },
+                {
+                    "type": "Total passes",
+                    "value": 597
+                },
+                {
+                    "type": "Passes accurate",
+                    "value": 512
+                },
+                {
+                    "type": "Passes %",
+                    "value": "86%"
+                }
+            ]
+        },
+        {
+            "team": {
+                "id": 7706,
+                "name": "Buxton",
+                "logo": "https://media.api-sports.io/football/teams/7706.png"
+            },
+            "statistics": [
+                {
+                    "type": "Shots on Goal",
+                    "value": 1
+                },
+                {
+                    "type": "Shots off Goal",
+                    "value": 2
+                },
+                {
+                    "type": "Total Shots",
+                    "value": 6
+                },
+                {
+                    "type": "Blocked Shots",
+                    "value": 3
+                },
+                {
+                    "type": "Shots insidebox",
+                    "value": 4
+                },
+                {
+                    "type": "Shots outsidebox",
+                    "value": 2
+                },
+                {
+                    "type": "Fouls",
+                    "value": 7
+                },
+                {
+                    "type": "Corner Kicks",
+                    "value": 1
+                },
+                {
+                    "type": "Offsides",
+                    "value": 1
+                },
+                {
+                    "type": "Ball Possession",
+                    "value": "24%"
+                },
+                {
+                    "type": "Yellow Cards",
+                    "value": 2
+                },
+                {
+                    "type": "Red Cards",
+                    "value": null
+                },
+                {
+                    "type": "Goalkeeper Saves",
+                    "value": 6
+                },
+                {
+                    "type": "Total passes",
+                    "value": 201
+                },
+                {
+                    "type": "Passes accurate",
+                    "value": 105
+                },
+                {
+                    "type": "Passes %",
+                    "value": "52%"
+                }
+            ]
+        }
+    ]
+}

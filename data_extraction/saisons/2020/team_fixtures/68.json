@@ -1,0 +1,3725 @@
+{
+    "get": "fixtures",
+    "parameters": {
+        "team": "68",
+        "season": "2020"
+    },
+    "errors": [],
+    "results": 53,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "fixture": {
+                "id": 591741,
+                "referee": "M. Coy",
+                "timezone": "UTC",
+                "date": "2020-09-05T14:00:00+00:00",
+                "timestamp": 1599314400,
+                "periods": {
+                    "first": 1599314400,
+                    "second": 1599318000
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1343,
+                    "name": "Bradford",
+                    "logo": "https://media.api-sports.io/football/teams/1343.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 592596,
+                "referee": "A. Backhouse",
+                "timezone": "UTC",
+                "date": "2020-09-08T18:00:00+00:00",
+                "timestamp": 1599588000,
+                "periods": {
+                    "first": 1599588000,
+                    "second": 1599591600
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Group Stage - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1363,
+                    "name": "Crewe",
+                    "logo": "https://media.api-sports.io/football/teams/1363.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 592606,
+                "referee": "R. Joyce",
+                "timezone": "UTC",
+                "date": "2020-10-06T16:30:00+00:00",
+                "timestamp": 1602001800,
+                "periods": {
+                    "first": 1602001800,
+                    "second": 1602005400
+                },
+                "venue": {
+                    "id": 583,
+                    "name": "Montgomery Waters Meadow",
+                    "city": "Shrewsbury, Shropshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Group Stage - 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1352,
+                    "name": "Shrewsbury",
+                    "logo": "https://media.api-sports.io/football/teams/1352.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 592639,
+                "referee": "O. Yates",
+                "timezone": "UTC",
+                "date": "2020-11-17T19:00:00+00:00",
+                "timestamp": 1605639600,
+                "periods": {
+                    "first": 1605639600,
+                    "second": 1605643200
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Group Stage - 10",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 7199,
+                    "name": "Newcastle United U21",
+                    "logo": "https://media.api-sports.io/football/teams/7199.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 593809,
+                "referee": "S. Stockbridge",
+                "timezone": "UTC",
+                "date": "2020-09-12T14:00:00+00:00",
+                "timestamp": 1599919200,
+                "periods": {
+                    "first": 1599919200,
+                    "second": 1599922800
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 1",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1378,
+                    "name": "Forest Green",
+                    "logo": "https://media.api-sports.io/football/teams/1378.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 593821,
+                "referee": "J. Oldham",
+                "timezone": "UTC",
+                "date": "2020-09-19T14:00:00+00:00",
+                "timestamp": 1600524000,
+                "periods": {
+                    "first": 1600524000,
+                    "second": 1600527600
+                },
+                "venue": {
+                    "id": 522,
+                    "name": "JobServe Community Stadium",
+                    "city": "Colchester, Essex"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 2",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1361,
+                    "name": "Colchester",
+                    "logo": "https://media.api-sports.io/football/teams/1361.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 593833,
+                "referee": "C. Sarginson",
+                "timezone": "UTC",
+                "date": "2020-09-26T14:00:00+00:00",
+                "timestamp": 1601128800,
+                "periods": {
+                    "first": 1601128800,
+                    "second": 1601132400
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 3",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1367,
+                    "name": "Newport County",
+                    "logo": "https://media.api-sports.io/football/teams/1367.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 593850,
+                "referee": "B. Speedie",
+                "timezone": "UTC",
+                "date": "2020-10-03T14:00:00+00:00",
+                "timestamp": 1601733600,
+                "periods": {
+                    "first": 1601733600,
+                    "second": 1601737200
+                },
+                "venue": {
+                    "id": 528,
+                    "name": "The Keepmoat Stadium",
+                    "city": "Doncaster, South Yorkshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 4",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1842,
+                    "name": "Harrogate Town",
+                    "logo": "https://media.api-sports.io/football/teams/1842.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 593857,
+                "referee": "S. Barrott",
+                "timezone": "UTC",
+                "date": "2020-10-10T14:00:00+00:00",
+                "timestamp": 1602338400,
+                "periods": {
+                    "first": 1602338400,
+                    "second": 1602342000
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 5",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1365,
+                    "name": "Grimsby",
+                    "logo": "https://media.api-sports.io/football/teams/1365.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 593868,
+                "referee": "R. Madley",
+                "timezone": "UTC",
+                "date": "2020-10-17T14:00:00+00:00",
+                "timestamp": 1602943200,
+                "periods": {
+                    "first": 1602943200,
+                    "second": 1602946800
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 6",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1349,
+                    "name": "Oldham",
+                    "logo": "https://media.api-sports.io/football/teams/1349.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 593880,
+                "referee": "P. Wright",
+                "timezone": "UTC",
+                "date": "2020-10-20T18:00:00+00:00",
+                "timestamp": 1603216800,
+                "periods": {
+                    "first": 1603216800,
+                    "second": 1603220400
+                },
+                "venue": {
+                    "id": 10608,
+                    "name": "Progression Solicitors Stadium",
+                    "city": "Barrow-in-Furness, Cumbria"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 7",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1819,
+                    "name": "Barrow",
+                    "logo": "https://media.api-sports.io/football/teams/1819.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 593894,
+                "referee": "L. Swabey",
+                "timezone": "UTC",
+                "date": "2020-10-24T14:00:00+00:00",
+                "timestamp": 1603548000,
+                "periods": {
+                    "first": 1603548000,
+                    "second": 1603551600
+                },
+                "venue": {
+                    "id": 515,
+                    "name": "Abbey Stadium",
+                    "city": "Cambridge, Cambridgeshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 8",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1370,
+                    "name": "Cambridge United",
+                    "logo": "https://media.api-sports.io/football/teams/1370.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 593915,
+                "referee": "B. Toner",
+                "timezone": "UTC",
+                "date": "2020-10-27T19:00:00+00:00",
+                "timestamp": 1603825200,
+                "periods": {
+                    "first": 1603825200,
+                    "second": 1603828800
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 9",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1343,
+                    "name": "Bradford",
+                    "logo": "https://media.api-sports.io/football/teams/1343.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 593920,
+                "referee": "B. Huxtable",
+                "timezone": "UTC",
+                "date": "2020-10-31T15:00:00+00:00",
+                "timestamp": 1604156400,
+                "periods": {
+                    "first": 1604156400,
+                    "second": 1604160000
+                },
+                "venue": {
+                    "id": 548,
+                    "name": "The Breyer Group Stadium",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 10",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1373,
+                    "name": "Leyton Orient",
+                    "logo": "https://media.api-sports.io/football/teams/1373.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 593939,
+                "referee": "A. Haines",
+                "timezone": "UTC",
+                "date": "2020-11-03T19:00:00+00:00",
+                "timestamp": 1604430000,
+                "periods": {
+                    "first": 1604430000,
+                    "second": 1604433600
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 11",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1374,
+                    "name": "Mansfield Town",
+                    "logo": "https://media.api-sports.io/football/teams/1374.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 593940,
+                "referee": "D. Drysdale",
+                "timezone": "UTC",
+                "date": "2020-11-13T19:45:00+00:00",
+                "timestamp": 1605296700,
+                "periods": {
+                    "first": 1605296700,
+                    "second": 1605300300
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 12",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1844,
+                    "name": "Salford City",
+                    "logo": "https://media.api-sports.io/football/teams/1844.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 593962,
+                "referee": "W. Finnie",
+                "timezone": "UTC",
+                "date": "2020-11-21T15:00:00+00:00",
+                "timestamp": 1605970800,
+                "periods": {
+                    "first": 1605970800,
+                    "second": 1605974400
+                },
+                "venue": {
+                    "id": 587,
+                    "name": "The Lamex Stadium",
+                    "city": "Stevenage, Hertfordshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 13",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1368,
+                    "name": "Stevenage",
+                    "logo": "https://media.api-sports.io/football/teams/1368.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 593972,
+                "referee": "M. Coy",
+                "timezone": "UTC",
+                "date": "2020-11-24T19:00:00+00:00",
+                "timestamp": 1606244400,
+                "periods": {
+                    "first": 1606244400,
+                    "second": 1606248000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sands  Stadium",
+                    "city": "Scunthorpe"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 14",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1340,
+                    "name": "Scunthorpe",
+                    "logo": "https://media.api-sports.io/football/teams/1340.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 593987,
+                "referee": "J. Busby",
+                "timezone": "UTC",
+                "date": "2020-11-28T15:00:00+00:00",
+                "timestamp": 1606575600,
+                "periods": {
+                    "first": 1606575600,
+                    "second": 1606579200
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 15",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1341,
+                    "name": "Southend",
+                    "logo": "https://media.api-sports.io/football/teams/1341.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 593989,
+                "referee": "C. Boyeson",
+                "timezone": "UTC",
+                "date": "2020-12-05T15:00:00+00:00",
+                "timestamp": 1607180400,
+                "periods": {
+                    "first": 1607180400,
+                    "second": 1607184000
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 16",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1351,
+                    "name": "Port Vale",
+                    "logo": "https://media.api-sports.io/football/teams/1351.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 6
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 6
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594011,
+                "referee": "M. Salisbury",
+                "timezone": "UTC",
+                "date": "2020-12-12T15:00:00+00:00",
+                "timestamp": 1607785200,
+                "periods": {
+                    "first": 1607785200,
+                    "second": 1607788800
+                },
+                "venue": {
+                    "id": 595,
+                    "name": "Banks's Stadium",
+                    "city": "Walsall, West Midlands"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1342,
+                    "name": "Walsall",
+                    "logo": "https://media.api-sports.io/football/teams/1342.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594014,
+                "referee": "A. Coggins",
+                "timezone": "UTC",
+                "date": "2020-12-15T19:45:00+00:00",
+                "timestamp": 1608061500,
+                "periods": {
+                    "first": 1608061500,
+                    "second": 1608065100
+                },
+                "venue": {
+                    "id": 520,
+                    "name": "Jonny-Rocks Stadium",
+                    "city": "Cheltenham, Gloucestershire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 18",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1372,
+                    "name": "Cheltenham",
+                    "logo": "https://media.api-sports.io/football/teams/1372.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594025,
+                "referee": "C. Breakspear",
+                "timezone": "UTC",
+                "date": "2020-12-19T15:00:00+00:00",
+                "timestamp": 1608390000,
+                "periods": {
+                    "first": 1608390000,
+                    "second": 1608393600
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 19",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1381,
+                    "name": "Tranmere",
+                    "logo": "https://media.api-sports.io/football/teams/1381.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594037,
+                "referee": "R. Joyce",
+                "timezone": "UTC",
+                "date": "2020-12-26T15:00:00+00:00",
+                "timestamp": 1608994800,
+                "periods": {
+                    "first": 1608994800,
+                    "second": 1608998400
+                },
+                "venue": {
+                    "id": 517,
+                    "name": "Brunton Park",
+                    "city": "Carlisle, Cumbria"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 20",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1371,
+                    "name": "Carlisle",
+                    "logo": "https://media.api-sports.io/football/teams/1371.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594059,
+                "referee": "O. Langford",
+                "timezone": "UTC",
+                "date": "2021-02-09T19:00:00+00:00",
+                "timestamp": 1612897200,
+                "periods": {
+                    "first": 1612897200,
+                    "second": 1612900800
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 21",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1375,
+                    "name": "Morecambe",
+                    "logo": "https://media.api-sports.io/football/teams/1375.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594061,
+                "referee": "S. Barrott",
+                "timezone": "UTC",
+                "date": "2021-01-02T15:00:00+00:00",
+                "timestamp": 1609599600,
+                "periods": {
+                    "first": 1609599600,
+                    "second": 1609603200
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 22",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1362,
+                    "name": "Crawley Town",
+                    "logo": "https://media.api-sports.io/football/teams/1362.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594076,
+                "referee": "S. Allison",
+                "timezone": "UTC",
+                "date": "2021-01-12T19:00:00+00:00",
+                "timestamp": 1610478000,
+                "periods": {
+                    "first": 1610478000,
+                    "second": 1610481600
+                },
+                "venue": {
+                    "id": 532,
+                    "name": "St James Park",
+                    "city": "Exeter, Devon"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 23",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1364,
+                    "name": "Exeter City",
+                    "logo": "https://media.api-sports.io/football/teams/1364.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594085,
+                "referee": "A. Haines",
+                "timezone": "UTC",
+                "date": "2021-01-16T15:00:00+00:00",
+                "timestamp": 1610809200,
+                "periods": {
+                    "first": 1610809200,
+                    "second": 1610812800
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 24",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1372,
+                    "name": "Cheltenham",
+                    "logo": "https://media.api-sports.io/football/teams/1372.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594107,
+                "referee": "N. Hair",
+                "timezone": "UTC",
+                "date": "2021-01-23T15:00:00+00:00",
+                "timestamp": 1611414000,
+                "periods": {
+                    "first": 1611414000,
+                    "second": 1611417600
+                },
+                "venue": {
+                    "id": 594,
+                    "name": "Prenton Park",
+                    "city": "Birkenhead, Merseyside"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 25",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1381,
+                    "name": "Tranmere",
+                    "logo": "https://media.api-sports.io/football/teams/1381.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594113,
+                "referee": "A. Coggins",
+                "timezone": "UTC",
+                "date": "2021-02-17T17:00:00+00:00",
+                "timestamp": 1613581200,
+                "periods": {
+                    "first": 1613581200,
+                    "second": 1613584800
+                },
+                "venue": {
+                    "id": 557,
+                    "name": "One Call Stadium",
+                    "city": "Mansfield, Nottinghamshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 26",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1374,
+                    "name": "Mansfield Town",
+                    "logo": "https://media.api-sports.io/football/teams/1374.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594120,
+                "referee": "S. Purkiss",
+                "timezone": "UTC",
+                "date": "2021-01-30T15:00:00+00:00",
+                "timestamp": 1612018800,
+                "periods": {
+                    "first": 1612018800,
+                    "second": 1612022400
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 27",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1373,
+                    "name": "Leyton Orient",
+                    "logo": "https://media.api-sports.io/football/teams/1373.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594139,
+                "referee": "A. Young",
+                "timezone": "UTC",
+                "date": "2021-04-13T18:00:00+00:00",
+                "timestamp": 1618336800,
+                "periods": {
+                    "first": 1618336800,
+                    "second": 1618340400
+                },
+                "venue": {
+                    "id": 579,
+                    "name": "The Peninsula Stadium",
+                    "city": "Salford, Greater Manchester"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 28",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1844,
+                    "name": "Salford City",
+                    "logo": "https://media.api-sports.io/football/teams/1844.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594144,
+                "referee": "T. Kettle",
+                "timezone": "UTC",
+                "date": "2021-02-13T15:00:00+00:00",
+                "timestamp": 1613228400,
+                "periods": {
+                    "first": 1613228400,
+                    "second": 1613232000
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 29",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1368,
+                    "name": "Stevenage",
+                    "logo": "https://media.api-sports.io/football/teams/1368.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594165,
+                "referee": "D. Bourne",
+                "timezone": "UTC",
+                "date": "2021-02-20T15:00:00+00:00",
+                "timestamp": 1613833200,
+                "periods": {
+                    "first": 1613833200,
+                    "second": 1613836800
+                },
+                "venue": {
+                    "id": 586,
+                    "name": "Roots Hall",
+                    "city": "Southend-on-Sea, Essex"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 30",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1341,
+                    "name": "Southend",
+                    "logo": "https://media.api-sports.io/football/teams/1341.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594179,
+                "referee": "A. Backhouse",
+                "timezone": "UTC",
+                "date": "2021-02-23T19:00:00+00:00",
+                "timestamp": 1614106800,
+                "periods": {
+                    "first": 1614106800,
+                    "second": 1614110400
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 31",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1340,
+                    "name": "Scunthorpe",
+                    "logo": "https://media.api-sports.io/football/teams/1340.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594180,
+                "referee": "R. Madley",
+                "timezone": "UTC",
+                "date": "2021-02-27T15:00:00+00:00",
+                "timestamp": 1614438000,
+                "periods": {
+                    "first": 1614438000,
+                    "second": 1614441600
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 32",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1819,
+                    "name": "Barrow",
+                    "logo": "https://media.api-sports.io/football/teams/1819.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594200,
+                "referee": "J. Oldham",
+                "timezone": "UTC",
+                "date": "2021-03-02T19:00:00+00:00",
+                "timestamp": 1614711600,
+                "periods": {
+                    "first": 1614711600,
+                    "second": 1614715200
+                },
+                "venue": {
+                    "id": 568,
+                    "name": "Boundary Park",
+                    "city": "Oldham, Greater Manchester"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 33",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1349,
+                    "name": "Oldham",
+                    "logo": "https://media.api-sports.io/football/teams/1349.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594205,
+                "referee": "L. Doughty",
+                "timezone": "UTC",
+                "date": "2021-03-06T15:00:00+00:00",
+                "timestamp": 1615042800,
+                "periods": {
+                    "first": 1615042800,
+                    "second": 1615046400
+                },
+                "venue": {
+                    "id": 10609,
+                    "name": "The Utilita Energy Stadium",
+                    "city": "Bradford, West Yorkshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 34",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1343,
+                    "name": "Bradford",
+                    "logo": "https://media.api-sports.io/football/teams/1343.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594227,
+                "referee": "P. Wright",
+                "timezone": "UTC",
+                "date": "2021-03-09T19:00:00+00:00",
+                "timestamp": 1615316400,
+                "periods": {
+                    "first": 1615316400,
+                    "second": 1615320000
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 35",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1370,
+                    "name": "Cambridge United",
+                    "logo": "https://media.api-sports.io/football/teams/1370.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594236,
+                "referee": "C. Hicks",
+                "timezone": "UTC",
+                "date": "2021-03-13T15:00:00+00:00",
+                "timestamp": 1615647600,
+                "periods": {
+                    "first": 1615647600,
+                    "second": 1615651200
+                },
+                "venue": {
+                    "id": 572,
+                    "name": "Vale Park",
+                    "city": "Stoke-on-Trent, Staffordshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 36",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1351,
+                    "name": "Port Vale",
+                    "logo": "https://media.api-sports.io/football/teams/1351.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594241,
+                "referee": "S. Stockbridge",
+                "timezone": "UTC",
+                "date": "2021-03-20T15:00:00+00:00",
+                "timestamp": 1616252400,
+                "periods": {
+                    "first": 1616252400,
+                    "second": 1616256000
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 37",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1342,
+                    "name": "Walsall",
+                    "logo": "https://media.api-sports.io/football/teams/1342.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594256,
+                "referee": "D. Rock",
+                "timezone": "UTC",
+                "date": "2021-03-27T12:00:00+00:00",
+                "timestamp": 1616846400,
+                "periods": {
+                    "first": 1616846400,
+                    "second": 1616850000
+                },
+                "venue": {
+                    "id": 11877,
+                    "name": "The innocent New Lawn Stadium",
+                    "city": "Nailsworth, Gloucestershire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 38",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1378,
+                    "name": "Forest Green",
+                    "logo": "https://media.api-sports.io/football/teams/1378.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594265,
+                "referee": "O. Yates",
+                "timezone": "UTC",
+                "date": "2021-04-02T12:00:00+00:00",
+                "timestamp": 1617364800,
+                "periods": {
+                    "first": 1617364800,
+                    "second": 1617368400
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 39",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1361,
+                    "name": "Colchester",
+                    "logo": "https://media.api-sports.io/football/teams/1361.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594285,
+                "referee": "G. Salisbury",
+                "timezone": "UTC",
+                "date": "2021-04-05T14:00:00+00:00",
+                "timestamp": 1617631200,
+                "periods": {
+                    "first": 1617631200,
+                    "second": 1617634800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Rodney Parade",
+                    "city": "Casnewydd"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 40",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1367,
+                    "name": "Newport County",
+                    "logo": "https://media.api-sports.io/football/teams/1367.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594289,
+                "referee": "S. Allison",
+                "timezone": "UTC",
+                "date": "2021-04-10T14:00:00+00:00",
+                "timestamp": 1618063200,
+                "periods": {
+                    "first": 1618063200,
+                    "second": 1618066800
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 41",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1842,
+                    "name": "Harrogate Town",
+                    "logo": "https://media.api-sports.io/football/teams/1842.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594305,
+                "referee": "C. Brook",
+                "timezone": "UTC",
+                "date": "2021-04-17T11:30:00+00:00",
+                "timestamp": 1618659000,
+                "periods": {
+                    "first": 1618659000,
+                    "second": 1618662600
+                },
+                "venue": {
+                    "id": 538,
+                    "name": "Blundell Park",
+                    "city": "Cleethorpes, North East Lincolnshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 42",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1365,
+                    "name": "Grimsby",
+                    "logo": "https://media.api-sports.io/football/teams/1365.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594323,
+                "referee": "M. Coy",
+                "timezone": "UTC",
+                "date": "2021-04-20T18:00:00+00:00",
+                "timestamp": 1618941600,
+                "periods": {
+                    "first": 1618941600,
+                    "second": 1618945200
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 43",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1371,
+                    "name": "Carlisle",
+                    "logo": "https://media.api-sports.io/football/teams/1371.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594329,
+                "referee": "C. Boyeson",
+                "timezone": "UTC",
+                "date": "2021-04-24T14:00:00+00:00",
+                "timestamp": 1619272800,
+                "periods": {
+                    "first": 1619272800,
+                    "second": 1619276400
+                },
+                "venue": {
+                    "id": 561,
+                    "name": "Globe Arena",
+                    "city": "Morecambe, Lancashire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 44",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1375,
+                    "name": "Morecambe",
+                    "logo": "https://media.api-sports.io/football/teams/1375.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594337,
+                "referee": "A. Backhouse",
+                "timezone": "UTC",
+                "date": "2021-05-01T14:00:00+00:00",
+                "timestamp": 1619877600,
+                "periods": {
+                    "first": 1619877600,
+                    "second": 1619881200
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 45",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1364,
+                    "name": "Exeter City",
+                    "logo": "https://media.api-sports.io/football/teams/1364.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 594351,
+                "referee": "R. Madley",
+                "timezone": "UTC",
+                "date": "2021-05-08T14:00:00+00:00",
+                "timestamp": 1620482400,
+                "periods": {
+                    "first": 1620482400,
+                    "second": 1620486000
+                },
+                "venue": {
+                    "id": 523,
+                    "name": "The People's Pension Stadium",
+                    "city": "Crawley, West Sussex"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "Regular Season - 46",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1362,
+                    "name": "Crawley Town",
+                    "logo": "https://media.api-sports.io/football/teams/1362.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 604123,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-08-22T12:00:00+00:00",
+                "timestamp": 1598097600,
+                "periods": {
+                    "first": 1598097600,
+                    "second": 1598101200
+                },
+                "venue": {
+                    "id": 5557,
+                    "name": "Sir Tom Finney Stadium",
+                    "city": "Preston, Lancashire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2020,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1360,
+                    "name": "Accrington ST",
+                    "logo": "https://media.api-sports.io/football/teams/1360.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 604178,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2020-08-29T00:00:00+00:00",
+                "timestamp": 1598659200,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Postponed",
+                    "short": "PST",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2020,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 67,
+                    "name": "Blackburn",
+                    "logo": "https://media.api-sports.io/football/teams/67.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 644651,
+                "referee": "R. Lewis",
+                "timezone": "UTC",
+                "date": "2020-11-07T15:00:00+00:00",
+                "timestamp": 1604761200,
+                "periods": {
+                    "first": 1604761200,
+                    "second": 1604764800
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2020,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1363,
+                    "name": "Crewe",
+                    "logo": "https://media.api-sports.io/football/teams/1363.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        }
+    ]
+}

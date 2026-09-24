@@ -1,0 +1,176 @@
+{
+    "get": "fixtures/statistics",
+    "parameters": {
+        "fixture": "1216697"
+    },
+    "errors": [],
+    "results": 2,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "team": {
+                "id": 68,
+                "name": "Bolton",
+                "logo": "https://media.api-sports.io/football/teams/68.png"
+            },
+            "statistics": [
+                {
+                    "type": "Shots on Goal",
+                    "value": 8
+                },
+                {
+                    "type": "Shots off Goal",
+                    "value": 3
+                },
+                {
+                    "type": "Total Shots",
+                    "value": 16
+                },
+                {
+                    "type": "Blocked Shots",
+                    "value": 5
+                },
+                {
+                    "type": "Shots insidebox",
+                    "value": 13
+                },
+                {
+                    "type": "Shots outsidebox",
+                    "value": 3
+                },
+                {
+                    "type": "Fouls",
+                    "value": 9
+                },
+                {
+                    "type": "Corner Kicks",
+                    "value": 5
+                },
+                {
+                    "type": "Offsides",
+                    "value": 4
+                },
+                {
+                    "type": "Ball Possession",
+                    "value": "61%"
+                },
+                {
+                    "type": "Yellow Cards",
+                    "value": 3
+                },
+                {
+                    "type": "Red Cards",
+                    "value": null
+                },
+                {
+                    "type": "Goalkeeper Saves",
+                    "value": 1
+                },
+                {
+                    "type": "Total passes",
+                    "value": 458
+                },
+                {
+                    "type": "Passes accurate",
+                    "value": 368
+                },
+                {
+                    "type": "Passes %",
+                    "value": "80%"
+                },
+                {
+                    "type": "expected_goals",
+                    "value": null
+                },
+                {
+                    "type": "goals_prevented",
+                    "value": null
+                }
+            ]
+        },
+        {
+            "team": {
+                "id": 1335,
+                "name": "Charlton",
+                "logo": "https://media.api-sports.io/football/teams/1335.png"
+            },
+            "statistics": [
+                {
+                    "type": "Shots on Goal",
+                    "value": 3
+                },
+                {
+                    "type": "Shots off Goal",
+                    "value": 5
+                },
+                {
+                    "type": "Total Shots",
+                    "value": 11
+                },
+                {
+                    "type": "Blocked Shots",
+                    "value": 3
+                },
+                {
+                    "type": "Shots insidebox",
+                    "value": 7
+                },
+                {
+                    "type": "Shots outsidebox",
+                    "value": 4
+                },
+                {
+                    "type": "Fouls",
+                    "value": 20
+                },
+                {
+                    "type": "Corner Kicks",
+                    "value": 5
+                },
+                {
+                    "type": "Offsides",
+                    "value": 2
+                },
+                {
+                    "type": "Ball Possession",
+                    "value": "39%"
+                },
+                {
+                    "type": "Yellow Cards",
+                    "value": 4
+                },
+                {
+                    "type": "Red Cards",
+                    "value": null
+                },
+                {
+                    "type": "Goalkeeper Saves",
+                    "value": 6
+                },
+                {
+                    "type": "Total passes",
+                    "value": 283
+                },
+                {
+                    "type": "Passes accurate",
+                    "value": 186
+                },
+                {
+                    "type": "Passes %",
+                    "value": "66%"
+                },
+                {
+                    "type": "expected_goals",
+                    "value": null
+                },
+                {
+                    "type": "goals_prevented",
+                    "value": null
+                }
+            ]
+        }
+    ]
+}

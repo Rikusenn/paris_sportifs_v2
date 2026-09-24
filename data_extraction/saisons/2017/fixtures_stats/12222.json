@@ -1,0 +1,160 @@
+{
+    "get": "fixtures/statistics",
+    "parameters": {
+        "fixture": "12222"
+    },
+    "errors": [],
+    "results": 2,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "team": {
+                "id": 39,
+                "name": "Wolves",
+                "logo": "https://media.api-sports.io/football/teams/39.png"
+            },
+            "statistics": [
+                {
+                    "type": "Shots on Goal",
+                    "value": 4
+                },
+                {
+                    "type": "Shots off Goal",
+                    "value": 11
+                },
+                {
+                    "type": "Total Shots",
+                    "value": 23
+                },
+                {
+                    "type": "Blocked Shots",
+                    "value": 8
+                },
+                {
+                    "type": "Shots insidebox",
+                    "value": 8
+                },
+                {
+                    "type": "Shots outsidebox",
+                    "value": 15
+                },
+                {
+                    "type": "Fouls",
+                    "value": 11
+                },
+                {
+                    "type": "Corner Kicks",
+                    "value": 8
+                },
+                {
+                    "type": "Offsides",
+                    "value": 1
+                },
+                {
+                    "type": "Ball Possession",
+                    "value": "71%"
+                },
+                {
+                    "type": "Yellow Cards",
+                    "value": 1
+                },
+                {
+                    "type": "Red Cards",
+                    "value": 0
+                },
+                {
+                    "type": "Goalkeeper Saves",
+                    "value": 1
+                },
+                {
+                    "type": "Total passes",
+                    "value": 648
+                },
+                {
+                    "type": "Passes accurate",
+                    "value": 577
+                },
+                {
+                    "type": "Passes %",
+                    "value": "89%"
+                }
+            ]
+        },
+        {
+            "team": {
+                "id": 746,
+                "name": "Sunderland",
+                "logo": "https://media.api-sports.io/football/teams/746.png"
+            },
+            "statistics": [
+                {
+                    "type": "Shots on Goal",
+                    "value": 1
+                },
+                {
+                    "type": "Shots off Goal",
+                    "value": 0
+                },
+                {
+                    "type": "Total Shots",
+                    "value": 1
+                },
+                {
+                    "type": "Blocked Shots",
+                    "value": 0
+                },
+                {
+                    "type": "Shots insidebox",
+                    "value": 0
+                },
+                {
+                    "type": "Shots outsidebox",
+                    "value": 1
+                },
+                {
+                    "type": "Fouls",
+                    "value": 14
+                },
+                {
+                    "type": "Corner Kicks",
+                    "value": 2
+                },
+                {
+                    "type": "Offsides",
+                    "value": 0
+                },
+                {
+                    "type": "Ball Possession",
+                    "value": "29%"
+                },
+                {
+                    "type": "Yellow Cards",
+                    "value": 5
+                },
+                {
+                    "type": "Red Cards",
+                    "value": 1
+                },
+                {
+                    "type": "Goalkeeper Saves",
+                    "value": 4
+                },
+                {
+                    "type": "Total passes",
+                    "value": 267
+                },
+                {
+                    "type": "Passes accurate",
+                    "value": 176
+                },
+                {
+                    "type": "Passes %",
+                    "value": "66%"
+                }
+            ]
+        }
+    ]
+}

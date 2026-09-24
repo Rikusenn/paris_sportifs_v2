@@ -1,0 +1,4495 @@
+{
+    "get": "fixtures",
+    "parameters": {
+        "team": "1357",
+        "season": "2021"
+    },
+    "errors": [],
+    "results": 64,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "fixture": {
+                "id": 715424,
+                "referee": "S. Stockbridge",
+                "timezone": "UTC",
+                "date": "2021-08-07T14:00:00+00:00",
+                "timestamp": 1628344800,
+                "periods": {
+                    "first": 1628344800,
+                    "second": 1628348400
+                },
+                "venue": {
+                    "id": 578,
+                    "name": "AESSEAL New York Stadium",
+                    "city": "Rotherham, South Yorkshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 1",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 73,
+                    "name": "Rotherham",
+                    "logo": "https://media.api-sports.io/football/teams/73.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715436,
+                "referee": "C. Breakspear",
+                "timezone": "UTC",
+                "date": "2021-08-14T14:00:00+00:00",
+                "timestamp": 1628949600,
+                "periods": {
+                    "first": 1628949600,
+                    "second": 1628953200
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 2",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1347,
+                    "name": "Gillingham",
+                    "logo": "https://media.api-sports.io/football/teams/1347.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715448,
+                "referee": "C. Sarginson",
+                "timezone": "UTC",
+                "date": "2021-08-17T18:45:00+00:00",
+                "timestamp": 1629225900,
+                "periods": {
+                    "first": 1629225900,
+                    "second": 1629229500
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 3",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1370,
+                    "name": "Cambridge United",
+                    "logo": "https://media.api-sports.io/football/teams/1370.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715461,
+                "referee": "P. Howard",
+                "timezone": "UTC",
+                "date": "2021-08-21T14:00:00+00:00",
+                "timestamp": 1629554400,
+                "periods": {
+                    "first": 1629554400,
+                    "second": 1629558000
+                },
+                "venue": {
+                    "id": 583,
+                    "name": "Montgomery Waters Meadow",
+                    "city": "Shrewsbury, Shropshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 4",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1352,
+                    "name": "Shrewsbury",
+                    "logo": "https://media.api-sports.io/football/teams/1352.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715471,
+                "referee": "S. Purkiss",
+                "timezone": "UTC",
+                "date": "2021-08-28T14:00:00+00:00",
+                "timestamp": 1630159200,
+                "periods": {
+                    "first": 1630159200,
+                    "second": 1630162800
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 5",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1336,
+                    "name": "Fleetwood Town",
+                    "logo": "https://media.api-sports.io/football/teams/1336.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715485,
+                "referee": "C. Brook",
+                "timezone": "UTC",
+                "date": "2021-09-21T18:45:00+00:00",
+                "timestamp": 1632249900,
+                "periods": {
+                    "first": 1632249900,
+                    "second": 1632253500
+                },
+                "venue": {
+                    "id": 573,
+                    "name": "Fratton Park",
+                    "city": "Portsmouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 6",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1355,
+                    "name": "Portsmouth",
+                    "logo": "https://media.api-sports.io/football/teams/1355.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715495,
+                "referee": "B. Speedie",
+                "timezone": "UTC",
+                "date": "2021-09-11T14:00:00+00:00",
+                "timestamp": 1631368800,
+                "periods": {
+                    "first": 1631368800,
+                    "second": 1631372400
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 7",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715500,
+                "referee": "T. Nield",
+                "timezone": "UTC",
+                "date": "2021-09-18T14:00:00+00:00",
+                "timestamp": 1631973600,
+                "periods": {
+                    "first": 1631973600,
+                    "second": 1631977200
+                },
+                "venue": {
+                    "id": 12456,
+                    "name": "The Cherry Red Records Stadium",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 8",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1333,
+                    "name": "AFC Wimbledon",
+                    "logo": "https://media.api-sports.io/football/teams/1333.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715519,
+                "referee": "T. Kettle",
+                "timezone": "UTC",
+                "date": "2021-09-25T14:00:00+00:00",
+                "timestamp": 1632578400,
+                "periods": {
+                    "first": 1632578400,
+                    "second": 1632582000
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 9",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1354,
+                    "name": "Doncaster",
+                    "logo": "https://media.api-sports.io/football/teams/1354.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715531,
+                "referee": "N. Hair",
+                "timezone": "UTC",
+                "date": "2021-09-28T18:45:00+00:00",
+                "timestamp": 1632854700,
+                "periods": {
+                    "first": 1632854700,
+                    "second": 1632858300
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 10",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1363,
+                    "name": "Crewe",
+                    "logo": "https://media.api-sports.io/football/teams/1363.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715544,
+                "referee": "A.  Woolmer",
+                "timezone": "UTC",
+                "date": "2021-10-02T14:00:00+00:00",
+                "timestamp": 1633183200,
+                "periods": {
+                    "first": 1633183200,
+                    "second": 1633186800
+                },
+                "venue": {
+                    "id": 10610,
+                    "name": "LNER Stadium",
+                    "city": "Lincoln, Lincolnshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 11",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715554,
+                "referee": "A. Coggins",
+                "timezone": "UTC",
+                "date": "2021-10-09T14:00:00+00:00",
+                "timestamp": 1633788000,
+                "periods": {
+                    "first": 1633788000,
+                    "second": 1633791600
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 12",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715569,
+                "referee": "J. Bell",
+                "timezone": "UTC",
+                "date": "2021-10-16T14:00:00+00:00",
+                "timestamp": 1634392800,
+                "periods": {
+                    "first": 1634392800,
+                    "second": 1634396400
+                },
+                "venue": {
+                    "id": 569,
+                    "name": "The Kassam Stadium",
+                    "city": "Oxford, Oxfordshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 13",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1338,
+                    "name": "Oxford United",
+                    "logo": "https://media.api-sports.io/football/teams/1338.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715580,
+                "referee": "K. Stroud",
+                "timezone": "UTC",
+                "date": "2021-10-19T18:45:00+00:00",
+                "timestamp": 1634669100,
+                "periods": {
+                    "first": 1634669100,
+                    "second": 1634672700
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 14",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715591,
+                "referee": "M. Edwards",
+                "timezone": "UTC",
+                "date": "2021-10-23T14:00:00+00:00",
+                "timestamp": 1634997600,
+                "periods": {
+                    "first": 1634997600,
+                    "second": 1635001200
+                },
+                "venue": {
+                    "id": 11880,
+                    "name": "Mazuma Stadium",
+                    "city": "Morecambe, Lancashire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 15",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1375,
+                    "name": "Morecambe",
+                    "logo": "https://media.api-sports.io/football/teams/1375.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715604,
+                "referee": "R. Lewis",
+                "timezone": "UTC",
+                "date": "2021-10-30T14:00:00+00:00",
+                "timestamp": 1635602400,
+                "periods": {
+                    "first": 1635602400,
+                    "second": 1635606000
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 16",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 57,
+                    "name": "Ipswich",
+                    "logo": "https://media.api-sports.io/football/teams/57.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715609,
+                "referee": "D. Rock",
+                "timezone": "UTC",
+                "date": "2021-11-13T15:00:00+00:00",
+                "timestamp": 1636815600,
+                "periods": {
+                    "first": 1636815600,
+                    "second": 1636819200
+                },
+                "venue": {
+                    "id": 490,
+                    "name": "Wham Stadium",
+                    "city": "Accrington, Lancashire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1360,
+                    "name": "Accrington ST",
+                    "logo": "https://media.api-sports.io/football/teams/1360.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715621,
+                "referee": "P. Wright",
+                "timezone": "UTC",
+                "date": "2021-11-20T15:00:00+00:00",
+                "timestamp": 1637420400,
+                "periods": {
+                    "first": 1637420400,
+                    "second": 1637424000
+                },
+                "venue": {
+                    "id": 518,
+                    "name": "The Valley",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 18",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1335,
+                    "name": "Charlton",
+                    "logo": "https://media.api-sports.io/football/teams/1335.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715640,
+                "referee": "A. Young",
+                "timezone": "UTC",
+                "date": "2021-11-23T19:45:00+00:00",
+                "timestamp": 1637696700,
+                "periods": {
+                    "first": 1637696700,
+                    "second": 1637700300
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 19",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1358,
+                    "name": "Wycombe",
+                    "logo": "https://media.api-sports.io/football/teams/1358.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715653,
+                "referee": "A.  Woolmer",
+                "timezone": "UTC",
+                "date": "2021-11-27T15:00:00+00:00",
+                "timestamp": 1638025200,
+                "periods": {
+                    "first": 1638025200,
+                    "second": 1638028800
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 20",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 61,
+                    "name": "Wigan",
+                    "logo": "https://media.api-sports.io/football/teams/61.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715662,
+                "referee": "S. Barrott",
+                "timezone": "UTC",
+                "date": "2021-12-08T19:45:00+00:00",
+                "timestamp": 1638992700,
+                "periods": {
+                    "first": 1638992700,
+                    "second": 1638996300
+                },
+                "venue": {
+                    "id": 560,
+                    "name": "Stadium mk",
+                    "city": "Milton Keynes, Buckinghamshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 21",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1348,
+                    "name": "Milton Keynes Dons",
+                    "logo": "https://media.api-sports.io/football/teams/1348.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715677,
+                "referee": "S. Oldham",
+                "timezone": "UTC",
+                "date": "2021-12-11T15:00:00+00:00",
+                "timestamp": 1639234800,
+                "periods": {
+                    "first": 1639234800,
+                    "second": 1639238400
+                },
+                "venue": {
+                    "id": 589,
+                    "name": "Stadium of Light",
+                    "city": "Sunderland"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 22",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 746,
+                    "name": "Sunderland",
+                    "logo": "https://media.api-sports.io/football/teams/746.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715689,
+                "referee": "C. Hicks",
+                "timezone": "UTC",
+                "date": "2021-12-18T15:00:00+00:00",
+                "timestamp": 1639839600,
+                "periods": {
+                    "first": 1639839600,
+                    "second": 1639843200
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 23",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1335,
+                    "name": "Charlton",
+                    "logo": "https://media.api-sports.io/football/teams/1335.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715695,
+                "referee": "T. Reeves",
+                "timezone": "UTC",
+                "date": "2021-12-26T15:00:00+00:00",
+                "timestamp": 1640530800,
+                "periods": {
+                    "first": 1640530800,
+                    "second": 1640534400
+                },
+                "venue": {
+                    "id": 520,
+                    "name": "Jonny-Rocks Stadium",
+                    "city": "Cheltenham, Gloucestershire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 24",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1372,
+                    "name": "Cheltenham",
+                    "logo": "https://media.api-sports.io/football/teams/1372.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715711,
+                "referee": "S. Purkiss",
+                "timezone": "UTC",
+                "date": "2022-03-15T19:45:00+00:00",
+                "timestamp": 1647373500,
+                "periods": {
+                    "first": 1647373500,
+                    "second": 1647377100
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 25",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1355,
+                    "name": "Portsmouth",
+                    "logo": "https://media.api-sports.io/football/teams/1355.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715723,
+                "referee": "S. Allison",
+                "timezone": "UTC",
+                "date": "2022-03-08T19:45:00+00:00",
+                "timestamp": 1646768700,
+                "periods": {
+                    "first": 1646768700,
+                    "second": 1646772300
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 26",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1333,
+                    "name": "AFC Wimbledon",
+                    "logo": "https://media.api-sports.io/football/teams/1333.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715734,
+                "referee": "M. Edwards",
+                "timezone": "UTC",
+                "date": "2022-01-25T19:45:00+00:00",
+                "timestamp": 1643139900,
+                "periods": {
+                    "first": 1643139900,
+                    "second": 1643143500
+                },
+                "venue": {
+                    "id": 533,
+                    "name": "Highbury Stadium",
+                    "city": "Fleetwood, Lancashire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 27",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1336,
+                    "name": "Fleetwood Town",
+                    "logo": "https://media.api-sports.io/football/teams/1336.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715750,
+                "referee": "C. Pollard",
+                "timezone": "UTC",
+                "date": "2022-01-15T15:00:00+00:00",
+                "timestamp": 1642258800,
+                "periods": {
+                    "first": 1642258800,
+                    "second": 1642262400
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 28",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715759,
+                "referee": "N. Hair",
+                "timezone": "UTC",
+                "date": "2022-01-22T15:00:00+00:00",
+                "timestamp": 1642863600,
+                "periods": {
+                    "first": 1642863600,
+                    "second": 1642867200
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 29",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715769,
+                "referee": "M. Coy",
+                "timezone": "UTC",
+                "date": "2022-01-29T15:00:00+00:00",
+                "timestamp": 1643468400,
+                "periods": {
+                    "first": 1643468400,
+                    "second": 1643472000
+                },
+                "venue": {
+                    "id": 12676,
+                    "name": "Eco-Power Stadium",
+                    "city": "Doncaster, South Yorkshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 30",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1354,
+                    "name": "Doncaster",
+                    "logo": "https://media.api-sports.io/football/teams/1354.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715783,
+                "referee": "C. Pollard",
+                "timezone": "UTC",
+                "date": "2022-03-22T19:45:00+00:00",
+                "timestamp": 1647978300,
+                "periods": {
+                    "first": 1647978300,
+                    "second": 1647981900
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 31",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1372,
+                    "name": "Cheltenham",
+                    "logo": "https://media.api-sports.io/football/teams/1372.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715791,
+                "referee": "J. Busby",
+                "timezone": "UTC",
+                "date": "2022-02-08T19:45:00+00:00",
+                "timestamp": 1644349500,
+                "periods": {
+                    "first": 1644349500,
+                    "second": 1644353100
+                },
+                "venue": {
+                    "id": 11876,
+                    "name": "Mornflake Stadium",
+                    "city": "Crewe, Cheshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 32",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1363,
+                    "name": "Crewe",
+                    "logo": "https://media.api-sports.io/football/teams/1363.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715808,
+                "referee": "J. Oldham",
+                "timezone": "UTC",
+                "date": "2022-02-12T15:00:00+00:00",
+                "timestamp": 1644678000,
+                "periods": {
+                    "first": 1644678000,
+                    "second": 1644681600
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 33",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1352,
+                    "name": "Shrewsbury",
+                    "logo": "https://media.api-sports.io/football/teams/1352.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715818,
+                "referee": "P. Howard",
+                "timezone": "UTC",
+                "date": "2022-02-19T15:00:00+00:00",
+                "timestamp": 1645282800,
+                "periods": {
+                    "first": 1645282800,
+                    "second": 1645286400
+                },
+                "venue": {
+                    "id": 537,
+                    "name": "Priestfield Stadium",
+                    "city": "Gillingham, Kent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 34",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1347,
+                    "name": "Gillingham",
+                    "logo": "https://media.api-sports.io/football/teams/1347.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715824,
+                "referee": "R. Madley",
+                "timezone": "UTC",
+                "date": "2022-02-22T19:45:00+00:00",
+                "timestamp": 1645559100,
+                "periods": {
+                    "first": 1645559100,
+                    "second": 1645562700
+                },
+                "venue": {
+                    "id": 515,
+                    "name": "Abbey Stadium",
+                    "city": "Cambridge, Cambridgeshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 35",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1370,
+                    "name": "Cambridge United",
+                    "logo": "https://media.api-sports.io/football/teams/1370.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715844,
+                "referee": "W. Finnie",
+                "timezone": "UTC",
+                "date": "2022-02-26T15:00:00+00:00",
+                "timestamp": 1645887600,
+                "periods": {
+                    "first": 1645887600,
+                    "second": 1645891200
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 36",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 73,
+                    "name": "Rotherham",
+                    "logo": "https://media.api-sports.io/football/teams/73.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715856,
+                "referee": "A. Young",
+                "timezone": "UTC",
+                "date": "2022-03-05T15:00:00+00:00",
+                "timestamp": 1646492400,
+                "periods": {
+                    "first": 1646492400,
+                    "second": 1646496000
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 37",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1375,
+                    "name": "Morecambe",
+                    "logo": "https://media.api-sports.io/football/teams/1375.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715862,
+                "referee": "R. Lewis",
+                "timezone": "UTC",
+                "date": "2022-03-12T15:00:00+00:00",
+                "timestamp": 1647097200,
+                "periods": {
+                    "first": 1647097200,
+                    "second": 1647100800
+                },
+                "venue": {
+                    "id": 502,
+                    "name": "University of Bolton Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 38",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715880,
+                "referee": "C. Breakspear",
+                "timezone": "UTC",
+                "date": "2022-03-19T15:00:00+00:00",
+                "timestamp": 1647702000,
+                "periods": {
+                    "first": 1647702000,
+                    "second": 1647705600
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 39",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1360,
+                    "name": "Accrington ST",
+                    "logo": "https://media.api-sports.io/football/teams/1360.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715889,
+                "referee": "D. Rock",
+                "timezone": "UTC",
+                "date": "2022-03-26T15:00:00+00:00",
+                "timestamp": 1648306800,
+                "periods": {
+                    "first": 1648306800,
+                    "second": 1648310400
+                },
+                "venue": {
+                    "id": 545,
+                    "name": "Portman Road",
+                    "city": "Ipswich, Suffolk"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 40",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 57,
+                    "name": "Ipswich",
+                    "logo": "https://media.api-sports.io/football/teams/57.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715902,
+                "referee": "O. Yates",
+                "timezone": "UTC",
+                "date": "2022-04-02T14:00:00+00:00",
+                "timestamp": 1648908000,
+                "periods": {
+                    "first": 1648908000,
+                    "second": 1648911600
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 41",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1338,
+                    "name": "Oxford United",
+                    "logo": "https://media.api-sports.io/football/teams/1338.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715910,
+                "referee": "L. Doughty",
+                "timezone": "UTC",
+                "date": "2022-04-09T14:00:00+00:00",
+                "timestamp": 1649512800,
+                "periods": {
+                    "first": 1649512800,
+                    "second": 1649516400
+                },
+                "venue": {
+                    "id": 513,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton-upon-Trent, Staffordshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 42",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715931,
+                "referee": "D. Drysdale",
+                "timezone": "UTC",
+                "date": "2022-04-15T14:00:00+00:00",
+                "timestamp": 1650031200,
+                "periods": {
+                    "first": 1650031200,
+                    "second": 1650034800
+                },
+                "venue": {
+                    "id": 602,
+                    "name": "Adams Park",
+                    "city": "High Wycombe, Buckinghamshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 43",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1358,
+                    "name": "Wycombe",
+                    "logo": "https://media.api-sports.io/football/teams/1358.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715941,
+                "referee": "C. Brook",
+                "timezone": "UTC",
+                "date": "2022-04-18T14:00:00+00:00",
+                "timestamp": 1650290400,
+                "periods": {
+                    "first": 1650290400,
+                    "second": 1650294000
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 44",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 746,
+                    "name": "Sunderland",
+                    "logo": "https://media.api-sports.io/football/teams/746.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715954,
+                "referee": "S. Stockbridge",
+                "timezone": "UTC",
+                "date": "2022-04-23T14:00:00+00:00",
+                "timestamp": 1650722400,
+                "periods": {
+                    "first": 1650722400,
+                    "second": 1650726000
+                },
+                "venue": {
+                    "id": 599,
+                    "name": "DW Stadium",
+                    "city": "Wigan"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 45",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 61,
+                    "name": "Wigan",
+                    "logo": "https://media.api-sports.io/football/teams/61.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 715965,
+                "referee": "C. Hicks",
+                "timezone": "UTC",
+                "date": "2022-04-30T11:30:00+00:00",
+                "timestamp": 1651318200,
+                "periods": {
+                    "first": 1651318200,
+                    "second": 1651321800
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Regular Season - 46",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1348,
+                    "name": "Milton Keynes Dons",
+                    "logo": "https://media.api-sports.io/football/teams/1348.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 5
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 5
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 716596,
+                "referee": "B. Toner",
+                "timezone": "UTC",
+                "date": "2021-08-10T18:45:00+00:00",
+                "timestamp": 1628621100,
+                "periods": {
+                    "first": 1628621100,
+                    "second": 1628624700
+                },
+                "venue": {
+                    "id": 570,
+                    "name": "Weston Homes Stadium",
+                    "city": "Peterborough"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1350,
+                    "name": "Peterborough",
+                    "logo": "https://media.api-sports.io/football/teams/1350.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 734791,
+                "referee": "T. Reeves",
+                "timezone": "UTC",
+                "date": "2021-08-31T18:00:00+00:00",
+                "timestamp": 1630432800,
+                "periods": {
+                    "first": 1630432800,
+                    "second": 1630436400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Rodney Parade",
+                    "city": "Casnewydd"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Group Stage - 2",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1367,
+                    "name": "Newport County",
+                    "logo": "https://media.api-sports.io/football/teams/1367.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 734814,
+                "referee": "S. Allison",
+                "timezone": "UTC",
+                "date": "2021-10-12T18:00:00+00:00",
+                "timestamp": 1634061600,
+                "periods": {
+                    "first": 1634061600,
+                    "second": 1634065200
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Group Stage - 7",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1353,
+                    "name": "Swindon Town",
+                    "logo": "https://media.api-sports.io/football/teams/1353.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 734855,
+                "referee": "W. Finnie",
+                "timezone": "UTC",
+                "date": "2021-11-02T19:45:00+00:00",
+                "timestamp": 1635882300,
+                "periods": {
+                    "first": 1635882300,
+                    "second": 1635885900
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "Group Stage - 8",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 7189,
+                    "name": "Arsenal U21",
+                    "logo": "https://media.api-sports.io/football/teams/7189.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "penalty": {
+                    "home": 5,
+                    "away": 4
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 736924,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2021-07-03T14:00:00+00:00",
+                "timestamp": 1625320800,
+                "periods": {
+                    "first": 1625320800,
+                    "second": 1625324400
+                },
+                "venue": {
+                    "id": 11968,
+                    "name": "Manadon Sports Hub",
+                    "city": "Plymouth, Devon"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2021,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 8899,
+                    "name": "Plymouth Parkway",
+                    "logo": "https://media.api-sports.io/football/teams/8899.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 5
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 5
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 737665,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2021-07-14T18:30:00+00:00",
+                "timestamp": 1626287400,
+                "periods": {
+                    "first": 1626287400,
+                    "second": 1626291000
+                },
+                "venue": {
+                    "id": 12139,
+                    "name": "Kimberley Stadium",
+                    "city": "Saltash, Cornwall"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2021,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 8920,
+                    "name": "Saltash United",
+                    "logo": "https://media.api-sports.io/football/teams/8920.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 7
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 7
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 737831,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2021-07-17T12:00:00+00:00",
+                "timestamp": 1626523200,
+                "periods": {
+                    "first": 1626523200,
+                    "second": 1626526800
+                },
+                "venue": {
+                    "id": 510,
+                    "name": "Memorial Stadium",
+                    "city": "Bristol, Gloucestershire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2021,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1334,
+                    "name": "Bristol Rovers",
+                    "logo": "https://media.api-sports.io/football/teams/1334.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 737989,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2021-07-20T18:00:00+00:00",
+                "timestamp": 1626804000,
+                "periods": {
+                    "first": 1626804000,
+                    "second": 1626807600
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2021,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 76,
+                    "name": "Swansea",
+                    "logo": "https://media.api-sports.io/football/teams/76.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 738059,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2021-07-23T18:00:00+00:00",
+                "timestamp": 1627063200,
+                "periods": {
+                    "first": 1627063200,
+                    "second": 1627066800
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2021,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 70,
+                    "name": "Middlesbrough",
+                    "logo": "https://media.api-sports.io/football/teams/70.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 738112,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2021-07-24T14:00:00+00:00",
+                "timestamp": 1627135200,
+                "periods": {
+                    "first": 1627135200,
+                    "second": 1627138800
+                },
+                "venue": {
+                    "id": 11846,
+                    "name": "Langsford Park",
+                    "city": "Tavistock, Devon"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2021,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 8966,
+                    "name": "Tavistock",
+                    "logo": "https://media.api-sports.io/football/teams/8966.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 738186,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2021-07-27T17:00:00+00:00",
+                "timestamp": 1627405200,
+                "periods": {
+                    "first": 1627405200,
+                    "second": 1627408800
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2021,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 56,
+                    "name": "Bristol City",
+                    "logo": "https://media.api-sports.io/football/teams/56.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 738336,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2021-07-31T14:00:00+00:00",
+                "timestamp": 1627740000,
+                "periods": {
+                    "first": 1627740000,
+                    "second": 1627743600
+                },
+                "venue": {
+                    "id": 2692,
+                    "name": "Plainmoor Ground",
+                    "city": "Torquay, Devon"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2021,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1827,
+                    "name": "Torquay",
+                    "logo": "https://media.api-sports.io/football/teams/1827.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 766569,
+                "referee": "R. Madley",
+                "timezone": "UTC",
+                "date": "2021-08-24T18:00:00+00:00",
+                "timestamp": 1629828000,
+                "periods": {
+                    "first": 1629828000,
+                    "second": 1629831600
+                },
+                "venue": {
+                    "id": 12273,
+                    "name": "Swansea.com Stadium",
+                    "city": "Swansea"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 76,
+                    "name": "Swansea",
+                    "logo": "https://media.api-sports.io/football/teams/76.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 804583,
+                "referee": "A. Backhouse",
+                "timezone": "UTC",
+                "date": "2021-11-07T12:15:00+00:00",
+                "timestamp": 1636287300,
+                "periods": {
+                    "first": 1636287300,
+                    "second": 1636290900
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 811870,
+                "referee": "C. Sarginson",
+                "timezone": "UTC",
+                "date": "2021-11-16T19:45:00+00:00",
+                "timestamp": 1637091900,
+                "periods": {
+                    "first": 1637091900,
+                    "second": 1637095500
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "1st Round Replays",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 812627,
+                "referee": "A. Kitchen",
+                "timezone": "UTC",
+                "date": "2021-12-05T12:15:00+00:00",
+                "timestamp": 1638706500,
+                "periods": {
+                    "first": 1638706500,
+                    "second": 1638710100
+                },
+                "venue": {
+                    "id": 577,
+                    "name": "Crown Oil Arena",
+                    "city": "Rochdale, Greater Manchester"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1339,
+                    "name": "Rochdale",
+                    "logo": "https://media.api-sports.io/football/teams/1339.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 815161,
+                "referee": "R. Welch",
+                "timezone": "UTC",
+                "date": "2022-01-08T17:30:00+00:00",
+                "timestamp": 1641663000,
+                "periods": {
+                    "first": 1641663000,
+                    "second": 1641666600
+                },
+                "venue": {
+                    "id": 12596,
+                    "name": "St Andrew's Stadium",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 824593,
+                "referee": "S. Hooper",
+                "timezone": "UTC",
+                "date": "2022-02-05T12:30:00+00:00",
+                "timestamp": 1644064200,
+                "periods": {
+                    "first": 1644064200,
+                    "second": 1644067800
+                },
+                "venue": {
+                    "id": 519,
+                    "name": "Stamford Bridge",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2021,
+                "round": "4th Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 49,
+                    "name": "Chelsea",
+                    "logo": "https://media.api-sports.io/football/teams/49.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        }
+    ]
+}

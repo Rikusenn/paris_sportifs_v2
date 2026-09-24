@@ -1,0 +1,176 @@
+{
+    "get": "fixtures/statistics",
+    "parameters": {
+        "fixture": "1216012"
+    },
+    "errors": [],
+    "results": 2,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "team": {
+                "id": 43,
+                "name": "Cardiff",
+                "logo": "https://media.api-sports.io/football/teams/43.png"
+            },
+            "statistics": [
+                {
+                    "type": "Shots on Goal",
+                    "value": 8
+                },
+                {
+                    "type": "Shots off Goal",
+                    "value": 5
+                },
+                {
+                    "type": "Total Shots",
+                    "value": 20
+                },
+                {
+                    "type": "Blocked Shots",
+                    "value": 7
+                },
+                {
+                    "type": "Shots insidebox",
+                    "value": 12
+                },
+                {
+                    "type": "Shots outsidebox",
+                    "value": 8
+                },
+                {
+                    "type": "Fouls",
+                    "value": 11
+                },
+                {
+                    "type": "Corner Kicks",
+                    "value": 12
+                },
+                {
+                    "type": "Offsides",
+                    "value": 3
+                },
+                {
+                    "type": "Ball Possession",
+                    "value": "63%"
+                },
+                {
+                    "type": "Yellow Cards",
+                    "value": 0
+                },
+                {
+                    "type": "Red Cards",
+                    "value": null
+                },
+                {
+                    "type": "Goalkeeper Saves",
+                    "value": 4
+                },
+                {
+                    "type": "Total passes",
+                    "value": 549
+                },
+                {
+                    "type": "Passes accurate",
+                    "value": 493
+                },
+                {
+                    "type": "Passes %",
+                    "value": "90%"
+                },
+                {
+                    "type": "expected_goals",
+                    "value": "1.60"
+                },
+                {
+                    "type": "goals_prevented",
+                    "value": "1.65"
+                }
+            ]
+        },
+        {
+            "team": {
+                "id": 67,
+                "name": "Blackburn",
+                "logo": "https://media.api-sports.io/football/teams/67.png"
+            },
+            "statistics": [
+                {
+                    "type": "Shots on Goal",
+                    "value": 7
+                },
+                {
+                    "type": "Shots off Goal",
+                    "value": 1
+                },
+                {
+                    "type": "Total Shots",
+                    "value": 10
+                },
+                {
+                    "type": "Blocked Shots",
+                    "value": 2
+                },
+                {
+                    "type": "Shots insidebox",
+                    "value": 7
+                },
+                {
+                    "type": "Shots outsidebox",
+                    "value": 3
+                },
+                {
+                    "type": "Fouls",
+                    "value": 6
+                },
+                {
+                    "type": "Corner Kicks",
+                    "value": 1
+                },
+                {
+                    "type": "Offsides",
+                    "value": 1
+                },
+                {
+                    "type": "Ball Possession",
+                    "value": "37%"
+                },
+                {
+                    "type": "Yellow Cards",
+                    "value": 3
+                },
+                {
+                    "type": "Red Cards",
+                    "value": null
+                },
+                {
+                    "type": "Goalkeeper Saves",
+                    "value": 7
+                },
+                {
+                    "type": "Total passes",
+                    "value": 348
+                },
+                {
+                    "type": "Passes accurate",
+                    "value": 283
+                },
+                {
+                    "type": "Passes %",
+                    "value": "81%"
+                },
+                {
+                    "type": "expected_goals",
+                    "value": "2.27"
+                },
+                {
+                    "type": "goals_prevented",
+                    "value": "1.65"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,3865 @@
+{
+    "get": "fixtures",
+    "parameters": {
+        "team": "1379",
+        "season": "2018"
+    },
+    "errors": [],
+    "results": 55,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "fixture": {
+                "id": 49798,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2018-08-21T18:45:00+00:00",
+                "timestamp": 1534877100,
+                "periods": {
+                    "first": 1534877100,
+                    "second": 1534880700
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 4",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1344,
+                    "name": "Bury",
+                    "logo": "https://media.api-sports.io/football/teams/1344.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49815,
+                "referee": "Carl Boyeson, England",
+                "timezone": "UTC",
+                "date": "2018-08-18T12:00:00+00:00",
+                "timestamp": 1534593600,
+                "periods": {
+                    "first": 1534593600,
+                    "second": 1534597200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Blundell Park",
+                    "city": "Grimsby"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 3",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1365,
+                    "name": "Grimsby",
+                    "logo": "https://media.api-sports.io/football/teams/1365.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49822,
+                "referee": "Graham Salisbury, England",
+                "timezone": "UTC",
+                "date": "2018-08-11T14:00:00+00:00",
+                "timestamp": 1533996000,
+                "periods": {
+                    "first": 1533996000,
+                    "second": 1533999600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 2",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1353,
+                    "name": "Swindon Town",
+                    "logo": "https://media.api-sports.io/football/teams/1353.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49835,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2018-08-04T14:00:00+00:00",
+                "timestamp": 1533391200,
+                "periods": {
+                    "first": 1533391200,
+                    "second": 1533394800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sixfields Stadium",
+                    "city": "Northampton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 1",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1337,
+                    "name": "Northampton",
+                    "logo": "https://media.api-sports.io/football/teams/1337.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49840,
+                "referee": "Stuart Attwell, England",
+                "timezone": "UTC",
+                "date": "2018-09-22T14:00:00+00:00",
+                "timestamp": 1537624800,
+                "periods": {
+                    "first": 1537624800,
+                    "second": 1537628400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 9",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1348,
+                    "name": "Milton Keynes Dons",
+                    "logo": "https://media.api-sports.io/football/teams/1348.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49852,
+                "referee": "John Busby, England",
+                "timezone": "UTC",
+                "date": "2018-09-15T14:00:00+00:00",
+                "timestamp": 1537020000,
+                "periods": {
+                    "first": 1537020000,
+                    "second": 1537023600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Moss Rose",
+                    "city": "Macclesfield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 8",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1380,
+                    "name": "Macclesfield",
+                    "logo": "https://media.api-sports.io/football/teams/1380.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49863,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2018-09-08T14:00:00+00:00",
+                "timestamp": 1536415200,
+                "periods": {
+                    "first": 1536415200,
+                    "second": 1536418800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 7",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1362,
+                    "name": "Crawley Town",
+                    "logo": "https://media.api-sports.io/football/teams/1362.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49872,
+                "referee": "Kevin Johnson, England",
+                "timezone": "UTC",
+                "date": "2018-09-01T14:00:00+00:00",
+                "timestamp": 1535810400,
+                "periods": {
+                    "first": 1535810400,
+                    "second": 1535814000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "St James Park",
+                    "city": "Exeter"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 6",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1364,
+                    "name": "Exeter City",
+                    "logo": "https://media.api-sports.io/football/teams/1364.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49886,
+                "referee": "Scott Duncan, England",
+                "timezone": "UTC",
+                "date": "2018-08-25T14:00:00+00:00",
+                "timestamp": 1535205600,
+                "periods": {
+                    "first": 1535205600,
+                    "second": 1535209200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 5",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1376,
+                    "name": "Notts County",
+                    "logo": "https://media.api-sports.io/football/teams/1376.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49895,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2018-10-13T14:00:00+00:00",
+                "timestamp": 1539439200,
+                "periods": {
+                    "first": 1539439200,
+                    "second": 1539442800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Vale Park",
+                    "city": "Stoke"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 13",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1351,
+                    "name": "Port Vale",
+                    "logo": "https://media.api-sports.io/football/teams/1351.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 6
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 6
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49902,
+                "referee": "Paul Marsden, England",
+                "timezone": "UTC",
+                "date": "2018-10-06T14:00:00+00:00",
+                "timestamp": 1538834400,
+                "periods": {
+                    "first": 1538834400,
+                    "second": 1538838000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 12",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1363,
+                    "name": "Crewe",
+                    "logo": "https://media.api-sports.io/football/teams/1363.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49921,
+                "referee": "Andy Haines, England",
+                "timezone": "UTC",
+                "date": "2018-10-02T18:45:00+00:00",
+                "timestamp": 1538505900,
+                "periods": {
+                    "first": 1538505900,
+                    "second": 1538509500
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Prenton Park",
+                    "city": "Wirral"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 11",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1381,
+                    "name": "Tranmere",
+                    "logo": "https://media.api-sports.io/football/teams/1381.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49923,
+                "referee": "Dean Whitestone, England",
+                "timezone": "UTC",
+                "date": "2018-09-29T14:00:00+00:00",
+                "timestamp": 1538229600,
+                "periods": {
+                    "first": 1538229600,
+                    "second": 1538233200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Whaddon Road",
+                    "city": "Cheltenham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 10",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1372,
+                    "name": "Cheltenham",
+                    "logo": "https://media.api-sports.io/football/teams/1372.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49944,
+                "referee": "Anthony Backhouse, England",
+                "timezone": "UTC",
+                "date": "2018-11-03T15:00:00+00:00",
+                "timestamp": 1541257200,
+                "periods": {
+                    "first": 1541257200,
+                    "second": 1541260800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1378,
+                    "name": "Forest Green",
+                    "logo": "https://media.api-sports.io/football/teams/1378.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49955,
+                "referee": "David Coote, England",
+                "timezone": "UTC",
+                "date": "2018-10-27T14:00:00+00:00",
+                "timestamp": 1540648800,
+                "periods": {
+                    "first": 1540648800,
+                    "second": 1540652400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Colchester Community Stadium",
+                    "city": "Colchester"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 16",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1361,
+                    "name": "Colchester",
+                    "logo": "https://media.api-sports.io/football/teams/1361.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49969,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2018-10-23T18:45:00+00:00",
+                "timestamp": 1540320300,
+                "periods": {
+                    "first": 1540320300,
+                    "second": 1540323900
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 15",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1371,
+                    "name": "Carlisle",
+                    "logo": "https://media.api-sports.io/football/teams/1371.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49980,
+                "referee": "Lee Collins, England",
+                "timezone": "UTC",
+                "date": "2018-10-20T14:00:00+00:00",
+                "timestamp": 1540044000,
+                "periods": {
+                    "first": 1540044000,
+                    "second": 1540047600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 14",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1370,
+                    "name": "Cambridge United",
+                    "logo": "https://media.api-sports.io/football/teams/1370.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49998,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2019-01-22T19:45:00+00:00",
+                "timestamp": 1548186300,
+                "periods": {
+                    "first": 1548186300,
+                    "second": 1548189900
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Huish Park",
+                    "city": "Yeovil"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 18",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1377,
+                    "name": "Yeovil Town",
+                    "logo": "https://media.api-sports.io/football/teams/1377.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 49999,
+                "referee": "Gavin Ward, England",
+                "timezone": "UTC",
+                "date": "2018-11-24T13:00:00+00:00",
+                "timestamp": 1543064400,
+                "periods": {
+                    "first": 1543064400,
+                    "second": 1543068000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 19",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1374,
+                    "name": "Mansfield Town",
+                    "logo": "https://media.api-sports.io/football/teams/1374.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50020,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2018-11-27T19:45:00+00:00",
+                "timestamp": 1543347900,
+                "periods": {
+                    "first": 1543347900,
+                    "second": 1543351500
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Boundary Park",
+                    "city": "Oldham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 20",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1349,
+                    "name": "Oldham",
+                    "logo": "https://media.api-sports.io/football/teams/1349.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50031,
+                "referee": "Martin Coy, England",
+                "timezone": "UTC",
+                "date": "2018-12-08T15:00:00+00:00",
+                "timestamp": 1544281200,
+                "periods": {
+                    "first": 1544281200,
+                    "second": 1544284800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Broadhall Way",
+                    "city": "Stevenage"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 21",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1368,
+                    "name": "Stevenage",
+                    "logo": "https://media.api-sports.io/football/teams/1368.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50040,
+                "referee": "Sebastian Stockbridge, England",
+                "timezone": "UTC",
+                "date": "2018-12-15T15:00:00+00:00",
+                "timestamp": 1544886000,
+                "periods": {
+                    "first": 1544886000,
+                    "second": 1544889600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 22",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1375,
+                    "name": "Morecambe",
+                    "logo": "https://media.api-sports.io/football/teams/1375.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50051,
+                "referee": "Thomas Bramall",
+                "timezone": "UTC",
+                "date": "2018-12-22T15:00:00+00:00",
+                "timestamp": 1545490800,
+                "periods": {
+                    "first": 1545490800,
+                    "second": 1545494400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 23",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1367,
+                    "name": "Newport County",
+                    "logo": "https://media.api-sports.io/football/teams/1367.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50064,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2018-12-26T15:00:00+00:00",
+                "timestamp": 1545836400,
+                "periods": {
+                    "first": 1545836400,
+                    "second": 1545840000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Alexandra Stadium",
+                    "city": "Crewe"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 24",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1363,
+                    "name": "Crewe",
+                    "logo": "https://media.api-sports.io/football/teams/1363.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50071,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2018-12-29T15:00:00+00:00",
+                "timestamp": 1546095600,
+                "periods": {
+                    "first": 1546095600,
+                    "second": 1546099200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Abbey Stadium",
+                    "city": "Cambridge"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 25",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1370,
+                    "name": "Cambridge United",
+                    "logo": "https://media.api-sports.io/football/teams/1370.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50087,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2019-01-01T15:00:00+00:00",
+                "timestamp": 1546354800,
+                "periods": {
+                    "first": 1546354800,
+                    "second": 1546358400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 26",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1351,
+                    "name": "Port Vale",
+                    "logo": "https://media.api-sports.io/football/teams/1351.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50100,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2019-02-26T19:45:00+00:00",
+                "timestamp": 1551210300,
+                "periods": {
+                    "first": 1551210300,
+                    "second": 1551213900
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 27",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1364,
+                    "name": "Exeter City",
+                    "logo": "https://media.api-sports.io/football/teams/1364.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50118,
+                "referee": "Ben Toner, England",
+                "timezone": "UTC",
+                "date": "2019-01-12T15:00:00+00:00",
+                "timestamp": 1547305200,
+                "periods": {
+                    "first": 1547305200,
+                    "second": 1547308800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "County Ground",
+                    "city": "Swindon"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 28",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1353,
+                    "name": "Swindon Town",
+                    "logo": "https://media.api-sports.io/football/teams/1353.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50119,
+                "referee": "Mike Dean, England",
+                "timezone": "UTC",
+                "date": "2019-01-19T13:00:00+00:00",
+                "timestamp": 1547902800,
+                "periods": {
+                    "first": 1547902800,
+                    "second": 1547906400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 29",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1365,
+                    "name": "Grimsby",
+                    "logo": "https://media.api-sports.io/football/teams/1365.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50131,
+                "referee": "Dean Whitestone, England",
+                "timezone": "UTC",
+                "date": "2019-01-26T17:30:00+00:00",
+                "timestamp": 1548523800,
+                "periods": {
+                    "first": 1548523800,
+                    "second": 1548527400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Gigg Lane",
+                    "city": "Bury"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 30",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1344,
+                    "name": "Bury",
+                    "logo": "https://media.api-sports.io/football/teams/1344.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50150,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2019-02-02T15:00:00+00:00",
+                "timestamp": 1549119600,
+                "periods": {
+                    "first": 1549119600,
+                    "second": 1549123200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Meadow Lane",
+                    "city": "Nottingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 31",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1376,
+                    "name": "Notts County",
+                    "logo": "https://media.api-sports.io/football/teams/1376.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50160,
+                "referee": "Salisbury Michael, England",
+                "timezone": "UTC",
+                "date": "2019-02-09T15:00:00+00:00",
+                "timestamp": 1549724400,
+                "periods": {
+                    "first": 1549724400,
+                    "second": 1549728000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 32",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1337,
+                    "name": "Northampton",
+                    "logo": "https://media.api-sports.io/football/teams/1337.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50172,
+                "referee": "Jeremy Simpson, England",
+                "timezone": "UTC",
+                "date": "2019-02-16T15:00:00+00:00",
+                "timestamp": 1550329200,
+                "periods": {
+                    "first": 1550329200,
+                    "second": 1550332800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 33",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1368,
+                    "name": "Stevenage",
+                    "logo": "https://media.api-sports.io/football/teams/1368.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50186,
+                "referee": "Martin Coy, England",
+                "timezone": "UTC",
+                "date": "2019-02-23T15:00:00+00:00",
+                "timestamp": 1550934000,
+                "periods": {
+                    "first": 1550934000,
+                    "second": 1550937600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Globe Arena",
+                    "city": "Morecambe"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 34",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1375,
+                    "name": "Morecambe",
+                    "logo": "https://media.api-sports.io/football/teams/1375.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50194,
+                "referee": "Andy Davies, England",
+                "timezone": "UTC",
+                "date": "2019-03-02T15:00:00+00:00",
+                "timestamp": 1551538800,
+                "periods": {
+                    "first": 1551538800,
+                    "second": 1551542400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "The New Lawn",
+                    "city": "Nailsworth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 35",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1378,
+                    "name": "Forest Green",
+                    "logo": "https://media.api-sports.io/football/teams/1378.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50204,
+                "referee": "Scott Oldham, England",
+                "timezone": "UTC",
+                "date": "2019-03-08T19:45:00+00:00",
+                "timestamp": 1552074300,
+                "periods": {
+                    "first": 1552074300,
+                    "second": 1552077900
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 36",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1377,
+                    "name": "Yeovil Town",
+                    "logo": "https://media.api-sports.io/football/teams/1377.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50220,
+                "referee": "Paul Marsden, England",
+                "timezone": "UTC",
+                "date": "2019-03-12T19:45:00+00:00",
+                "timestamp": 1552419900,
+                "periods": {
+                    "first": 1552419900,
+                    "second": 1552423500
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 37",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1349,
+                    "name": "Oldham",
+                    "logo": "https://media.api-sports.io/football/teams/1349.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50227,
+                "referee": "Graham Scott, England",
+                "timezone": "UTC",
+                "date": "2019-03-18T19:45:00+00:00",
+                "timestamp": 1552938300,
+                "periods": {
+                    "first": 1552938300,
+                    "second": 1552941900
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Field Mill",
+                    "city": "Mansfield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 38",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1374,
+                    "name": "Mansfield Town",
+                    "logo": "https://media.api-sports.io/football/teams/1374.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50242,
+                "referee": "Craig Hicks, England",
+                "timezone": "UTC",
+                "date": "2019-03-23T15:00:00+00:00",
+                "timestamp": 1553353200,
+                "periods": {
+                    "first": 1553353200,
+                    "second": 1553356800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Broadfield Stadium",
+                    "city": "Crawley"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 39",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1362,
+                    "name": "Crawley Town",
+                    "logo": "https://media.api-sports.io/football/teams/1362.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50256,
+                "referee": "Brett Huxtable, England",
+                "timezone": "UTC",
+                "date": "2019-03-30T15:00:00+00:00",
+                "timestamp": 1553958000,
+                "periods": {
+                    "first": 1553958000,
+                    "second": 1553961600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 40",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1380,
+                    "name": "Macclesfield",
+                    "logo": "https://media.api-sports.io/football/teams/1380.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50270,
+                "referee": "Kevin Johnson, England",
+                "timezone": "UTC",
+                "date": "2019-04-06T14:00:00+00:00",
+                "timestamp": 1554559200,
+                "periods": {
+                    "first": 1554559200,
+                    "second": 1554562800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Stadium MK",
+                    "city": "Milton Keynes"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 41",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1348,
+                    "name": "Milton Keynes Dons",
+                    "logo": "https://media.api-sports.io/football/teams/1348.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50280,
+                "referee": "Nick Kinseley, England",
+                "timezone": "UTC",
+                "date": "2019-04-13T14:00:00+00:00",
+                "timestamp": 1555164000,
+                "periods": {
+                    "first": 1555164000,
+                    "second": 1555167600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 42",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1372,
+                    "name": "Cheltenham",
+                    "logo": "https://media.api-sports.io/football/teams/1372.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50289,
+                "referee": "Lee Mason, England",
+                "timezone": "UTC",
+                "date": "2019-04-19T14:00:00+00:00",
+                "timestamp": 1555682400,
+                "periods": {
+                    "first": 1555682400,
+                    "second": 1555686000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Brunton Park",
+                    "city": "Carlisle"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 43",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1371,
+                    "name": "Carlisle",
+                    "logo": "https://media.api-sports.io/football/teams/1371.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50303,
+                "referee": "Anthony Backhouse, England",
+                "timezone": "UTC",
+                "date": "2019-04-22T14:00:00+00:00",
+                "timestamp": 1555941600,
+                "periods": {
+                    "first": 1555941600,
+                    "second": 1555945200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 44",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1381,
+                    "name": "Tranmere",
+                    "logo": "https://media.api-sports.io/football/teams/1381.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50318,
+                "referee": "Kevin Johnson, England",
+                "timezone": "UTC",
+                "date": "2019-04-27T14:00:00+00:00",
+                "timestamp": 1556373600,
+                "periods": {
+                    "first": 1556373600,
+                    "second": 1556377200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Rodney Parade",
+                    "city": "Newport"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 45",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1367,
+                    "name": "Newport County",
+                    "logo": "https://media.api-sports.io/football/teams/1367.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 50327,
+                "referee": "Trevor Kettle, England",
+                "timezone": "UTC",
+                "date": "2019-05-04T14:00:00+00:00",
+                "timestamp": 1556978400,
+                "periods": {
+                    "first": 1556978400,
+                    "second": 1556982000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 42,
+                "name": "League Two",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/42.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Regular Season - 46",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1361,
+                    "name": "Colchester",
+                    "logo": "https://media.api-sports.io/football/teams/1361.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 209871,
+                "referee": "John Brooks, England",
+                "timezone": "UTC",
+                "date": "2019-01-05T15:00:00+00:00",
+                "timestamp": 1546700400,
+                "periods": {
+                    "first": 1546700400,
+                    "second": 1546704000
+                },
+                "venue": {
+                    "id": 8560,
+                    "name": "Goodison Park",
+                    "city": "Liverpool"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 45,
+                    "name": "Everton",
+                    "logo": "https://media.api-sports.io/football/teams/45.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 209897,
+                "referee": "Dean Whitestone, England",
+                "timezone": "UTC",
+                "date": "2018-12-01T15:00:00+00:00",
+                "timestamp": 1543676400,
+                "periods": {
+                    "first": 1543676400,
+                    "second": 1543680000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1371,
+                    "name": "Carlisle",
+                    "logo": "https://media.api-sports.io/football/teams/1371.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 209941,
+                "referee": "Graham Salisbury, England",
+                "timezone": "UTC",
+                "date": "2018-11-10T15:00:00+00:00",
+                "timestamp": 1541862000,
+                "periods": {
+                    "first": 1541862000,
+                    "second": 1541865600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1337,
+                    "name": "Northampton",
+                    "logo": "https://media.api-sports.io/football/teams/1337.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 447679,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2018-12-04T19:45:00+00:00",
+                "timestamp": 1543952700,
+                "periods": {
+                    "first": 1543952700,
+                    "second": 1543956300
+                },
+                "venue": {
+                    "id": 490,
+                    "name": "Wham Stadium",
+                    "city": "Accrington, Lancashire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1360,
+                    "name": "Accrington ST",
+                    "logo": "https://media.api-sports.io/football/teams/1360.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": 4,
+                    "away": 2
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 447703,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2018-09-04T18:45:00+00:00",
+                "timestamp": 1536086700,
+                "periods": {
+                    "first": 1536086700,
+                    "second": 1536090300
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sincil Bank Stadium",
+                    "city": "Lincoln, Lincolnshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Group Stage - 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1374,
+                    "name": "Mansfield Town",
+                    "logo": "https://media.api-sports.io/football/teams/1374.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 447737,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2018-10-09T18:45:00+00:00",
+                "timestamp": 1539110700,
+                "periods": {
+                    "first": 1539110700,
+                    "second": 1539114300
+                },
+                "venue": {
+                    "id": 580,
+                    "name": "Glanford Park",
+                    "city": "Scunthorpe"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Group Stage - 6",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1340,
+                    "name": "Scunthorpe",
+                    "logo": "https://media.api-sports.io/football/teams/1340.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": 1,
+                    "away": 3
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 447757,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2018-11-06T19:45:00+00:00",
+                "timestamp": 1541533500,
+                "periods": {
+                    "first": 1541533500,
+                    "second": 1541537100
+                },
+                "venue": {
+                    "id": 549,
+                    "name": "Sincil Bank",
+                    "city": "Lincoln, Lincolnshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "Group Stage - 8",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 7204,
+                    "name": "Wolves U21",
+                    "logo": "https://media.api-sports.io/football/teams/7204.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": 4,
+                    "away": 5
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 454982,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2018-08-28T18:45:00+00:00",
+                "timestamp": 1535481900,
+                "periods": {
+                    "first": 1535481900,
+                    "second": 1535485500
+                },
+                "venue": {
+                    "id": 500,
+                    "name": "Ewood Park",
+                    "city": "Blackburn, Lancashire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 67,
+                    "name": "Blackburn",
+                    "logo": "https://media.api-sports.io/football/teams/67.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 455017,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2018-08-14T18:45:00+00:00",
+                "timestamp": 1534272300,
+                "periods": {
+                    "first": 1534272300,
+                    "second": 1534275900
+                },
+                "venue": {
+                    "id": 572,
+                    "name": "Vale Park",
+                    "city": "Stoke-on-Trent, Staffordshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2018,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1351,
+                    "name": "Port Vale",
+                    "logo": "https://media.api-sports.io/football/teams/1351.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        }
+    ]
+}

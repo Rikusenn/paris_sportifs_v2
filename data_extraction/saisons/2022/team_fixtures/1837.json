@@ -1,0 +1,4075 @@
+{
+    "get": "fixtures",
+    "parameters": {
+        "team": "1837",
+        "season": "2022"
+    },
+    "errors": [],
+    "results": 58,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "fixture": {
+                "id": 888065,
+                "referee": "S. Jackson",
+                "timezone": "UTC",
+                "date": "2022-08-06T14:00:00+00:00",
+                "timestamp": 1659794400,
+                "periods": {
+                    "first": 1659794400,
+                    "second": 1659798000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 1",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1822,
+                    "name": "Eastleigh",
+                    "logo": "https://media.api-sports.io/football/teams/1822.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888078,
+                "referee": "L. Smith",
+                "timezone": "UTC",
+                "date": "2022-08-13T14:00:00+00:00",
+                "timestamp": 1660399200,
+                "periods": {
+                    "first": 1660399200,
+                    "second": 1660402800
+                },
+                "venue": {
+                    "id": 603,
+                    "name": "Huish Park Stadium",
+                    "city": "Yeovil, Somerset"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 2",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1377,
+                    "name": "Yeovil Town",
+                    "logo": "https://media.api-sports.io/football/teams/1377.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888081,
+                "referee": "S. Copeland",
+                "timezone": "UTC",
+                "date": "2022-08-16T18:45:00+00:00",
+                "timestamp": 1660675500,
+                "periods": {
+                    "first": 1660675500,
+                    "second": 1660679100
+                },
+                "venue": {
+                    "id": 11895,
+                    "name": "Technique Stadium",
+                    "city": "Chesterfield, Derbyshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 3",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1345,
+                    "name": "Chesterfield",
+                    "logo": "https://media.api-sports.io/football/teams/1345.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888101,
+                "referee": "D. Richardson",
+                "timezone": "UTC",
+                "date": "2022-08-20T14:00:00+00:00",
+                "timestamp": 1661004000,
+                "periods": {
+                    "first": 1661004000,
+                    "second": 1661007600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 4",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1825,
+                    "name": "Maidstone Utd",
+                    "logo": "https://media.api-sports.io/football/teams/1825.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 5,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 5,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888113,
+                "referee": "R. Ellis",
+                "timezone": "UTC",
+                "date": "2022-08-27T16:20:00+00:00",
+                "timestamp": 1661617200,
+                "periods": {
+                    "first": 1661617200,
+                    "second": 1661620800
+                },
+                "venue": {
+                    "id": 2689,
+                    "name": "The Laithwaite Community Stadium",
+                    "city": "Woking, Surrey"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 5",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1836,
+                    "name": "Woking",
+                    "logo": "https://media.api-sports.io/football/teams/1836.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888125,
+                "referee": "D. Middleton",
+                "timezone": "UTC",
+                "date": "2022-08-30T18:45:00+00:00",
+                "timestamp": 1661885100,
+                "periods": {
+                    "first": 1661885100,
+                    "second": 1661888700
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 6",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1823,
+                    "name": "Gateshead",
+                    "logo": "https://media.api-sports.io/football/teams/1823.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888130,
+                "referee": "G. Parsons",
+                "timezone": "UTC",
+                "date": "2022-09-03T14:00:00+00:00",
+                "timestamp": 1662213600,
+                "periods": {
+                    "first": 1662213600,
+                    "second": 1662217200
+                },
+                "venue": {
+                    "id": 6189,
+                    "name": "Meadowbank Stadium",
+                    "city": "Dorking, Surrey"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 7",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 8659,
+                    "name": "Dorking Wanderers",
+                    "logo": "https://media.api-sports.io/football/teams/8659.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 5
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 5
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888149,
+                "referee": "E. Duckworth",
+                "timezone": "UTC",
+                "date": "2022-11-01T19:45:00+00:00",
+                "timestamp": 1667331900,
+                "periods": {
+                    "first": 1667331900,
+                    "second": 1667335500
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 8",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1838,
+                    "name": "Maidenhead",
+                    "logo": "https://media.api-sports.io/football/teams/1838.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888161,
+                "referee": "J. Miles",
+                "timezone": "UTC",
+                "date": "2022-09-13T18:45:00+00:00",
+                "timestamp": 1663094700,
+                "periods": {
+                    "first": 1663094700,
+                    "second": 1663098300
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 9",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1821,
+                    "name": "Dagenham & Redbridge",
+                    "logo": "https://media.api-sports.io/football/teams/1821.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888172,
+                "referee": "A. Bannister",
+                "timezone": "UTC",
+                "date": "2022-09-17T14:00:00+00:00",
+                "timestamp": 1663423200,
+                "periods": {
+                    "first": 1663423200,
+                    "second": 1663426800
+                },
+                "venue": {
+                    "id": 586,
+                    "name": "Roots Hall",
+                    "city": "Southend-on-Sea, Essex"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 10",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1341,
+                    "name": "Southend",
+                    "logo": "https://media.api-sports.io/football/teams/1341.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888184,
+                "referee": "E. Duckworth",
+                "timezone": "UTC",
+                "date": "2022-09-24T14:00:00+00:00",
+                "timestamp": 1664028000,
+                "periods": {
+                    "first": 1664028000,
+                    "second": 1664031600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 11",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1827,
+                    "name": "Torquay",
+                    "logo": "https://media.api-sports.io/football/teams/1827.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 6,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 6,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888195,
+                "referee": "M. Dicicco",
+                "timezone": "UTC",
+                "date": "2022-10-01T14:00:00+00:00",
+                "timestamp": 1664632800,
+                "periods": {
+                    "first": 1664632800,
+                    "second": 1664636400
+                },
+                "venue": {
+                    "id": 568,
+                    "name": "Boundary Park",
+                    "city": "Oldham, Greater Manchester"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 12",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1349,
+                    "name": "Oldham",
+                    "logo": "https://media.api-sports.io/football/teams/1349.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888206,
+                "referee": "G. Rhodes",
+                "timezone": "UTC",
+                "date": "2022-10-04T18:45:00+00:00",
+                "timestamp": 1664909100,
+                "periods": {
+                    "first": 1664909100,
+                    "second": 1664912700
+                },
+                "venue": {
+                    "id": 567,
+                    "name": "Meadow Lane",
+                    "city": "Nottingham, Nottinghamshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 13",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1376,
+                    "name": "Notts County",
+                    "logo": "https://media.api-sports.io/football/teams/1376.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888220,
+                "referee": "E. Swallow",
+                "timezone": "UTC",
+                "date": "2022-10-08T14:00:00+00:00",
+                "timestamp": 1665237600,
+                "periods": {
+                    "first": 1665237600,
+                    "second": 1665241200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 14",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1369,
+                    "name": "Barnet",
+                    "logo": "https://media.api-sports.io/football/teams/1369.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 7,
+                "away": 5
+            },
+            "score": {
+                "halftime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 7,
+                    "away": 5
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888225,
+                "referee": "A. Quelch",
+                "timezone": "UTC",
+                "date": "2022-10-22T14:00:00+00:00",
+                "timestamp": 1666447200,
+                "periods": {
+                    "first": 1666447200,
+                    "second": 1666450800
+                },
+                "venue": {
+                    "id": 503,
+                    "name": "Meadow Park",
+                    "city": "Borehamwood, Hertfordshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 15",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1830,
+                    "name": "Boreham Wood",
+                    "logo": "https://media.api-sports.io/football/teams/1830.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888244,
+                "referee": "M. Barlow",
+                "timezone": "UTC",
+                "date": "2022-10-25T18:45:00+00:00",
+                "timestamp": 1666723500,
+                "periods": {
+                    "first": 1666723500,
+                    "second": 1666727100
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 16",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1841,
+                    "name": "FC Halifax Town",
+                    "logo": "https://media.api-sports.io/football/teams/1841.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888257,
+                "referee": "S. Simpson",
+                "timezone": "UTC",
+                "date": "2022-10-29T14:00:00+00:00",
+                "timestamp": 1667052000,
+                "periods": {
+                    "first": 1667052000,
+                    "second": 1667055600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 4700,
+                    "name": "Altrincham",
+                    "logo": "https://media.api-sports.io/football/teams/4700.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888265,
+                "referee": "G. Rhodes",
+                "timezone": "UTC",
+                "date": "2022-11-09T19:45:00+00:00",
+                "timestamp": 1668023100,
+                "periods": {
+                    "first": 1668023100,
+                    "second": 1668026700
+                },
+                "venue": {
+                    "id": 18857,
+                    "name": "Glanford Park",
+                    "city": "Scunthorpe"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 18",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1340,
+                    "name": "Scunthorpe",
+                    "logo": "https://media.api-sports.io/football/teams/1340.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888281,
+                "referee": "M. Corlett",
+                "timezone": "UTC",
+                "date": "2022-11-12T15:00:00+00:00",
+                "timestamp": 1668265200,
+                "periods": {
+                    "first": 1668265200,
+                    "second": 1668268800
+                },
+                "venue": {
+                    "id": 19237,
+                    "name": "Ruislip Manor Sports & Social Club",
+                    "city": "Ruislip, Middlesex"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 19",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 8663,
+                    "name": "Wealdstone",
+                    "logo": "https://media.api-sports.io/football/teams/8663.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888293,
+                "referee": "A. Miller",
+                "timezone": "UTC",
+                "date": "2022-11-19T15:00:00+00:00",
+                "timestamp": 1668870000,
+                "periods": {
+                    "first": 1668870000,
+                    "second": 1668873600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 20",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1818,
+                    "name": "Aldershot Town",
+                    "logo": "https://media.api-sports.io/football/teams/1818.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888305,
+                "referee": "L. Smith",
+                "timezone": "UTC",
+                "date": "2023-01-10T19:30:00+00:00",
+                "timestamp": 1673379000,
+                "periods": {
+                    "first": 1673379000,
+                    "second": 1673382600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 21",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1832,
+                    "name": "Bromley",
+                    "logo": "https://media.api-sports.io/football/teams/1832.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888318,
+                "referee": "J. Miles",
+                "timezone": "UTC",
+                "date": "2022-12-03T12:30:00+00:00",
+                "timestamp": 1670070600,
+                "periods": {
+                    "first": 1670070600,
+                    "second": 1670074200
+                },
+                "venue": {
+                    "id": 11929,
+                    "name": "LNER Community Stadium",
+                    "city": "York, North Yorkshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 22",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1828,
+                    "name": "York",
+                    "logo": "https://media.api-sports.io/football/teams/1828.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888322,
+                "referee": "S. Mulhall",
+                "timezone": "UTC",
+                "date": "2022-12-10T15:00:00+00:00",
+                "timestamp": 1670684400,
+                "periods": {
+                    "first": 1670684400,
+                    "second": 1670688000
+                },
+                "venue": {
+                    "id": 530,
+                    "name": "Silverlake Stadium",
+                    "city": "Eastleigh, Hampshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 23",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1822,
+                    "name": "Eastleigh",
+                    "logo": "https://media.api-sports.io/football/teams/1822.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888341,
+                "referee": "S. Tallis",
+                "timezone": "UTC",
+                "date": "2023-02-28T19:45:00+00:00",
+                "timestamp": 1677613500,
+                "periods": {
+                    "first": 1677613500,
+                    "second": 1677617100
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 24",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1345,
+                    "name": "Chesterfield",
+                    "logo": "https://media.api-sports.io/football/teams/1345.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888353,
+                "referee": "G. Rhodes",
+                "timezone": "UTC",
+                "date": "2022-12-26T15:00:00+00:00",
+                "timestamp": 1672066800,
+                "periods": {
+                    "first": 1672066800,
+                    "second": 1672070400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 25",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1834,
+                    "name": "Solihull Moors",
+                    "logo": "https://media.api-sports.io/football/teams/1834.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 5,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 5,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888364,
+                "referee": "A. Quelch",
+                "timezone": "UTC",
+                "date": "2023-01-02T15:00:00+00:00",
+                "timestamp": 1672671600,
+                "periods": {
+                    "first": 1672671600,
+                    "second": 1672675200
+                },
+                "venue": {
+                    "id": 19204,
+                    "name": "ARMCO Arena",
+                    "city": "Solihull, West Midlands"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 26",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1834,
+                    "name": "Solihull Moors",
+                    "logo": "https://media.api-sports.io/football/teams/1834.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888377,
+                "referee": "M. Barlow",
+                "timezone": "UTC",
+                "date": "2023-04-18T18:45:00+00:00",
+                "timestamp": 1681843500,
+                "periods": {
+                    "first": 1681843500,
+                    "second": 1681847100
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 27",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1377,
+                    "name": "Yeovil Town",
+                    "logo": "https://media.api-sports.io/football/teams/1377.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888386,
+                "referee": "A. Ajibola",
+                "timezone": "UTC",
+                "date": "2023-01-21T15:00:00+00:00",
+                "timestamp": 1674313200,
+                "periods": {
+                    "first": 1674313200,
+                    "second": 1674316800
+                },
+                "venue": {
+                    "id": 554,
+                    "name": "Gallagher Stadium",
+                    "city": "Maidstone, Kent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 28",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1825,
+                    "name": "Maidstone Utd",
+                    "logo": "https://media.api-sports.io/football/teams/1825.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888396,
+                "referee": "M. Dicicco",
+                "timezone": "UTC",
+                "date": "2023-01-24T19:45:00+00:00",
+                "timestamp": 1674589500,
+                "periods": {
+                    "first": 1674589500,
+                    "second": 1674593100
+                },
+                "venue": {
+                    "id": 536,
+                    "name": "Gateshead International Stadium",
+                    "city": "Gateshead, Tyne and Wear"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 29",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1823,
+                    "name": "Gateshead",
+                    "logo": "https://media.api-sports.io/football/teams/1823.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888413,
+                "referee": "S. Copeland",
+                "timezone": "UTC",
+                "date": "2023-02-14T19:45:00+00:00",
+                "timestamp": 1676403900,
+                "periods": {
+                    "first": 1676403900,
+                    "second": 1676407500
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 30",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1836,
+                    "name": "Woking",
+                    "logo": "https://media.api-sports.io/football/teams/1836.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888416,
+                "referee": "P. Marsden",
+                "timezone": "UTC",
+                "date": "2023-02-04T17:20:00+00:00",
+                "timestamp": 1675531200,
+                "periods": {
+                    "first": 1675531200,
+                    "second": 1675534800
+                },
+                "venue": {
+                    "id": 3549,
+                    "name": "The J. Davidson Stadium",
+                    "city": "Altrincham, Cheshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 31",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 4700,
+                    "name": "Altrincham",
+                    "logo": "https://media.api-sports.io/football/teams/4700.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888437,
+                "referee": "E. Swallow",
+                "timezone": "UTC",
+                "date": "2023-02-11T15:00:00+00:00",
+                "timestamp": 1676127600,
+                "periods": {
+                    "first": 1676127600,
+                    "second": 1676131200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 32",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 8663,
+                    "name": "Wealdstone",
+                    "logo": "https://media.api-sports.io/football/teams/8663.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888439,
+                "referee": "S. Mulhall",
+                "timezone": "UTC",
+                "date": "2023-02-18T15:00:00+00:00",
+                "timestamp": 1676732400,
+                "periods": {
+                    "first": 1676732400,
+                    "second": 1676736000
+                },
+                "venue": {
+                    "id": 493,
+                    "name": "Electrical Services Stadium",
+                    "city": "Aldershot, Hampshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 33",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1818,
+                    "name": "Aldershot Town",
+                    "logo": "https://media.api-sports.io/football/teams/1818.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888461,
+                "referee": "G. Rollason",
+                "timezone": "UTC",
+                "date": "2023-02-21T19:45:00+00:00",
+                "timestamp": 1677008700,
+                "periods": {
+                    "first": 1677008700,
+                    "second": 1677012300
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 34",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1340,
+                    "name": "Scunthorpe",
+                    "logo": "https://media.api-sports.io/football/teams/1340.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888473,
+                "referee": "A. Bannister",
+                "timezone": "UTC",
+                "date": "2023-02-25T15:00:00+00:00",
+                "timestamp": 1677337200,
+                "periods": {
+                    "first": 1677337200,
+                    "second": 1677340800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 35",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 8659,
+                    "name": "Dorking Wanderers",
+                    "logo": "https://media.api-sports.io/football/teams/8659.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888480,
+                "referee": "A. Dale",
+                "timezone": "UTC",
+                "date": "2023-03-04T17:20:00+00:00",
+                "timestamp": 1677950400,
+                "periods": {
+                    "first": 1677950400,
+                    "second": 1677954000
+                },
+                "venue": {
+                    "id": 553,
+                    "name": "York Road Stadium",
+                    "city": "Maidenhead, Berkshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 36",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1838,
+                    "name": "Maidenhead",
+                    "logo": "https://media.api-sports.io/football/teams/1838.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888489,
+                "referee": "L. Wood",
+                "timezone": "UTC",
+                "date": "2023-03-07T19:45:00+00:00",
+                "timestamp": 1678218300,
+                "periods": {
+                    "first": 1678218300,
+                    "second": 1678221900
+                },
+                "venue": {
+                    "id": 526,
+                    "name": "Chigwell Construction Stadium",
+                    "city": "Dagenham, Essex"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 37",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1821,
+                    "name": "Dagenham & Redbridge",
+                    "logo": "https://media.api-sports.io/football/teams/1821.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888509,
+                "referee": "P. Marsden",
+                "timezone": "UTC",
+                "date": "2023-03-11T15:00:00+00:00",
+                "timestamp": 1678546800,
+                "periods": {
+                    "first": 1678546800,
+                    "second": 1678550400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 38",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1341,
+                    "name": "Southend",
+                    "logo": "https://media.api-sports.io/football/teams/1341.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888512,
+                "referee": "M. Corlett",
+                "timezone": "UTC",
+                "date": "2023-03-18T15:00:00+00:00",
+                "timestamp": 1679151600,
+                "periods": {
+                    "first": 1679151600,
+                    "second": 1679155200
+                },
+                "venue": {
+                    "id": 511,
+                    "name": "Hayes Lane",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 39",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1832,
+                    "name": "Bromley",
+                    "logo": "https://media.api-sports.io/football/teams/1832.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888533,
+                "referee": "D. Watson",
+                "timezone": "UTC",
+                "date": "2023-03-25T15:00:00+00:00",
+                "timestamp": 1679756400,
+                "periods": {
+                    "first": 1679756400,
+                    "second": 1679760000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 40",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1828,
+                    "name": "York",
+                    "logo": "https://media.api-sports.io/football/teams/1828.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888544,
+                "referee": "J. Durkin",
+                "timezone": "UTC",
+                "date": "2023-04-01T14:00:00+00:00",
+                "timestamp": 1680357600,
+                "periods": {
+                    "first": 1680357600,
+                    "second": 1680361200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 41",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1349,
+                    "name": "Oldham",
+                    "logo": "https://media.api-sports.io/football/teams/1349.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 5,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 5,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888552,
+                "referee": "B. Atkinson",
+                "timezone": "UTC",
+                "date": "2023-04-07T14:00:00+00:00",
+                "timestamp": 1680876000,
+                "periods": {
+                    "first": 1680876000,
+                    "second": 1680879600
+                },
+                "venue": {
+                    "id": 539,
+                    "name": "The Shay Stadium",
+                    "city": "Halifax, West Yorkshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 42",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1841,
+                    "name": "FC Halifax Town",
+                    "logo": "https://media.api-sports.io/football/teams/1841.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888568,
+                "referee": "S. Tallis",
+                "timezone": "UTC",
+                "date": "2023-04-10T14:00:00+00:00",
+                "timestamp": 1681135200,
+                "periods": {
+                    "first": 1681135200,
+                    "second": 1681138800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 43",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1376,
+                    "name": "Notts County",
+                    "logo": "https://media.api-sports.io/football/teams/1376.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888572,
+                "referee": "E. Duckworth",
+                "timezone": "UTC",
+                "date": "2023-04-15T11:45:00+00:00",
+                "timestamp": 1681559100,
+                "periods": {
+                    "first": 1681559100,
+                    "second": 1681562700
+                },
+                "venue": {
+                    "id": 496,
+                    "name": "The Hive Stadium",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 44",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1369,
+                    "name": "Barnet",
+                    "logo": "https://media.api-sports.io/football/teams/1369.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888592,
+                "referee": "S. Jackson",
+                "timezone": "UTC",
+                "date": "2023-04-22T17:30:00+00:00",
+                "timestamp": 1682184600,
+                "periods": {
+                    "first": 1682184600,
+                    "second": 1682188200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 45",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1830,
+                    "name": "Boreham Wood",
+                    "logo": "https://media.api-sports.io/football/teams/1830.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 888606,
+                "referee": "G. Rhodes",
+                "timezone": "UTC",
+                "date": "2023-04-29T16:30:00+00:00",
+                "timestamp": 1682785800,
+                "periods": {
+                    "first": 1682785800,
+                    "second": 1682789400
+                },
+                "venue": {
+                    "id": 2692,
+                    "name": "Plainmoor Ground",
+                    "city": "Torquay, Devon"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 43,
+                "name": "National League",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/43.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 46",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1827,
+                    "name": "Torquay",
+                    "logo": "https://media.api-sports.io/football/teams/1827.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 890756,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2022-07-16T14:00:00+00:00",
+                "timestamp": 1657980000,
+                "periods": {
+                    "first": 1657980000,
+                    "second": 1657983600
+                },
+                "venue": {
+                    "id": 2690,
+                    "name": "Lookers Vauxhall Stadium",
+                    "city": "Chester, Cheshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2022,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 4697,
+                    "name": "Nantwich Town",
+                    "logo": "https://media.api-sports.io/football/teams/4697.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 5
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 5
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 891044,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2022-07-30T14:00:00+00:00",
+                "timestamp": 1659189600,
+                "periods": {
+                    "first": 1659189600,
+                    "second": 1659193200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2022,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1380,
+                    "name": "Macclesfield",
+                    "logo": "https://media.api-sports.io/football/teams/1380.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 922373,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2022-07-21T08:00:00+00:00",
+                "timestamp": 1658390400,
+                "periods": {
+                    "first": 1658390400,
+                    "second": 1658394000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Real Club de Golf Campoamor Campo 1",
+                    "city": "Orihuela Costa"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2022,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 537,
+                    "name": "Leganes",
+                    "logo": "https://media.api-sports.io/football/teams/537.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 963957,
+                "referee": "P. Marsden",
+                "timezone": "UTC",
+                "date": "2022-10-15T12:00:00+00:00",
+                "timestamp": 1665835200,
+                "periods": {
+                    "first": 1665835200,
+                    "second": 1665838800
+                },
+                "venue": {
+                    "id": 6181,
+                    "name": "Croft Park",
+                    "city": "Blyth, Northumberland"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "4th Round Qualifying",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 8650,
+                    "name": "Blyth Spartans",
+                    "logo": "https://media.api-sports.io/football/teams/8650.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 966928,
+                "referee": "R. Ellis",
+                "timezone": "UTC",
+                "date": "2022-10-18T19:00:00+00:00",
+                "timestamp": 1666119600,
+                "periods": {
+                    "first": 1666119600,
+                    "second": 1666123200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "4th Round Qualifying Replays",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 8650,
+                    "name": "Blyth Spartans",
+                    "logo": "https://media.api-sports.io/football/teams/8650.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 968064,
+                "referee": "S. Barrott",
+                "timezone": "UTC",
+                "date": "2022-11-06T12:30:00+00:00",
+                "timestamp": 1667737800,
+                "periods": {
+                    "first": 1667737800,
+                    "second": 1667741400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1349,
+                    "name": "Oldham",
+                    "logo": "https://media.api-sports.io/football/teams/1349.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 971859,
+                "referee": "J. Oldham",
+                "timezone": "UTC",
+                "date": "2022-11-26T15:15:00+00:00",
+                "timestamp": 1669475700,
+                "periods": {
+                    "first": 1669475700,
+                    "second": 1669479300
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 7715,
+                    "name": "Farnborough",
+                    "logo": "https://media.api-sports.io/football/teams/7715.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 974217,
+                "referee": "K. Buckley",
+                "timezone": "UTC",
+                "date": "2022-12-21T19:45:00+00:00",
+                "timestamp": 1671651900,
+                "periods": {
+                    "first": 1671651900,
+                    "second": 1671655500
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 47,
+                "name": "FA Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/47.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1340,
+                    "name": "Scunthorpe",
+                    "logo": "https://media.api-sports.io/football/teams/1340.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 976471,
+                "referee": "T. Nield",
+                "timezone": "UTC",
+                "date": "2023-01-07T17:30:00+00:00",
+                "timestamp": 1673112600,
+                "periods": {
+                    "first": 1673112600,
+                    "second": 1673116200
+                },
+                "venue": {
+                    "id": 11896,
+                    "name": "The Coventry Building Society Arena",
+                    "city": "Coventry, West Midlands"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1346,
+                    "name": "Coventry",
+                    "logo": "https://media.api-sports.io/football/teams/1346.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 983616,
+                "referee": "S. Tallis",
+                "timezone": "UTC",
+                "date": "2023-01-13T19:45:00+00:00",
+                "timestamp": 1673639100,
+                "periods": {
+                    "first": 1673639100,
+                    "second": 1673642700
+                },
+                "venue": {
+                    "id": 3549,
+                    "name": "The J. Davidson Stadium",
+                    "city": "Altrincham, Cheshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 47,
+                "name": "FA Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/47.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "4th Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 4700,
+                    "name": "Altrincham",
+                    "logo": "https://media.api-sports.io/football/teams/4700.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 986107,
+                "referee": "D. Whitestone",
+                "timezone": "UTC",
+                "date": "2023-01-29T16:30:00+00:00",
+                "timestamp": 1675009800,
+                "periods": {
+                    "first": 1675009800,
+                    "second": 1675013400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Racecourse Ground",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "4th Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 62,
+                    "name": "Sheffield Utd",
+                    "logo": "https://media.api-sports.io/football/teams/62.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 997632,
+                "referee": "L. Doughty",
+                "timezone": "UTC",
+                "date": "2023-02-07T19:45:00+00:00",
+                "timestamp": 1675799100,
+                "periods": {
+                    "first": 1675799100,
+                    "second": 1675802700
+                },
+                "venue": {
+                    "id": 581,
+                    "name": "Bramall Lane",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "4th Round Replays",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 62,
+                    "name": "Sheffield Utd",
+                    "logo": "https://media.api-sports.io/football/teams/62.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        }
+    ]
+}

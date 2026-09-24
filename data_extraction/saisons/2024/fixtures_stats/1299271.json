@@ -1,0 +1,176 @@
+{
+    "get": "fixtures/statistics",
+    "parameters": {
+        "fixture": "1299271"
+    },
+    "errors": [],
+    "results": 2,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "team": {
+                "id": 47,
+                "name": "Tottenham",
+                "logo": "https://media.api-sports.io/football/teams/47.png"
+            },
+            "statistics": [
+                {
+                    "type": "Shots on Goal",
+                    "value": 11
+                },
+                {
+                    "type": "Shots off Goal",
+                    "value": 4
+                },
+                {
+                    "type": "Total Shots",
+                    "value": 21
+                },
+                {
+                    "type": "Blocked Shots",
+                    "value": 6
+                },
+                {
+                    "type": "Shots insidebox",
+                    "value": 15
+                },
+                {
+                    "type": "Shots outsidebox",
+                    "value": 6
+                },
+                {
+                    "type": "Fouls",
+                    "value": 5
+                },
+                {
+                    "type": "Corner Kicks",
+                    "value": 10
+                },
+                {
+                    "type": "Offsides",
+                    "value": 0
+                },
+                {
+                    "type": "Ball Possession",
+                    "value": "82%"
+                },
+                {
+                    "type": "Yellow Cards",
+                    "value": 1
+                },
+                {
+                    "type": "Red Cards",
+                    "value": null
+                },
+                {
+                    "type": "Goalkeeper Saves",
+                    "value": 0
+                },
+                {
+                    "type": "Total passes",
+                    "value": 806
+                },
+                {
+                    "type": "Passes accurate",
+                    "value": 750
+                },
+                {
+                    "type": "Passes %",
+                    "value": "93%"
+                },
+                {
+                    "type": "expected_goals",
+                    "value": "1.48"
+                },
+                {
+                    "type": "goals_prevented",
+                    "value": "-0.06"
+                }
+            ]
+        },
+        {
+            "team": {
+                "id": 372,
+                "name": "IF Elfsborg",
+                "logo": "https://media.api-sports.io/football/teams/372.png"
+            },
+            "statistics": [
+                {
+                    "type": "Shots on Goal",
+                    "value": 0
+                },
+                {
+                    "type": "Shots off Goal",
+                    "value": 4
+                },
+                {
+                    "type": "Total Shots",
+                    "value": 4
+                },
+                {
+                    "type": "Blocked Shots",
+                    "value": 0
+                },
+                {
+                    "type": "Shots insidebox",
+                    "value": 2
+                },
+                {
+                    "type": "Shots outsidebox",
+                    "value": 2
+                },
+                {
+                    "type": "Fouls",
+                    "value": 11
+                },
+                {
+                    "type": "Corner Kicks",
+                    "value": 0
+                },
+                {
+                    "type": "Offsides",
+                    "value": 2
+                },
+                {
+                    "type": "Ball Possession",
+                    "value": "18%"
+                },
+                {
+                    "type": "Yellow Cards",
+                    "value": 0
+                },
+                {
+                    "type": "Red Cards",
+                    "value": null
+                },
+                {
+                    "type": "Goalkeeper Saves",
+                    "value": 7
+                },
+                {
+                    "type": "Total passes",
+                    "value": 182
+                },
+                {
+                    "type": "Passes accurate",
+                    "value": 120
+                },
+                {
+                    "type": "Passes %",
+                    "value": "66%"
+                },
+                {
+                    "type": "expected_goals",
+                    "value": "0.46"
+                },
+                {
+                    "type": "goals_prevented",
+                    "value": "-0.06"
+                }
+            ]
+        }
+    ]
+}

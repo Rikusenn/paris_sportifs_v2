@@ -1,0 +1,4355 @@
+{
+    "get": "fixtures",
+    "parameters": {
+        "team": "60",
+        "season": "2022"
+    },
+    "errors": [],
+    "results": 62,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "fixture": {
+                "id": 870415,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2022-07-04T17:30:00+00:00",
+                "timestamp": 1656955800,
+                "periods": {
+                    "first": 1656955800,
+                    "second": 1656959400
+                },
+                "venue": {
+                    "id": 4699,
+                    "name": "Estádio Municipal Fernando Cabrita",
+                    "city": "Lagos"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2022,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1373,
+                    "name": "Leyton Orient",
+                    "logo": "https://media.api-sports.io/football/teams/1373.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 870629,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2022-07-09T14:00:00+00:00",
+                "timestamp": 1657375200,
+                "periods": {
+                    "first": 1657375200,
+                    "second": 1657378800
+                },
+                "venue": {
+                    "id": 587,
+                    "name": "The Lamex Stadium",
+                    "city": "Stevenage, Hertfordshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2022,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1368,
+                    "name": "Stevenage",
+                    "logo": "https://media.api-sports.io/football/teams/1368.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 870723,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2022-07-13T18:45:00+00:00",
+                "timestamp": 1657737900,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 11881,
+                    "name": "Sixfields Stadium",
+                    "city": "Northampton, East Midlands"
+                },
+                "status": {
+                    "long": "Match Cancelled",
+                    "short": "CANC",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2022,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1337,
+                    "name": "Northampton",
+                    "logo": "https://media.api-sports.io/football/teams/1337.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 870795,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2022-07-16T14:00:00+00:00",
+                "timestamp": 1657980000,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 11876,
+                    "name": "Mornflake Stadium",
+                    "city": "Crewe, Cheshire"
+                },
+                "status": {
+                    "long": "Match Cancelled",
+                    "short": "CANC",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2022,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1363,
+                    "name": "Crewe",
+                    "logo": "https://media.api-sports.io/football/teams/1363.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 870859,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2022-07-19T18:45:00+00:00",
+                "timestamp": 1658256300,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": 569,
+                    "name": "The Kassam Stadium",
+                    "city": "Oxford, Oxfordshire"
+                },
+                "status": {
+                    "long": "Match Cancelled",
+                    "short": "CANC",
+                    "elapsed": null,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2022,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1338,
+                    "name": "Oxford United",
+                    "logo": "https://media.api-sports.io/football/teams/1338.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": null,
+                "away": null
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": null,
+                    "away": null
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 874680,
+                "referee": "T. Harrington",
+                "timezone": "UTC",
+                "date": "2022-07-30T16:30:00+00:00",
+                "timestamp": 1659198600,
+                "periods": {
+                    "first": 1659198600,
+                    "second": 1659202200
+                },
+                "venue": {
+                    "id": 558,
+                    "name": "Riverside Stadium",
+                    "city": "Middlesbrough"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 1",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 70,
+                    "name": "Middlesbrough",
+                    "logo": "https://media.api-sports.io/football/teams/70.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 874694,
+                "referee": "T. Robinson",
+                "timezone": "UTC",
+                "date": "2022-08-08T19:00:00+00:00",
+                "timestamp": 1659985200,
+                "periods": {
+                    "first": 1659985200,
+                    "second": 1659988800
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 2",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 38,
+                    "name": "Watford",
+                    "logo": "https://media.api-sports.io/football/teams/38.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 874695,
+                "referee": "J. Smith",
+                "timezone": "UTC",
+                "date": "2022-08-14T14:00:00+00:00",
+                "timestamp": 1660485600,
+                "periods": {
+                    "first": 1660485600,
+                    "second": 1660489200
+                },
+                "venue": {
+                    "id": 500,
+                    "name": "Ewood Park",
+                    "city": "Blackburn, Lancashire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 3",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 67,
+                    "name": "Blackburn",
+                    "logo": "https://media.api-sports.io/football/teams/67.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 874718,
+                "referee": "A. Madley",
+                "timezone": "UTC",
+                "date": "2022-08-17T19:00:00+00:00",
+                "timestamp": 1660762800,
+                "periods": {
+                    "first": 1660762800,
+                    "second": 1660766400
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 4",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 43,
+                    "name": "Cardiff",
+                    "logo": "https://media.api-sports.io/football/teams/43.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 877912,
+                "referee": "D. Webb",
+                "timezone": "UTC",
+                "date": "2022-08-11T19:00:00+00:00",
+                "timestamp": 1660244400,
+                "periods": {
+                    "first": 1660244400,
+                    "second": 1660248000
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 62,
+                    "name": "Sheffield Utd",
+                    "logo": "https://media.api-sports.io/football/teams/62.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880778,
+                "referee": "J. Bell",
+                "timezone": "UTC",
+                "date": "2022-08-20T14:00:00+00:00",
+                "timestamp": 1661004000,
+                "periods": {
+                    "first": 1661004000,
+                    "second": 1661007600
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 5",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 64,
+                    "name": "Hull City",
+                    "logo": "https://media.api-sports.io/football/teams/64.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 5,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 5,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880782,
+                "referee": "A. Davies",
+                "timezone": "UTC",
+                "date": "2022-08-27T14:00:00+00:00",
+                "timestamp": 1661608800,
+                "periods": {
+                    "first": 1661608800,
+                    "second": 1661612400
+                },
+                "venue": {
+                    "id": 543,
+                    "name": "John Smith's Stadium",
+                    "city": "Huddersfield, West Yorkshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 6",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 37,
+                    "name": "Huddersfield",
+                    "logo": "https://media.api-sports.io/football/teams/37.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880796,
+                "referee": "A.  Woolmer",
+                "timezone": "UTC",
+                "date": "2022-08-30T18:45:00+00:00",
+                "timestamp": 1661885100,
+                "periods": {
+                    "first": 1661885100,
+                    "second": 1661888700
+                },
+                "venue": {
+                    "id": 599,
+                    "name": "DW Stadium",
+                    "city": "Wigan"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 7",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 61,
+                    "name": "Wigan",
+                    "logo": "https://media.api-sports.io/football/teams/61.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880814,
+                "referee": "J. Linington",
+                "timezone": "UTC",
+                "date": "2022-09-02T19:00:00+00:00",
+                "timestamp": 1662145200,
+                "periods": {
+                    "first": 1662145200,
+                    "second": 1662148800
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 8",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 44,
+                    "name": "Burnley",
+                    "logo": "https://media.api-sports.io/football/teams/44.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880820,
+                "referee": "K. Stroud",
+                "timezone": "UTC",
+                "date": "2022-12-21T19:45:00+00:00",
+                "timestamp": 1671651900,
+                "periods": {
+                    "first": 1671651900,
+                    "second": 1671655500
+                },
+                "venue": {
+                    "id": 11896,
+                    "name": "The Coventry Building Society Arena",
+                    "city": "Coventry, West Midlands"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 9",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1346,
+                    "name": "Coventry",
+                    "logo": "https://media.api-sports.io/football/teams/1346.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880838,
+                "referee": "J. Smith",
+                "timezone": "UTC",
+                "date": "2022-09-14T19:00:00+00:00",
+                "timestamp": 1663182000,
+                "periods": {
+                    "first": 1663182000,
+                    "second": 1663185600
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 10",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880845,
+                "referee": "T. Bramall",
+                "timezone": "UTC",
+                "date": "2022-09-17T14:00:00+00:00",
+                "timestamp": 1663423200,
+                "periods": {
+                    "first": 1663423200,
+                    "second": 1663426800
+                },
+                "venue": {
+                    "id": 565,
+                    "name": "Carrow Road",
+                    "city": "Norwich, Norfolk"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 11",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 71,
+                    "name": "Norwich",
+                    "logo": "https://media.api-sports.io/football/teams/71.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880862,
+                "referee": "G. Scott",
+                "timezone": "UTC",
+                "date": "2022-10-01T14:00:00+00:00",
+                "timestamp": 1664632800,
+                "periods": {
+                    "first": 1664632800,
+                    "second": 1664636400
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 12",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 76,
+                    "name": "Swansea",
+                    "logo": "https://media.api-sports.io/football/teams/76.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880872,
+                "referee": "J. Smith",
+                "timezone": "UTC",
+                "date": "2022-10-05T19:00:00+00:00",
+                "timestamp": 1664996400,
+                "periods": {
+                    "first": 1664996400,
+                    "second": 1665000000
+                },
+                "venue": {
+                    "id": 574,
+                    "name": "Deepdale",
+                    "city": "Preston"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 13",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 59,
+                    "name": "Preston",
+                    "logo": "https://media.api-sports.io/football/teams/59.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880885,
+                "referee": "D. Webb",
+                "timezone": "UTC",
+                "date": "2022-10-08T14:00:00+00:00",
+                "timestamp": 1665237600,
+                "periods": {
+                    "first": 1665237600,
+                    "second": 1665241200
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 14",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1359,
+                    "name": "Luton",
+                    "logo": "https://media.api-sports.io/football/teams/1359.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880894,
+                "referee": "T. Robinson",
+                "timezone": "UTC",
+                "date": "2022-10-15T14:00:00+00:00",
+                "timestamp": 1665842400,
+                "periods": {
+                    "first": 1665842400,
+                    "second": 1665846000
+                },
+                "venue": {
+                    "id": 12052,
+                    "name": "Select Car Leasing Stadium",
+                    "city": "Reading, Berkshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 15",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 53,
+                    "name": "Reading",
+                    "logo": "https://media.api-sports.io/football/teams/53.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880904,
+                "referee": "R. Madley",
+                "timezone": "UTC",
+                "date": "2022-10-18T19:00:00+00:00",
+                "timestamp": 1666119600,
+                "periods": {
+                    "first": 1666119600,
+                    "second": 1666123200
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 16",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 56,
+                    "name": "Bristol City",
+                    "logo": "https://media.api-sports.io/football/teams/56.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880914,
+                "referee": "A. Madley",
+                "timezone": "UTC",
+                "date": "2022-10-22T14:00:00+00:00",
+                "timestamp": 1666447200,
+                "periods": {
+                    "first": 1666447200,
+                    "second": 1666450800
+                },
+                "venue": {
+                    "id": 559,
+                    "name": "The Den",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 58,
+                    "name": "Millwall",
+                    "logo": "https://media.api-sports.io/football/teams/58.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880933,
+                "referee": "D. Whitestone",
+                "timezone": "UTC",
+                "date": "2022-10-29T11:30:00+00:00",
+                "timestamp": 1667043000,
+                "periods": {
+                    "first": 1667043000,
+                    "second": 1667046600
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 18",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 62,
+                    "name": "Sheffield Utd",
+                    "logo": "https://media.api-sports.io/football/teams/62.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880940,
+                "referee": "G. Ward",
+                "timezone": "UTC",
+                "date": "2022-11-01T20:00:00+00:00",
+                "timestamp": 1667332800,
+                "periods": {
+                    "first": 1667332800,
+                    "second": 1667336400
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 19",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1356,
+                    "name": "Blackpool",
+                    "logo": "https://media.api-sports.io/football/teams/1356.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880951,
+                "referee": "T. Bramall",
+                "timezone": "UTC",
+                "date": "2022-11-05T15:00:00+00:00",
+                "timestamp": 1667660400,
+                "periods": {
+                    "first": 1667660400,
+                    "second": 1667664000
+                },
+                "venue": {
+                    "id": 18619,
+                    "name": "Loftus Road",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 20",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 72,
+                    "name": "QPR",
+                    "logo": "https://media.api-sports.io/football/teams/72.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880969,
+                "referee": "J. Bell",
+                "timezone": "UTC",
+                "date": "2022-11-12T15:00:00+00:00",
+                "timestamp": 1668265200,
+                "periods": {
+                    "first": 1668265200,
+                    "second": 1668268800
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 21",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 75,
+                    "name": "Stoke City",
+                    "logo": "https://media.api-sports.io/football/teams/75.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880980,
+                "referee": "J. Linington",
+                "timezone": "UTC",
+                "date": "2022-12-12T20:00:00+00:00",
+                "timestamp": 1670875200,
+                "periods": {
+                    "first": 1670875200,
+                    "second": 1670878800
+                },
+                "venue": {
+                    "id": 589,
+                    "name": "Stadium of Light",
+                    "city": "Sunderland"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 22",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 746,
+                    "name": "Sunderland",
+                    "logo": "https://media.api-sports.io/football/teams/746.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880993,
+                "referee": "J. Busby",
+                "timezone": "UTC",
+                "date": "2022-12-17T15:00:00+00:00",
+                "timestamp": 1671289200,
+                "periods": {
+                    "first": 1671289200,
+                    "second": 1671292800
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 23",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 73,
+                    "name": "Rotherham",
+                    "logo": "https://media.api-sports.io/football/teams/73.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 880995,
+                "referee": "S. Martin",
+                "timezone": "UTC",
+                "date": "2022-12-26T15:00:00+00:00",
+                "timestamp": 1672066800,
+                "periods": {
+                    "first": 1672066800,
+                    "second": 1672070400
+                },
+                "venue": {
+                    "id": 509,
+                    "name": "Ashton Gate",
+                    "city": "Bristol"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 24",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 56,
+                    "name": "Bristol City",
+                    "logo": "https://media.api-sports.io/football/teams/56.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881018,
+                "referee": "A.  Woolmer",
+                "timezone": "UTC",
+                "date": "2022-12-29T20:00:00+00:00",
+                "timestamp": 1672344000,
+                "periods": {
+                    "first": 1672344000,
+                    "second": 1672347600
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 25",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 59,
+                    "name": "Preston",
+                    "logo": "https://media.api-sports.io/football/teams/59.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881029,
+                "referee": "T. Nield",
+                "timezone": "UTC",
+                "date": "2023-01-02T15:00:00+00:00",
+                "timestamp": 1672671600,
+                "periods": {
+                    "first": 1672671600,
+                    "second": 1672675200
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 26",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 53,
+                    "name": "Reading",
+                    "logo": "https://media.api-sports.io/football/teams/53.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881035,
+                "referee": "J. Smith",
+                "timezone": "UTC",
+                "date": "2023-01-14T15:00:00+00:00",
+                "timestamp": 1673708400,
+                "periods": {
+                    "first": 1673708400,
+                    "second": 1673712000
+                },
+                "venue": {
+                    "id": 551,
+                    "name": "Kenilworth Road",
+                    "city": "Luton, Bedfordshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 27",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1359,
+                    "name": "Luton",
+                    "logo": "https://media.api-sports.io/football/teams/1359.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881046,
+                "referee": "J. Gillett",
+                "timezone": "UTC",
+                "date": "2023-01-20T20:00:00+00:00",
+                "timestamp": 1674244800,
+                "periods": {
+                    "first": 1674244800,
+                    "second": 1674248400
+                },
+                "venue": {
+                    "id": 512,
+                    "name": "Turf Moor",
+                    "city": "Burnley"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 28",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 44,
+                    "name": "Burnley",
+                    "logo": "https://media.api-sports.io/football/teams/44.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881066,
+                "referee": "R. Welch",
+                "timezone": "UTC",
+                "date": "2023-03-07T20:00:00+00:00",
+                "timestamp": 1678219200,
+                "periods": {
+                    "first": 1678219200,
+                    "second": 1678222800
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 29",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 61,
+                    "name": "Wigan",
+                    "logo": "https://media.api-sports.io/football/teams/61.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881078,
+                "referee": "G. Ward",
+                "timezone": "UTC",
+                "date": "2023-02-03T20:00:00+00:00",
+                "timestamp": 1675454400,
+                "periods": {
+                    "first": 1675454400,
+                    "second": 1675458000
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 30",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1346,
+                    "name": "Coventry",
+                    "logo": "https://media.api-sports.io/football/teams/1346.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881079,
+                "referee": "J. Linington",
+                "timezone": "UTC",
+                "date": "2023-02-10T20:00:00+00:00",
+                "timestamp": 1676059200,
+                "periods": {
+                    "first": 1676059200,
+                    "second": 1676062800
+                },
+                "venue": {
+                    "id": 12596,
+                    "name": "St Andrew's Stadium",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 31",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881102,
+                "referee": "D. Webb",
+                "timezone": "UTC",
+                "date": "2023-02-15T20:00:00+00:00",
+                "timestamp": 1676491200,
+                "periods": {
+                    "first": 1676491200,
+                    "second": 1676494800
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 32",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 67,
+                    "name": "Blackburn",
+                    "logo": "https://media.api-sports.io/football/teams/67.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881113,
+                "referee": "T. Robinson",
+                "timezone": "UTC",
+                "date": "2023-02-20T20:00:00+00:00",
+                "timestamp": 1676923200,
+                "periods": {
+                    "first": 1676923200,
+                    "second": 1676926800
+                },
+                "venue": {
+                    "id": 596,
+                    "name": "Vicarage Road",
+                    "city": "Watford"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 33",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 38,
+                    "name": "Watford",
+                    "logo": "https://media.api-sports.io/football/teams/38.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881126,
+                "referee": "D. Bond",
+                "timezone": "UTC",
+                "date": "2023-02-25T15:00:00+00:00",
+                "timestamp": 1677337200,
+                "periods": {
+                    "first": 1677337200,
+                    "second": 1677340800
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 34",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 70,
+                    "name": "Middlesbrough",
+                    "logo": "https://media.api-sports.io/football/teams/70.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881131,
+                "referee": "J. Linington",
+                "timezone": "UTC",
+                "date": "2023-03-03T20:00:00+00:00",
+                "timestamp": 1677873600,
+                "periods": {
+                    "first": 1677873600,
+                    "second": 1677877200
+                },
+                "venue": {
+                    "id": 12051,
+                    "name": "The MKM Stadium",
+                    "city": "Hull"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 35",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 64,
+                    "name": "Hull City",
+                    "logo": "https://media.api-sports.io/football/teams/64.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881150,
+                "referee": "D. Whitestone",
+                "timezone": "UTC",
+                "date": "2023-03-11T15:00:00+00:00",
+                "timestamp": 1678546800,
+                "periods": {
+                    "first": 1678546800,
+                    "second": 1678550400
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 36",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 37,
+                    "name": "Huddersfield",
+                    "logo": "https://media.api-sports.io/football/teams/37.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881158,
+                "referee": "L. Doughty",
+                "timezone": "UTC",
+                "date": "2023-03-15T19:45:00+00:00",
+                "timestamp": 1678909500,
+                "periods": {
+                    "first": 1678909500,
+                    "second": 1678913100
+                },
+                "venue": {
+                    "id": 516,
+                    "name": "Cardiff City Stadium",
+                    "city": "Caerdydd"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 37",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 43,
+                    "name": "Cardiff",
+                    "logo": "https://media.api-sports.io/football/teams/43.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881170,
+                "referee": "D. Whitestone",
+                "timezone": "UTC",
+                "date": "2023-04-26T19:00:00+00:00",
+                "timestamp": 1682535600,
+                "periods": {
+                    "first": 1682535600,
+                    "second": 1682539200
+                },
+                "venue": {
+                    "id": 581,
+                    "name": "Bramall Lane",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 38",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 62,
+                    "name": "Sheffield Utd",
+                    "logo": "https://media.api-sports.io/football/teams/62.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881185,
+                "referee": "J. Simpson",
+                "timezone": "UTC",
+                "date": "2023-04-01T14:00:00+00:00",
+                "timestamp": 1680357600,
+                "periods": {
+                    "first": 1680357600,
+                    "second": 1680361200
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 39",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 58,
+                    "name": "Millwall",
+                    "logo": "https://media.api-sports.io/football/teams/58.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881193,
+                "referee": "T. Robinson",
+                "timezone": "UTC",
+                "date": "2023-04-07T12:00:00+00:00",
+                "timestamp": 1680868800,
+                "periods": {
+                    "first": 1680868800,
+                    "second": 1680872400
+                },
+                "venue": {
+                    "id": 578,
+                    "name": "AESSEAL New York Stadium",
+                    "city": "Rotherham, South Yorkshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 40",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 73,
+                    "name": "Rotherham",
+                    "logo": "https://media.api-sports.io/football/teams/73.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881209,
+                "referee": "M. Donohue",
+                "timezone": "UTC",
+                "date": "2023-04-10T14:00:00+00:00",
+                "timestamp": 1681135200,
+                "periods": {
+                    "first": 1681135200,
+                    "second": 1681138800
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 41",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 72,
+                    "name": "QPR",
+                    "logo": "https://media.api-sports.io/football/teams/72.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881219,
+                "referee": "A.  Woolmer",
+                "timezone": "UTC",
+                "date": "2023-04-15T14:00:00+00:00",
+                "timestamp": 1681567200,
+                "periods": {
+                    "first": 1681567200,
+                    "second": 1681570800
+                },
+                "venue": {
+                    "id": 588,
+                    "name": "bet365 Stadium",
+                    "city": "Stoke-on-Trent, Staffordshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 42",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 75,
+                    "name": "Stoke City",
+                    "logo": "https://media.api-sports.io/football/teams/75.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881223,
+                "referee": "S. Martin",
+                "timezone": "UTC",
+                "date": "2023-04-18T18:45:00+00:00",
+                "timestamp": 1681843500,
+                "periods": {
+                    "first": 1681843500,
+                    "second": 1681847100
+                },
+                "venue": {
+                    "id": 501,
+                    "name": "Bloomfield Road",
+                    "city": "Blackpool, Lancashire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 43",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1356,
+                    "name": "Blackpool",
+                    "logo": "https://media.api-sports.io/football/teams/1356.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881245,
+                "referee": "J. Busby",
+                "timezone": "UTC",
+                "date": "2023-04-23T11:00:00+00:00",
+                "timestamp": 1682247600,
+                "periods": {
+                    "first": 1682247600,
+                    "second": 1682251200
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 44",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 746,
+                    "name": "Sunderland",
+                    "logo": "https://media.api-sports.io/football/teams/746.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881258,
+                "referee": "R. Madley",
+                "timezone": "UTC",
+                "date": "2023-04-29T16:30:00+00:00",
+                "timestamp": 1682785800,
+                "periods": {
+                    "first": 1682785800,
+                    "second": 1682789400
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 45",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 71,
+                    "name": "Norwich",
+                    "logo": "https://media.api-sports.io/football/teams/71.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 881268,
+                "referee": "K. Stroud",
+                "timezone": "UTC",
+                "date": "2023-05-08T14:00:00+00:00",
+                "timestamp": 1683554400,
+                "periods": {
+                    "first": 1683554400,
+                    "second": 1683558000
+                },
+                "venue": {
+                    "id": 12273,
+                    "name": "Swansea.com Stadium",
+                    "city": "Swansea"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "Regular Season - 46",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 76,
+                    "name": "Swansea",
+                    "logo": "https://media.api-sports.io/football/teams/76.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 890583,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2022-07-13T18:45:00+00:00",
+                "timestamp": 1657737900,
+                "periods": {
+                    "first": 1657737900,
+                    "second": 1657741500
+                },
+                "venue": {
+                    "id": 11881,
+                    "name": "Sixfields Stadium",
+                    "city": "Northampton, East Midlands"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2022,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1337,
+                    "name": "Northampton",
+                    "logo": "https://media.api-sports.io/football/teams/1337.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 890736,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2022-07-16T14:00:00+00:00",
+                "timestamp": 1657980000,
+                "periods": {
+                    "first": 1657980000,
+                    "second": 1657983600
+                },
+                "venue": {
+                    "id": 11876,
+                    "name": "Mornflake Stadium",
+                    "city": "Crewe, Cheshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2022,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1363,
+                    "name": "Crewe",
+                    "logo": "https://media.api-sports.io/football/teams/1363.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 890862,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2022-07-19T18:45:00+00:00",
+                "timestamp": 1658256300,
+                "periods": {
+                    "first": 1658256300,
+                    "second": 1658259900
+                },
+                "venue": {
+                    "id": 569,
+                    "name": "The Kassam Stadium",
+                    "city": "Oxford, Oxfordshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2022,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1338,
+                    "name": "Oxford United",
+                    "logo": "https://media.api-sports.io/football/teams/1338.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 890960,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2022-07-23T14:00:00+00:00",
+                "timestamp": 1658584800,
+                "periods": {
+                    "first": 1658584800,
+                    "second": 1658588400
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2022,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 159,
+                    "name": "Hertha Berlin",
+                    "logo": "https://media.api-sports.io/football/teams/159.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 922230,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2022-07-13T18:45:00+00:00",
+                "timestamp": 1657737900,
+                "periods": {
+                    "first": 1657737900,
+                    "second": 1657741500
+                },
+                "venue": {
+                    "id": 11881,
+                    "name": "Sixfields Stadium",
+                    "city": "Northampton, East Midlands"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2022,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1337,
+                    "name": "Northampton",
+                    "logo": "https://media.api-sports.io/football/teams/1337.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 933930,
+                "referee": "R. Madley",
+                "timezone": "UTC",
+                "date": "2022-08-23T18:45:00+00:00",
+                "timestamp": 1661280300,
+                "periods": {
+                    "first": 1661280300,
+                    "second": 1661283900
+                },
+                "venue": {
+                    "id": 527,
+                    "name": "Pride Park Stadium",
+                    "city": "Derby"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 69,
+                    "name": "Derby",
+                    "logo": "https://media.api-sports.io/football/teams/69.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 976463,
+                "referee": "R. Welch",
+                "timezone": "UTC",
+                "date": "2023-01-07T15:00:00+00:00",
+                "timestamp": 1673103600,
+                "periods": {
+                    "first": 1673103600,
+                    "second": 1673107200
+                },
+                "venue": {
+                    "id": 11895,
+                    "name": "Technique Stadium",
+                    "city": "Chesterfield, Derbyshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1345,
+                    "name": "Chesterfield",
+                    "logo": "https://media.api-sports.io/football/teams/1345.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 977150,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2022-12-02T11:00:00+00:00",
+                "timestamp": 1669978800,
+                "periods": {
+                    "first": 1669978800,
+                    "second": 1669982400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Oliva Nova Golf & Beach Resort Campo 1",
+                    "city": "Oliva"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2022,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 797,
+                    "name": "Elche",
+                    "logo": "https://media.api-sports.io/football/teams/797.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 986116,
+                "referee": "T. Robinson",
+                "timezone": "UTC",
+                "date": "2023-01-17T20:00:00+00:00",
+                "timestamp": 1673985600,
+                "periods": {
+                    "first": 1673985600,
+                    "second": 1673989200
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "3rd Round Replays",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1345,
+                    "name": "Chesterfield",
+                    "logo": "https://media.api-sports.io/football/teams/1345.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 990833,
+                "referee": "M. Donohue",
+                "timezone": "UTC",
+                "date": "2023-01-28T15:00:00+00:00",
+                "timestamp": 1674918000,
+                "periods": {
+                    "first": 1674918000,
+                    "second": 1674921600
+                },
+                "venue": {
+                    "id": 509,
+                    "name": "Ashton Gate",
+                    "city": "Bristol"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2022,
+                "round": "4th Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 56,
+                    "name": "Bristol City",
+                    "logo": "https://media.api-sports.io/football/teams/56.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        }
+    ]
+}

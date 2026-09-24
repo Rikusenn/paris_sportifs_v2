@@ -1,0 +1,160 @@
+{
+    "get": "fixtures/statistics",
+    "parameters": {
+        "fixture": "611913"
+    },
+    "errors": [],
+    "results": 2,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "team": {
+                "id": 1373,
+                "name": "Leyton Orient",
+                "logo": "https://media.api-sports.io/football/teams/1373.png"
+            },
+            "statistics": [
+                {
+                    "type": "Shots on Goal",
+                    "value": 11
+                },
+                {
+                    "type": "Shots off Goal",
+                    "value": 6
+                },
+                {
+                    "type": "Total Shots",
+                    "value": 20
+                },
+                {
+                    "type": "Blocked Shots",
+                    "value": 3
+                },
+                {
+                    "type": "Shots insidebox",
+                    "value": 13
+                },
+                {
+                    "type": "Shots outsidebox",
+                    "value": 7
+                },
+                {
+                    "type": "Fouls",
+                    "value": 4
+                },
+                {
+                    "type": "Corner Kicks",
+                    "value": 8
+                },
+                {
+                    "type": "Offsides",
+                    "value": 1
+                },
+                {
+                    "type": "Ball Possession",
+                    "value": "35%"
+                },
+                {
+                    "type": "Yellow Cards",
+                    "value": null
+                },
+                {
+                    "type": "Red Cards",
+                    "value": null
+                },
+                {
+                    "type": "Goalkeeper Saves",
+                    "value": 9
+                },
+                {
+                    "type": "Total passes",
+                    "value": 323
+                },
+                {
+                    "type": "Passes accurate",
+                    "value": 231
+                },
+                {
+                    "type": "Passes %",
+                    "value": "72%"
+                }
+            ]
+        },
+        {
+            "team": {
+                "id": 1357,
+                "name": "Plymouth",
+                "logo": "https://media.api-sports.io/football/teams/1357.png"
+            },
+            "statistics": [
+                {
+                    "type": "Shots on Goal",
+                    "value": 11
+                },
+                {
+                    "type": "Shots off Goal",
+                    "value": 11
+                },
+                {
+                    "type": "Total Shots",
+                    "value": 27
+                },
+                {
+                    "type": "Blocked Shots",
+                    "value": 5
+                },
+                {
+                    "type": "Shots insidebox",
+                    "value": 16
+                },
+                {
+                    "type": "Shots outsidebox",
+                    "value": 11
+                },
+                {
+                    "type": "Fouls",
+                    "value": 5
+                },
+                {
+                    "type": "Corner Kicks",
+                    "value": 5
+                },
+                {
+                    "type": "Offsides",
+                    "value": 4
+                },
+                {
+                    "type": "Ball Possession",
+                    "value": "65%"
+                },
+                {
+                    "type": "Yellow Cards",
+                    "value": null
+                },
+                {
+                    "type": "Red Cards",
+                    "value": null
+                },
+                {
+                    "type": "Goalkeeper Saves",
+                    "value": 8
+                },
+                {
+                    "type": "Total passes",
+                    "value": 593
+                },
+                {
+                    "type": "Passes accurate",
+                    "value": 514
+                },
+                {
+                    "type": "Passes %",
+                    "value": "87%"
+                }
+            ]
+        }
+    ]
+}

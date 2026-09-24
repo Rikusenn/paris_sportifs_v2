@@ -1,0 +1,3865 @@
+{
+    "get": "fixtures",
+    "parameters": {
+        "team": "74",
+        "season": "2024"
+    },
+    "errors": [],
+    "results": 55,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "fixture": {
+                "id": 1209527,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2024-07-06T14:00:00+00:00",
+                "timestamp": 1720274400,
+                "periods": {
+                    "first": 1720274400,
+                    "second": 1720278000
+                },
+                "venue": {
+                    "id": 3526,
+                    "name": "The Impact Arena",
+                    "city": "Alfreton, Derbyshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2024,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 4677,
+                    "name": "Alfreton Town",
+                    "logo": "https://media.api-sports.io/football/teams/4677.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1215853,
+                "referee": "L. Smith",
+                "timezone": "UTC",
+                "date": "2024-08-11T15:00:00+00:00",
+                "timestamp": 1723388400,
+                "periods": {
+                    "first": 1723388400,
+                    "second": 1723392000
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 1",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1215863,
+                "referee": "D. Whitestone",
+                "timezone": "UTC",
+                "date": "2024-08-18T11:00:00+00:00",
+                "timestamp": 1723978800,
+                "periods": {
+                    "first": 1723978800,
+                    "second": 1723982400
+                },
+                "venue": {
+                    "id": 589,
+                    "name": "Stadium of Light",
+                    "city": "Sunderland"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 2",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 746,
+                    "name": "Sunderland",
+                    "logo": "https://media.api-sports.io/football/teams/746.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1215874,
+                "referee": "S. Hooper",
+                "timezone": "UTC",
+                "date": "2024-08-23T19:00:00+00:00",
+                "timestamp": 1724439600,
+                "periods": {
+                    "first": 1724439600,
+                    "second": 1724443200
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 3",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 63,
+                    "name": "Leeds",
+                    "logo": "https://media.api-sports.io/football/teams/63.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1215885,
+                "referee": "L. Doughty",
+                "timezone": "UTC",
+                "date": "2024-08-31T14:00:00+00:00",
+                "timestamp": 1725112800,
+                "periods": {
+                    "first": 1725112800,
+                    "second": 1725116400
+                },
+                "venue": {
+                    "id": 559,
+                    "name": "The Den",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 4",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 58,
+                    "name": "Millwall",
+                    "logo": "https://media.api-sports.io/football/teams/58.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1215900,
+                "referee": "O. Langford",
+                "timezone": "UTC",
+                "date": "2024-09-14T14:00:00+00:00",
+                "timestamp": 1726322400,
+                "periods": {
+                    "first": 1726322400,
+                    "second": 1726326000
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 5",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 72,
+                    "name": "QPR",
+                    "logo": "https://media.api-sports.io/football/teams/72.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1215907,
+                "referee": "G. Ward",
+                "timezone": "UTC",
+                "date": "2024-09-21T14:00:00+00:00",
+                "timestamp": 1726927200,
+                "periods": {
+                    "first": 1726927200,
+                    "second": 1726930800
+                },
+                "venue": {
+                    "id": 551,
+                    "name": "Kenilworth Road",
+                    "city": "Luton, Bedfordshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 6",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1359,
+                    "name": "Luton",
+                    "logo": "https://media.api-sports.io/football/teams/1359.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1215924,
+                "referee": "B. Toner",
+                "timezone": "UTC",
+                "date": "2024-09-28T11:30:00+00:00",
+                "timestamp": 1727523000,
+                "periods": {
+                    "first": 1727523000,
+                    "second": 1727526600
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 7",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1215935,
+                "referee": "A. Backhouse",
+                "timezone": "UTC",
+                "date": "2024-10-02T19:00:00+00:00",
+                "timestamp": 1727895600,
+                "periods": {
+                    "first": 1727895600,
+                    "second": 1727899200
+                },
+                "venue": {
+                    "id": 20106,
+                    "name": "Ashton Gate Stadium",
+                    "city": "Bristol"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 8",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 56,
+                    "name": "Bristol City",
+                    "logo": "https://media.api-sports.io/football/teams/56.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1215941,
+                "referee": "D. Whitestone",
+                "timezone": "UTC",
+                "date": "2024-10-05T14:00:00+00:00",
+                "timestamp": 1728136800,
+                "periods": {
+                    "first": 1728136800,
+                    "second": 1728140400
+                },
+                "venue": {
+                    "id": 11896,
+                    "name": "The Coventry Building Society Arena",
+                    "city": "Coventry, West Midlands"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 9",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1346,
+                    "name": "Coventry",
+                    "logo": "https://media.api-sports.io/football/teams/1346.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1215961,
+                "referee": "M. Salisbury",
+                "timezone": "UTC",
+                "date": "2024-10-19T14:00:00+00:00",
+                "timestamp": 1729346400,
+                "periods": {
+                    "first": 1729346400,
+                    "second": 1729350000
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 10",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 44,
+                    "name": "Burnley",
+                    "logo": "https://media.api-sports.io/football/teams/44.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1215969,
+                "referee": "M. Donohue",
+                "timezone": "UTC",
+                "date": "2024-10-22T18:45:00+00:00",
+                "timestamp": 1729622700,
+                "periods": {
+                    "first": 1729622700,
+                    "second": 1729626300
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 11",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 76,
+                    "name": "Swansea",
+                    "logo": "https://media.api-sports.io/football/teams/76.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1215981,
+                "referee": "T. Robinson",
+                "timezone": "UTC",
+                "date": "2024-10-25T19:00:00+00:00",
+                "timestamp": 1729882800,
+                "periods": {
+                    "first": 1729882800,
+                    "second": 1729886400
+                },
+                "venue": {
+                    "id": 573,
+                    "name": "Fratton Park",
+                    "city": "Portsmouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 12",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1355,
+                    "name": "Portsmouth",
+                    "logo": "https://media.api-sports.io/football/teams/1355.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1215997,
+                "referee": "S. Allison",
+                "timezone": "UTC",
+                "date": "2024-11-02T15:00:00+00:00",
+                "timestamp": 1730559600,
+                "periods": {
+                    "first": 1730559600,
+                    "second": 1730563200
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 13",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 38,
+                    "name": "Watford",
+                    "logo": "https://media.api-sports.io/football/teams/38.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 6
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 6
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216004,
+                "referee": "S. Martin",
+                "timezone": "UTC",
+                "date": "2024-11-05T19:45:00+00:00",
+                "timestamp": 1730835900,
+                "periods": {
+                    "first": 1730835900,
+                    "second": 1730839500
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 14",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 71,
+                    "name": "Norwich",
+                    "logo": "https://media.api-sports.io/football/teams/71.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216019,
+                "referee": "L. Smith",
+                "timezone": "UTC",
+                "date": "2024-11-10T12:30:00+00:00",
+                "timestamp": 1731241800,
+                "periods": {
+                    "first": 1731241800,
+                    "second": 1731245400
+                },
+                "venue": {
+                    "id": 581,
+                    "name": "Bramall Lane",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 15",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 62,
+                    "name": "Sheffield Utd",
+                    "logo": "https://media.api-sports.io/football/teams/62.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216032,
+                "referee": "A. Kitchen",
+                "timezone": "UTC",
+                "date": "2024-11-23T12:30:00+00:00",
+                "timestamp": 1732365000,
+                "periods": {
+                    "first": 1732365000,
+                    "second": 1732368600
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 16",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 43,
+                    "name": "Cardiff",
+                    "logo": "https://media.api-sports.io/football/teams/43.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216036,
+                "referee": "O. Langford",
+                "timezone": "UTC",
+                "date": "2024-11-26T19:45:00+00:00",
+                "timestamp": 1732650300,
+                "periods": {
+                    "first": 1732650300,
+                    "second": 1732653900
+                },
+                "venue": {
+                    "id": 12051,
+                    "name": "The MKM Stadium",
+                    "city": "Hull"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 64,
+                    "name": "Hull City",
+                    "logo": "https://media.api-sports.io/football/teams/64.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216050,
+                "referee": "J. Busby",
+                "timezone": "UTC",
+                "date": "2024-12-01T15:00:00+00:00",
+                "timestamp": 1733065200,
+                "periods": {
+                    "first": 1733065200,
+                    "second": 1733068800
+                },
+                "venue": {
+                    "id": 527,
+                    "name": "Pride Park Stadium",
+                    "city": "Derby"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 18",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 69,
+                    "name": "Derby",
+                    "logo": "https://media.api-sports.io/football/teams/69.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216068,
+                "referee": "R. Madley",
+                "timezone": "UTC",
+                "date": "2024-12-07T12:30:00+00:00",
+                "timestamp": 1733574600,
+                "periods": {
+                    "first": 1733574600,
+                    "second": 1733578200
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 19",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 59,
+                    "name": "Preston",
+                    "logo": "https://media.api-sports.io/football/teams/59.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216077,
+                "referee": "J. Smith",
+                "timezone": "UTC",
+                "date": "2024-12-10T19:45:00+00:00",
+                "timestamp": 1733859900,
+                "periods": {
+                    "first": 1733859900,
+                    "second": 1733863500
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 20",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 67,
+                    "name": "Blackburn",
+                    "logo": "https://media.api-sports.io/football/teams/67.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216089,
+                "referee": "S. Martin",
+                "timezone": "UTC",
+                "date": "2024-12-14T15:00:00+00:00",
+                "timestamp": 1734188400,
+                "periods": {
+                    "first": 1734188400,
+                    "second": 1734192000
+                },
+                "venue": {
+                    "id": 569,
+                    "name": "The Kassam Stadium",
+                    "city": "Oxford, Oxfordshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 21",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1338,
+                    "name": "Oxford United",
+                    "logo": "https://media.api-sports.io/football/teams/1338.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216104,
+                "referee": "S. Allison",
+                "timezone": "UTC",
+                "date": "2024-12-21T12:30:00+00:00",
+                "timestamp": 1734784200,
+                "periods": {
+                    "first": 1734784200,
+                    "second": 1734787800
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 22",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 75,
+                    "name": "Stoke City",
+                    "logo": "https://media.api-sports.io/football/teams/75.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216111,
+                "referee": "A. Backhouse",
+                "timezone": "UTC",
+                "date": "2024-12-26T15:00:00+00:00",
+                "timestamp": 1735225200,
+                "periods": {
+                    "first": 1735225200,
+                    "second": 1735228800
+                },
+                "venue": {
+                    "id": 558,
+                    "name": "Riverside Stadium",
+                    "city": "Middlesbrough"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 23",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 70,
+                    "name": "Middlesbrough",
+                    "logo": "https://media.api-sports.io/football/teams/70.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216126,
+                "referee": "S. Gill",
+                "timezone": "UTC",
+                "date": "2024-12-29T12:30:00+00:00",
+                "timestamp": 1735475400,
+                "periods": {
+                    "first": 1735475400,
+                    "second": 1735479000
+                },
+                "venue": {
+                    "id": 574,
+                    "name": "Deepdale",
+                    "city": "Preston"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 24",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 59,
+                    "name": "Preston",
+                    "logo": "https://media.api-sports.io/football/teams/59.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216140,
+                "referee": "L. Smith",
+                "timezone": "UTC",
+                "date": "2025-01-01T15:00:00+00:00",
+                "timestamp": 1735743600,
+                "periods": {
+                    "first": 1735743600,
+                    "second": 1735747200
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 25",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 69,
+                    "name": "Derby",
+                    "logo": "https://media.api-sports.io/football/teams/69.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216150,
+                "referee": "R. Jones",
+                "timezone": "UTC",
+                "date": "2025-01-04T15:00:00+00:00",
+                "timestamp": 1736002800,
+                "periods": {
+                    "first": 1736002800,
+                    "second": 1736006400
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 26",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 58,
+                    "name": "Millwall",
+                    "logo": "https://media.api-sports.io/football/teams/58.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216159,
+                "referee": "D. Webb",
+                "timezone": "UTC",
+                "date": "2025-01-19T12:00:00+00:00",
+                "timestamp": 1737288000,
+                "periods": {
+                    "first": 1737288000,
+                    "second": 1737291600
+                },
+                "venue": {
+                    "id": 546,
+                    "name": "Elland Road",
+                    "city": "Leeds, West Yorkshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 27",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 63,
+                    "name": "Leeds",
+                    "logo": "https://media.api-sports.io/football/teams/63.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216178,
+                "referee": "J. Linington",
+                "timezone": "UTC",
+                "date": "2025-01-22T19:45:00+00:00",
+                "timestamp": 1737575100,
+                "periods": {
+                    "first": 1737575100,
+                    "second": 1737578700
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 28",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 56,
+                    "name": "Bristol City",
+                    "logo": "https://media.api-sports.io/football/teams/56.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216186,
+                "referee": "S. Allison",
+                "timezone": "UTC",
+                "date": "2025-01-25T15:00:00+00:00",
+                "timestamp": 1737817200,
+                "periods": {
+                    "first": 1737817200,
+                    "second": 1737820800
+                },
+                "venue": {
+                    "id": 20414,
+                    "name": "MATRADE Loftus Road",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 29",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 72,
+                    "name": "QPR",
+                    "logo": "https://media.api-sports.io/football/teams/72.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216200,
+                "referee": "B. Toner",
+                "timezone": "UTC",
+                "date": "2025-02-01T15:00:00+00:00",
+                "timestamp": 1738422000,
+                "periods": {
+                    "first": 1738422000,
+                    "second": 1738425600
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 30",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1359,
+                    "name": "Luton",
+                    "logo": "https://media.api-sports.io/football/teams/1359.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216214,
+                "referee": "T. Nield",
+                "timezone": "UTC",
+                "date": "2025-02-08T12:30:00+00:00",
+                "timestamp": 1739017800,
+                "periods": {
+                    "first": 1739017800,
+                    "second": 1739021400
+                },
+                "venue": {
+                    "id": 597,
+                    "name": "The Hawthorns",
+                    "city": "West Bromwich"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 31",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216221,
+                "referee": "E. Bell",
+                "timezone": "UTC",
+                "date": "2025-02-12T19:45:00+00:00",
+                "timestamp": 1739389500,
+                "periods": {
+                    "first": 1739389500,
+                    "second": 1739393100
+                },
+                "venue": {
+                    "id": 12273,
+                    "name": "Swansea.com Stadium",
+                    "city": "Swansea"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 32",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 76,
+                    "name": "Swansea",
+                    "logo": "https://media.api-sports.io/football/teams/76.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216237,
+                "referee": "J. Smith",
+                "timezone": "UTC",
+                "date": "2025-02-15T15:00:00+00:00",
+                "timestamp": 1739631600,
+                "periods": {
+                    "first": 1739631600,
+                    "second": 1739635200
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 33",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1346,
+                    "name": "Coventry",
+                    "logo": "https://media.api-sports.io/football/teams/1346.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216240,
+                "referee": "S. Martin",
+                "timezone": "UTC",
+                "date": "2025-02-21T20:00:00+00:00",
+                "timestamp": 1740168000,
+                "periods": {
+                    "first": 1740168000,
+                    "second": 1740171600
+                },
+                "venue": {
+                    "id": 512,
+                    "name": "Turf Moor",
+                    "city": "Burnley"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 34",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 44,
+                    "name": "Burnley",
+                    "logo": "https://media.api-sports.io/football/teams/44.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216261,
+                "referee": "W. Finnie",
+                "timezone": "UTC",
+                "date": "2025-02-28T20:00:00+00:00",
+                "timestamp": 1740772800,
+                "periods": {
+                    "first": 1740772800,
+                    "second": 1740776400
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 35",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 746,
+                    "name": "Sunderland",
+                    "logo": "https://media.api-sports.io/football/teams/746.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216268,
+                "referee": "B. Toner",
+                "timezone": "UTC",
+                "date": "2025-03-08T15:00:00+00:00",
+                "timestamp": 1741446000,
+                "periods": {
+                    "first": 1741446000,
+                    "second": 1741449600
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 36",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216284,
+                "referee": "B. Speedie",
+                "timezone": "UTC",
+                "date": "2025-03-11T19:45:00+00:00",
+                "timestamp": 1741722300,
+                "periods": {
+                    "first": 1741722300,
+                    "second": 1741725900
+                },
+                "venue": {
+                    "id": 565,
+                    "name": "Carrow Road",
+                    "city": "Norwich, Norfolk"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 37",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 71,
+                    "name": "Norwich",
+                    "logo": "https://media.api-sports.io/football/teams/71.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216296,
+                "referee": "A. Kitchen",
+                "timezone": "UTC",
+                "date": "2025-03-16T12:30:00+00:00",
+                "timestamp": 1742128200,
+                "periods": {
+                    "first": 1742128200,
+                    "second": 1742131800
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 38",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 62,
+                    "name": "Sheffield Utd",
+                    "logo": "https://media.api-sports.io/football/teams/62.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216300,
+                "referee": "S. Allison",
+                "timezone": "UTC",
+                "date": "2025-03-29T15:00:00+00:00",
+                "timestamp": 1743260400,
+                "periods": {
+                    "first": 1743260400,
+                    "second": 1743264000
+                },
+                "venue": {
+                    "id": 516,
+                    "name": "Cardiff City Stadium",
+                    "city": "Caerdydd"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 2
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 39",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 43,
+                    "name": "Cardiff",
+                    "logo": "https://media.api-sports.io/football/teams/43.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216320,
+                "referee": "O. Langford",
+                "timezone": "UTC",
+                "date": "2025-04-05T14:00:00+00:00",
+                "timestamp": 1743861600,
+                "periods": {
+                    "first": 1743861600,
+                    "second": 1743865200
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 40",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 64,
+                    "name": "Hull City",
+                    "logo": "https://media.api-sports.io/football/teams/64.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216323,
+                "referee": "W. Finnie",
+                "timezone": "UTC",
+                "date": "2025-04-08T18:45:00+00:00",
+                "timestamp": 1744137900,
+                "periods": {
+                    "first": 1744137900,
+                    "second": 1744141500
+                },
+                "venue": {
+                    "id": 500,
+                    "name": "Ewood Park",
+                    "city": "Blackburn, Lancashire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 41",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 67,
+                    "name": "Blackburn",
+                    "logo": "https://media.api-sports.io/football/teams/67.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216344,
+                "referee": "A. Davies",
+                "timezone": "UTC",
+                "date": "2025-04-12T14:00:00+00:00",
+                "timestamp": 1744466400,
+                "periods": {
+                    "first": 1744466400,
+                    "second": 1744470000
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 42",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1338,
+                    "name": "Oxford United",
+                    "logo": "https://media.api-sports.io/football/teams/1338.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216356,
+                "referee": "S. Martin",
+                "timezone": "UTC",
+                "date": "2025-04-18T14:00:00+00:00",
+                "timestamp": 1744984800,
+                "periods": {
+                    "first": 1744984800,
+                    "second": 1744988400
+                },
+                "venue": {
+                    "id": 588,
+                    "name": "bet365 Stadium",
+                    "city": "Stoke-on-Trent, Staffordshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 43",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 75,
+                    "name": "Stoke City",
+                    "logo": "https://media.api-sports.io/football/teams/75.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216368,
+                "referee": "R. Madley",
+                "timezone": "UTC",
+                "date": "2025-04-21T14:00:00+00:00",
+                "timestamp": 1745244000,
+                "periods": {
+                    "first": 1745244000,
+                    "second": 1745247600
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 44",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 70,
+                    "name": "Middlesbrough",
+                    "logo": "https://media.api-sports.io/football/teams/70.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216381,
+                "referee": "L. Doughty",
+                "timezone": "UTC",
+                "date": "2025-04-26T14:00:00+00:00",
+                "timestamp": 1745676000,
+                "periods": {
+                    "first": 1745676000,
+                    "second": 1745679600
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 45",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1355,
+                    "name": "Portsmouth",
+                    "logo": "https://media.api-sports.io/football/teams/1355.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216393,
+                "referee": "S. Martin",
+                "timezone": "UTC",
+                "date": "2025-05-03T11:30:00+00:00",
+                "timestamp": 1746271800,
+                "periods": {
+                    "first": 1746271800,
+                    "second": 1746275400
+                },
+                "venue": {
+                    "id": 596,
+                    "name": "Vicarage Road",
+                    "city": "Watford"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 40,
+                "name": "Championship",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/40.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 46",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 38,
+                    "name": "Watford",
+                    "logo": "https://media.api-sports.io/football/teams/38.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1218738,
+                "referee": "T. Nield",
+                "timezone": "UTC",
+                "date": "2024-08-14T18:45:00+00:00",
+                "timestamp": 1723661100,
+                "periods": {
+                    "first": 1723661100,
+                    "second": 1723664700
+                },
+                "venue": {
+                    "id": 12051,
+                    "name": "The MKM Stadium",
+                    "city": "Hull"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 64,
+                    "name": "Hull City",
+                    "logo": "https://media.api-sports.io/football/teams/64.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1225750,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2024-08-03T12:00:00+00:00",
+                "timestamp": 1722686400,
+                "periods": {
+                    "first": 1722686400,
+                    "second": 1722690000
+                },
+                "venue": {
+                    "id": 582,
+                    "name": "Hillsborough",
+                    "city": "Sheffield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2024,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 537,
+                    "name": "Leganes",
+                    "logo": "https://media.api-sports.io/football/teams/537.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1244915,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2024-07-20T14:00:00+00:00",
+                "timestamp": 1721484000,
+                "periods": {
+                    "first": 1721484000,
+                    "second": 1721487600
+                },
+                "venue": {
+                    "id": 148,
+                    "name": "Red Bull Arena",
+                    "city": "Wals-Siezenheim"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2024,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 571,
+                    "name": "Red Bull Salzburg",
+                    "logo": "https://media.api-sports.io/football/teams/571.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1253009,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2024-07-26T12:00:00+00:00",
+                "timestamp": 1721995200,
+                "periods": {
+                    "first": 1721995200,
+                    "second": 1721998800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Parkstadion Zell am Ziller",
+                    "city": "Zell am Ziller"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2024,
+                "round": "Club Friendlies 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 162,
+                    "name": "Werder Bremen",
+                    "logo": "https://media.api-sports.io/football/teams/162.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1287658,
+                "referee": "M. Corlett",
+                "timezone": "UTC",
+                "date": "2024-08-27T18:45:00+00:00",
+                "timestamp": 1724784300,
+                "periods": {
+                    "first": 1724784300,
+                    "second": 1724787900
+                },
+                "venue": {
+                    "id": 538,
+                    "name": "Blundell Park",
+                    "city": "Cleethorpes, North East Lincolnshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1365,
+                    "name": "Grimsby",
+                    "logo": "https://media.api-sports.io/football/teams/1365.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 5
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 5
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1298647,
+                "referee": "T. Kirk",
+                "timezone": "UTC",
+                "date": "2024-09-17T18:45:00+00:00",
+                "timestamp": 1726598700,
+                "periods": {
+                    "first": 1726598700,
+                    "second": 1726602300
+                },
+                "venue": {
+                    "id": 501,
+                    "name": "Bloomfield Road",
+                    "city": "Blackpool, Lancashire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1356,
+                    "name": "Blackpool",
+                    "logo": "https://media.api-sports.io/football/teams/1356.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1309279,
+                "referee": "W. Finnie",
+                "timezone": "UTC",
+                "date": "2024-10-29T20:00:00+00:00",
+                "timestamp": 1730232000,
+                "periods": {
+                    "first": 1730232000,
+                    "second": 1730235600
+                },
+                "venue": {
+                    "id": 10503,
+                    "name": "Gtech Community Stadium",
+                    "city": "Brentford, Middlesex"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Round of 16",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 55,
+                    "name": "Brentford",
+                    "logo": "https://media.api-sports.io/football/teams/55.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "penalty": {
+                    "home": 5,
+                    "away": 4
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1318858,
+                "referee": "T. Kirk",
+                "timezone": "UTC",
+                "date": "2025-01-11T18:00:00+00:00",
+                "timestamp": 1736618400,
+                "periods": {
+                    "first": 1736618400,
+                    "second": 1736622000
+                },
+                "venue": {
+                    "id": 11896,
+                    "name": "The Coventry Building Society Arena",
+                    "city": "Coventry, West Midlands"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1346,
+                    "name": "Coventry",
+                    "logo": "https://media.api-sports.io/football/teams/1346.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 74,
+                    "name": "Sheffield Wednesday",
+                    "logo": "https://media.api-sports.io/football/teams/74.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "penalty": {
+                    "home": 4,
+                    "away": 3
+                }
+            }
+        }
+    ]
+}

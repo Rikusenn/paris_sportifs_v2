@@ -1,0 +1,4145 @@
+{
+    "get": "fixtures",
+    "parameters": {
+        "team": "748",
+        "season": "2025"
+    },
+    "errors": [],
+    "results": 59,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "fixture": {
+                "id": 1387107,
+                "referee": "E. Duckworth",
+                "timezone": "UTC",
+                "date": "2025-08-02T14:00:00+00:00",
+                "timestamp": 1754143200,
+                "periods": {
+                    "first": 1754143200,
+                    "second": 1754146800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 1",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1374,
+                    "name": "Mansfield Town",
+                    "logo": "https://media.api-sports.io/football/teams/1374.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387116,
+                "referee": "D. Rock",
+                "timezone": "UTC",
+                "date": "2025-08-09T14:00:00+00:00",
+                "timestamp": 1754748000,
+                "periods": {
+                    "first": 1754748000,
+                    "second": 1754751600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Oakwell",
+                    "city": "Barnsley"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 2",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 747,
+                    "name": "Barnsley",
+                    "logo": "https://media.api-sports.io/football/teams/747.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387130,
+                "referee": "S. Oldham",
+                "timezone": "UTC",
+                "date": "2025-08-16T11:30:00+00:00",
+                "timestamp": 1755343800,
+                "periods": {
+                    "first": 1755343800,
+                    "second": 1755347400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 14
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 3",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1351,
+                    "name": "Port Vale",
+                    "logo": "https://media.api-sports.io/football/teams/1351.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387147,
+                "referee": "Ross Joyce",
+                "timezone": "UTC",
+                "date": "2025-11-04T19:45:00+00:00",
+                "timestamp": 1762285500,
+                "periods": {
+                    "first": 1762285500,
+                    "second": 1762289100
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Aesseal New York Stadium",
+                    "city": "Rotherham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 4",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 73,
+                    "name": "Rotherham",
+                    "logo": "https://media.api-sports.io/football/teams/73.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387160,
+                "referee": "S. Stockbridge",
+                "timezone": "UTC",
+                "date": "2025-08-23T14:00:00+00:00",
+                "timestamp": 1755957600,
+                "periods": {
+                    "first": 1755957600,
+                    "second": 1755961200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Edgeley Park",
+                    "city": "Stockport"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 5",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 4686,
+                    "name": "Stockport County",
+                    "logo": "https://media.api-sports.io/football/teams/4686.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387166,
+                "referee": "Peter Wright, England",
+                "timezone": "UTC",
+                "date": "2025-08-30T14:00:00+00:00",
+                "timestamp": 1756562400,
+                "periods": {
+                    "first": 1756562400,
+                    "second": 1756566000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 6",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1359,
+                    "name": "Luton",
+                    "logo": "https://media.api-sports.io/football/teams/1359.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387186,
+                "referee": "Jacob Miles, England",
+                "timezone": "UTC",
+                "date": "2025-09-30T18:45:00+00:00",
+                "timestamp": 1759257900,
+                "periods": {
+                    "first": 1759257900,
+                    "second": 1759261500
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Cardiff City Stadium",
+                    "city": "Cardiff"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 11
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 7",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 43,
+                    "name": "Cardiff",
+                    "logo": "https://media.api-sports.io/football/teams/43.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387190,
+                "referee": "Matthew Corlett, England",
+                "timezone": "UTC",
+                "date": "2025-09-13T14:00:00+00:00",
+                "timestamp": 1757772000,
+                "periods": {
+                    "first": 1757772000,
+                    "second": 1757775600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 8",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387202,
+                "referee": "Andrew Humphries, England",
+                "timezone": "UTC",
+                "date": "2025-09-20T14:00:00+00:00",
+                "timestamp": 1758376800,
+                "periods": {
+                    "first": 1758376800,
+                    "second": 1758380400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "John Smit",
+                    "city": "Huddersfield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 9",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 37,
+                    "name": "Huddersfield",
+                    "logo": "https://media.api-sports.io/football/teams/37.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387214,
+                "referee": "Tom Reeves, England",
+                "timezone": "UTC",
+                "date": "2025-09-27T14:00:00+00:00",
+                "timestamp": 1758981600,
+                "periods": {
+                    "first": 1758981600,
+                    "second": 1758985200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 10",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387225,
+                "referee": "Thomas Parsons, England",
+                "timezone": "UTC",
+                "date": "2025-10-04T11:30:00+00:00",
+                "timestamp": 1759577400,
+                "periods": {
+                    "first": 1759577400,
+                    "second": 1759581000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Eco-Power Stadium",
+                    "city": "Doncaster"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 11",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1354,
+                    "name": "Doncaster",
+                    "logo": "https://media.api-sports.io/football/teams/1354.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387237,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-10-11T14:00:00+00:00",
+                "timestamp": 1760191200,
+                "periods": {
+                    "first": 1760191200,
+                    "second": 1760194800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 10
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 12",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387249,
+                "referee": "Elliot Bell, England",
+                "timezone": "UTC",
+                "date": "2025-10-18T11:30:00+00:00",
+                "timestamp": 1760787000,
+                "periods": {
+                    "first": 1760787000,
+                    "second": 1760790600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 13",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1350,
+                    "name": "Peterborough",
+                    "logo": "https://media.api-sports.io/football/teams/1350.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387259,
+                "referee": "Ben Atkinson, England",
+                "timezone": "UTC",
+                "date": "2025-10-25T14:00:00+00:00",
+                "timestamp": 1761400800,
+                "periods": {
+                    "first": 1761400800,
+                    "second": 1761404400
+                },
+                "venue": {
+                    "id": 12456,
+                    "name": "The Cherry Red Records Stadium",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 14",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1333,
+                    "name": "AFC Wimbledon",
+                    "logo": "https://media.api-sports.io/football/teams/1333.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387272,
+                "referee": "Craig Hicks, England",
+                "timezone": "UTC",
+                "date": "2025-11-08T15:00:00+00:00",
+                "timestamp": 1762614000,
+                "periods": {
+                    "first": 1762614000,
+                    "second": 1762617600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Valley Parade",
+                    "city": "Bradford"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 15",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1343,
+                    "name": "Bradford",
+                    "logo": "https://media.api-sports.io/football/teams/1343.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387285,
+                "referee": "Lee Swabey, England",
+                "timezone": "UTC",
+                "date": "2025-11-15T15:00:00+00:00",
+                "timestamp": 1763218800,
+                "periods": {
+                    "first": 1763218800,
+                    "second": 1763222400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 16",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1356,
+                    "name": "Blackpool",
+                    "logo": "https://media.api-sports.io/football/teams/1356.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387298,
+                "referee": "P. Howard",
+                "timezone": "UTC",
+                "date": "2026-03-03T19:45:00+00:00",
+                "timestamp": 1772567100,
+                "periods": {
+                    "first": 1772567100,
+                    "second": 1772570700
+                },
+                "venue": {
+                    "id": null,
+                    "name": "St James Park",
+                    "city": "Exeter"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1364,
+                    "name": "Exeter City",
+                    "logo": "https://media.api-sports.io/football/teams/1364.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387309,
+                "referee": "Paul Howard, England",
+                "timezone": "UTC",
+                "date": "2025-11-29T15:00:00+00:00",
+                "timestamp": 1764428400,
+                "periods": {
+                    "first": 1764428400,
+                    "second": 1764432000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 18",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1373,
+                    "name": "Leyton Orient",
+                    "logo": "https://media.api-sports.io/football/teams/1373.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387327,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-12-02T19:45:00+00:00",
+                "timestamp": 1764704700,
+                "periods": {
+                    "first": 1764704700,
+                    "second": 1764708300
+                },
+                "venue": {
+                    "id": null,
+                    "name": "The Brick Community Stadium",
+                    "city": "Wigan"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 19",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 61,
+                    "name": "Wigan",
+                    "logo": "https://media.api-sports.io/football/teams/61.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387336,
+                "referee": "Neil Hair, England",
+                "timezone": "UTC",
+                "date": "2025-12-13T15:00:00+00:00",
+                "timestamp": 1765638000,
+                "periods": {
+                    "first": 1765638000,
+                    "second": 1765641600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 14
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 20",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1358,
+                    "name": "Wycombe",
+                    "logo": "https://media.api-sports.io/football/teams/1358.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387351,
+                "referee": "Scott Oldham, England",
+                "timezone": "UTC",
+                "date": "2025-12-20T12:30:00+00:00",
+                "timestamp": 1766233800,
+                "periods": {
+                    "first": 1766233800,
+                    "second": 1766237400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Lamex Stadium",
+                    "city": "Stevenage"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 21",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1368,
+                    "name": "Stevenage",
+                    "logo": "https://media.api-sports.io/football/teams/1368.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387360,
+                "referee": "Sam Mulhall, England",
+                "timezone": "UTC",
+                "date": "2025-12-26T15:00:00+00:00",
+                "timestamp": 1766761200,
+                "periods": {
+                    "first": 1766761200,
+                    "second": 1766764800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 22",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1337,
+                    "name": "Northampton",
+                    "logo": "https://media.api-sports.io/football/teams/1337.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 5,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 4,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 5,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387372,
+                "referee": "Richie Watkins,",
+                "timezone": "UTC",
+                "date": "2025-12-29T19:45:00+00:00",
+                "timestamp": 1767037500,
+                "periods": {
+                    "first": 1767037500,
+                    "second": 1767041100
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 23",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 61,
+                    "name": "Wigan",
+                    "logo": "https://media.api-sports.io/football/teams/61.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387386,
+                "referee": "Tom Reeves, England",
+                "timezone": "UTC",
+                "date": "2026-01-01T15:00:00+00:00",
+                "timestamp": 1767279600,
+                "periods": {
+                    "first": 1767279600,
+                    "second": 1767283200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Select Car Leasing Stadium",
+                    "city": "Reading"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 24",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 53,
+                    "name": "Reading",
+                    "logo": "https://media.api-sports.io/football/teams/53.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387396,
+                "referee": "Oliver Yates, England",
+                "timezone": "UTC",
+                "date": "2026-01-04T15:00:00+00:00",
+                "timestamp": 1767538800,
+                "periods": {
+                    "first": 1767538800,
+                    "second": 1767542400
+                },
+                "venue": {
+                    "id": 571,
+                    "name": "Home Park",
+                    "city": "Plymouth"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 25",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1357,
+                    "name": "Plymouth",
+                    "logo": "https://media.api-sports.io/football/teams/1357.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387406,
+                "referee": "C. Breakspear",
+                "timezone": "UTC",
+                "date": "2026-02-03T19:45:00+00:00",
+                "timestamp": 1770147900,
+                "periods": {
+                    "first": 1770147900,
+                    "second": 1770151500
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 26",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1354,
+                    "name": "Doncaster",
+                    "logo": "https://media.api-sports.io/football/teams/1354.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387417,
+                "referee": "Simon Mather, England",
+                "timezone": "UTC",
+                "date": "2026-01-17T15:00:00+00:00",
+                "timestamp": 1768662000,
+                "periods": {
+                    "first": 1768662000,
+                    "second": 1768665600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 27",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 37,
+                    "name": "Huddersfield",
+                    "logo": "https://media.api-sports.io/football/teams/37.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387431,
+                "referee": "Matthew Corlett, England",
+                "timezone": "UTC",
+                "date": "2026-01-22T20:00:00+00:00",
+                "timestamp": 1769112000,
+                "periods": {
+                    "first": 1769112000,
+                    "second": 1769115600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "LNER stadium",
+                    "city": "Lincoln"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 28",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387440,
+                "referee": "T. Parsons",
+                "timezone": "UTC",
+                "date": "2026-01-27T19:45:00+00:00",
+                "timestamp": 1769543100,
+                "periods": {
+                    "first": 1769543100,
+                    "second": 1769546700
+                },
+                "venue": {
+                    "id": 19923,
+                    "name": "Toughsheet Community Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 29",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387462,
+                "referee": "M. Coy",
+                "timezone": "UTC",
+                "date": "2026-01-31T15:00:00+00:00",
+                "timestamp": 1769871600,
+                "periods": {
+                    "first": 1769871600,
+                    "second": 1769875200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 30",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 43,
+                    "name": "Cardiff",
+                    "logo": "https://media.api-sports.io/football/teams/43.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387471,
+                "referee": "W. Finnie",
+                "timezone": "UTC",
+                "date": "2026-02-07T12:31:00+00:00",
+                "timestamp": 1770467460,
+                "periods": {
+                    "first": 1770467460,
+                    "second": 1770471060
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Vale Park",
+                    "city": "Stoke on Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 31",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1351,
+                    "name": "Port Vale",
+                    "logo": "https://media.api-sports.io/football/teams/1351.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387478,
+                "referee": "S. Parkinson",
+                "timezone": "UTC",
+                "date": "2026-02-24T19:45:00+00:00",
+                "timestamp": 1771962300,
+                "periods": {
+                    "first": 1771962300,
+                    "second": 1771965900
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 32",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 4686,
+                    "name": "Stockport County",
+                    "logo": "https://media.api-sports.io/football/teams/4686.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387490,
+                "referee": "A. Byrne",
+                "timezone": "UTC",
+                "date": "2026-02-17T19:45:00+00:00",
+                "timestamp": 1771357500,
+                "periods": {
+                    "first": 1771357500,
+                    "second": 1771361100
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 33",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 73,
+                    "name": "Rotherham",
+                    "logo": "https://media.api-sports.io/football/teams/73.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387502,
+                "referee": "S. Stockbridge",
+                "timezone": "UTC",
+                "date": "2026-02-21T15:00:00+00:00",
+                "timestamp": 1771686000,
+                "periods": {
+                    "first": 1771686000,
+                    "second": 1771689600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Kenilworth Road",
+                    "city": "Luton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 34",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1359,
+                    "name": "Luton",
+                    "logo": "https://media.api-sports.io/football/teams/1359.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387521,
+                "referee": "A. Chilowicz",
+                "timezone": "UTC",
+                "date": "2026-02-28T15:00:00+00:00",
+                "timestamp": 1772290800,
+                "periods": {
+                    "first": 1772290800,
+                    "second": 1772294400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Adams Park",
+                    "city": "High Wycombe"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 35",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1358,
+                    "name": "Wycombe",
+                    "logo": "https://media.api-sports.io/football/teams/1358.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387528,
+                "referee": "C. Hicks",
+                "timezone": "UTC",
+                "date": "2026-03-07T15:00:00+00:00",
+                "timestamp": 1772895600,
+                "periods": {
+                    "first": 1772895600,
+                    "second": 1772899200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 36",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1368,
+                    "name": "Stevenage",
+                    "logo": "https://media.api-sports.io/football/teams/1368.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387539,
+                "referee": "L. Swabey",
+                "timezone": "UTC",
+                "date": "2026-03-14T15:00:00+00:00",
+                "timestamp": 1773500400,
+                "periods": {
+                    "first": 1773500400,
+                    "second": 1773504000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sixfields Stadium",
+                    "city": "Northampton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 37",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1337,
+                    "name": "Northampton",
+                    "logo": "https://media.api-sports.io/football/teams/1337.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387552,
+                "referee": "E. Duckworth",
+                "timezone": "UTC",
+                "date": "2026-03-17T19:45:00+00:00",
+                "timestamp": 1773776700,
+                "periods": {
+                    "first": 1773776700,
+                    "second": 1773780300
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 38",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 53,
+                    "name": "Reading",
+                    "logo": "https://media.api-sports.io/football/teams/53.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387561,
+                "referee": "C. Brook",
+                "timezone": "UTC",
+                "date": "2026-03-21T15:00:00+00:00",
+                "timestamp": 1774105200,
+                "periods": {
+                    "first": 1774105200,
+                    "second": 1774108800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 10
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 39",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1343,
+                    "name": "Bradford",
+                    "logo": "https://media.api-sports.io/football/teams/1343.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387571,
+                "referee": "M. Coy",
+                "timezone": "UTC",
+                "date": "2026-03-28T15:00:00+00:00",
+                "timestamp": 1774710000,
+                "periods": {
+                    "first": 1774710000,
+                    "second": 1774713600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Bloomfield Road",
+                    "city": "Blackpool"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 10
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 40",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1356,
+                    "name": "Blackpool",
+                    "logo": "https://media.api-sports.io/football/teams/1356.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387585,
+                "referee": "K. Dowle",
+                "timezone": "UTC",
+                "date": "2026-04-03T14:00:00+00:00",
+                "timestamp": 1775224800,
+                "periods": {
+                    "first": 1775224800,
+                    "second": 1775228400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 41",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 747,
+                    "name": "Barnsley",
+                    "logo": "https://media.api-sports.io/football/teams/747.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387600,
+                "referee": "M. Russell",
+                "timezone": "UTC",
+                "date": "2026-04-06T14:00:00+00:00",
+                "timestamp": 1775484000,
+                "periods": {
+                    "first": 1775484000,
+                    "second": 1775487600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "One Call Stadium",
+                    "city": "Mansfield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 42",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1374,
+                    "name": "Mansfield Town",
+                    "logo": "https://media.api-sports.io/football/teams/1374.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387609,
+                "referee": "M. Woods",
+                "timezone": "UTC",
+                "date": "2026-04-11T14:00:00+00:00",
+                "timestamp": 1775916000,
+                "periods": {
+                    "first": 1775916000,
+                    "second": 1775919600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 43",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1333,
+                    "name": "AFC Wimbledon",
+                    "logo": "https://media.api-sports.io/football/teams/1333.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387626,
+                "referee": "S. Copeland",
+                "timezone": "UTC",
+                "date": "2026-04-19T12:00:00+00:00",
+                "timestamp": 1776600000,
+                "periods": {
+                    "first": 1776600000,
+                    "second": 1776603600
+                },
+                "venue": {
+                    "id": 570,
+                    "name": "Weston Homes Stadium",
+                    "city": "Peterborough"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 44",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1350,
+                    "name": "Peterborough",
+                    "logo": "https://media.api-sports.io/football/teams/1350.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387633,
+                "referee": "E. Bell",
+                "timezone": "UTC",
+                "date": "2026-04-25T14:00:00+00:00",
+                "timestamp": 1777125600,
+                "periods": {
+                    "first": 1777125600,
+                    "second": 1777129200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 45",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1364,
+                    "name": "Exeter City",
+                    "logo": "https://media.api-sports.io/football/teams/1364.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1387647,
+                "referee": "P. Howard",
+                "timezone": "UTC",
+                "date": "2026-05-02T14:00:00+00:00",
+                "timestamp": 1777730400,
+                "periods": {
+                    "first": 1777730400,
+                    "second": 1777734000
+                },
+                "venue": {
+                    "id": 18618,
+                    "name": "Brisbane Road",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 11
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Regular Season - 46",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1373,
+                    "name": "Leyton Orient",
+                    "logo": "https://media.api-sports.io/football/teams/1373.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1393286,
+                "referee": "Simon Mather, England",
+                "timezone": "UTC",
+                "date": "2025-08-19T18:45:00+00:00",
+                "timestamp": 1755629100,
+                "periods": {
+                    "first": 1755629100,
+                    "second": 1755632700
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Prenton Park",
+                    "city": "Birkenhead"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1381,
+                    "name": "Tranmere",
+                    "logo": "https://media.api-sports.io/football/teams/1381.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": 4,
+                    "away": 5
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1402919,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-07-08T18:00:00+00:00",
+                "timestamp": 1751997600,
+                "periods": {
+                    "first": 1751997600,
+                    "second": 1752001200
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2025,
+                "round": "Club Friendlies 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1345,
+                    "name": "Chesterfield",
+                    "logo": "https://media.api-sports.io/football/teams/1345.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 5,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 5,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1403437,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-07-19T14:00:00+00:00",
+                "timestamp": 1752933600,
+                "periods": {
+                    "first": 1752933600,
+                    "second": 1752937200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2025,
+                "round": "Club Friendlies 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1411446,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-07-22T18:45:00+00:00",
+                "timestamp": 1753209900,
+                "periods": {
+                    "first": 1753209900,
+                    "second": 1753213500
+                },
+                "venue": {
+                    "id": null,
+                    "name": null,
+                    "city": null
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 1
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2025,
+                "round": "Club Friendlies 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 62,
+                    "name": "Sheffield Utd",
+                    "logo": "https://media.api-sports.io/football/teams/62.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1411726,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-07-26T14:00:00+00:00",
+                "timestamp": 1753538400,
+                "periods": {
+                    "first": 1753538400,
+                    "second": 1753542000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 3
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2025,
+                "round": "Club Friendlies 5",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 69,
+                    "name": "Derby",
+                    "logo": "https://media.api-sports.io/football/teams/69.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1440265,
+                "referee": "Oliver Mackey",
+                "timezone": "UTC",
+                "date": "2025-08-26T18:45:00+00:00",
+                "timestamp": 1756233900,
+                "periods": {
+                    "first": 1756233900,
+                    "second": 1756237500
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1444533,
+                "referee": "Richard Aspinall",
+                "timezone": "UTC",
+                "date": "2025-09-02T18:00:00+00:00",
+                "timestamp": 1756836000,
+                "periods": {
+                    "first": 1756836000,
+                    "second": 1756839600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Northern - 1",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 7196,
+                    "name": "Liverpool U21",
+                    "logo": "https://media.api-sports.io/football/teams/7196.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1444548,
+                "referee": "A. Chilowicz",
+                "timezone": "UTC",
+                "date": "2025-10-07T18:00:00+00:00",
+                "timestamp": 1759860000,
+                "periods": {
+                    "first": 1759860000,
+                    "second": 1759863600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "SMH Group Stadium",
+                    "city": "Chesterfield"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 10
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Northern - 2",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1345,
+                    "name": "Chesterfield",
+                    "logo": "https://media.api-sports.io/football/teams/1345.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1444567,
+                "referee": "P. Wright",
+                "timezone": "UTC",
+                "date": "2025-11-11T19:00:00+00:00",
+                "timestamp": 1762887600,
+                "periods": {
+                    "first": 1762887600,
+                    "second": 1762891200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Northern - 3",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1363,
+                    "name": "Crewe",
+                    "logo": "https://media.api-sports.io/football/teams/1363.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1481794,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2025-11-01T15:00:00+00:00",
+                "timestamp": 1762009200,
+                "periods": {
+                    "first": 1762009200,
+                    "second": 1762012800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "1/128-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 4708,
+                    "name": "St Albans City",
+                    "logo": "https://media.api-sports.io/football/teams/4708.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 6,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 6,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1485293,
+                "referee": "A. Chilowicz",
+                "timezone": "UTC",
+                "date": "2025-12-08T19:30:00+00:00",
+                "timestamp": 1765222200,
+                "periods": {
+                    "first": 1765222200,
+                    "second": 1765225800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "St James Park",
+                    "city": "Brackley"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Round of 128",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 4701,
+                    "name": "Brackley Town",
+                    "logo": "https://media.api-sports.io/football/teams/4701.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1490790,
+                "referee": "A. Humphries",
+                "timezone": "UTC",
+                "date": "2026-01-10T15:00:00+00:00",
+                "timestamp": 1768057200,
+                "periods": {
+                    "first": 1768057200,
+                    "second": 1768060800
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Meadow Park",
+                    "city": "Borehamwood"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Round of 64",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1830,
+                    "name": "Boreham Wood",
+                    "logo": "https://media.api-sports.io/football/teams/1830.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 5
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 5
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1506255,
+                "referee": "L. Smith",
+                "timezone": "UTC",
+                "date": "2026-02-14T12:15:00+00:00",
+                "timestamp": 1771071300,
+                "periods": {
+                    "first": 1771071300,
+                    "second": 1771074900
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton upon Trent"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "AET",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2025,
+                "round": "Round of 32",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 48,
+                    "name": "West Ham",
+                    "logo": "https://media.api-sports.io/football/teams/48.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        }
+    ]
+}

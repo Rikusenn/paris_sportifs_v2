@@ -1,0 +1,4635 @@
+{
+    "get": "fixtures",
+    "parameters": {
+        "team": "54",
+        "season": "2024"
+    },
+    "errors": [],
+    "results": 66,
+    "paging": {
+        "current": 1,
+        "total": 1
+    },
+    "response": [
+        {
+            "fixture": {
+                "id": 1207335,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2024-07-13T15:00:00+00:00",
+                "timestamp": 1720882800,
+                "periods": {
+                    "first": null,
+                    "second": null
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Sportplatz Thiersee",
+                    "city": "Thiersee"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2024,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 185,
+                    "name": "SC Paderborn 07",
+                    "logo": "https://media.api-sports.io/football/teams/185.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 5,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": null,
+                    "away": null
+                },
+                "fulltime": {
+                    "home": 5,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1210351,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2024-07-20T14:00:00+00:00",
+                "timestamp": 1721484000,
+                "periods": {
+                    "first": 1721484000,
+                    "second": 1721487600
+                },
+                "venue": {
+                    "id": 19925,
+                    "name": "The Croud Meadow",
+                    "city": "Shrewsbury, Shropshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2024,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1352,
+                    "name": "Shrewsbury",
+                    "logo": "https://media.api-sports.io/football/teams/1352.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216396,
+                "referee": "W. Finnie",
+                "timezone": "UTC",
+                "date": "2024-08-10T16:30:00+00:00",
+                "timestamp": 1723307400,
+                "periods": {
+                    "first": 1723307400,
+                    "second": 1723311000
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 1",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 53,
+                    "name": "Reading",
+                    "logo": "https://media.api-sports.io/football/teams/53.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216418,
+                "referee": "L. Smith",
+                "timezone": "UTC",
+                "date": "2024-08-17T14:00:00+00:00",
+                "timestamp": 1723903200,
+                "periods": {
+                    "first": 1723903200,
+                    "second": 1723906800
+                },
+                "venue": {
+                    "id": 602,
+                    "name": "Adams Park",
+                    "city": "High Wycombe, Buckinghamshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 2",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1358,
+                    "name": "Wycombe",
+                    "logo": "https://media.api-sports.io/football/teams/1358.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216425,
+                "referee": "A. Backhouse",
+                "timezone": "UTC",
+                "date": "2024-08-24T14:00:00+00:00",
+                "timestamp": 1724508000,
+                "periods": {
+                    "first": 1724508000,
+                    "second": 1724511600
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Gaughan Group Stadium",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 3",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1373,
+                    "name": "Leyton Orient",
+                    "logo": "https://media.api-sports.io/football/teams/1373.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216431,
+                "referee": "S. Gill",
+                "timezone": "UTC",
+                "date": "2024-08-31T14:00:00+00:00",
+                "timestamp": 1725112800,
+                "periods": {
+                    "first": 1725112800,
+                    "second": 1725116400
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 4",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 61,
+                    "name": "Wigan",
+                    "logo": "https://media.api-sports.io/football/teams/61.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216447,
+                "referee": "A. Chilowicz",
+                "timezone": "UTC",
+                "date": "2024-11-26T19:45:00+00:00",
+                "timestamp": 1732650300,
+                "periods": {
+                    "first": 1732650300,
+                    "second": 1732653900
+                },
+                "venue": {
+                    "id": 532,
+                    "name": "St James Park",
+                    "city": "Exeter, Devon"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 5",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1364,
+                    "name": "Exeter City",
+                    "logo": "https://media.api-sports.io/football/teams/1364.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216455,
+                "referee": "S. Oldham",
+                "timezone": "UTC",
+                "date": "2024-09-16T19:00:00+00:00",
+                "timestamp": 1726513200,
+                "periods": {
+                    "first": 1726513200,
+                    "second": 1726516800
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 6",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216475,
+                "referee": "E. Duckworth",
+                "timezone": "UTC",
+                "date": "2024-09-21T14:00:00+00:00",
+                "timestamp": 1726927200,
+                "periods": {
+                    "first": 1726927200,
+                    "second": 1726930800
+                },
+                "venue": {
+                    "id": 578,
+                    "name": "AESSEAL New York Stadium",
+                    "city": "Rotherham, South Yorkshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 7",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 73,
+                    "name": "Rotherham",
+                    "logo": "https://media.api-sports.io/football/teams/73.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216480,
+                "referee": "T. Kirk",
+                "timezone": "UTC",
+                "date": "2024-09-28T14:00:00+00:00",
+                "timestamp": 1727532000,
+                "periods": {
+                    "first": 1727532000,
+                    "second": 1727535600
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 8",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1350,
+                    "name": "Peterborough",
+                    "logo": "https://media.api-sports.io/football/teams/1350.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216492,
+                "referee": "B. Toner",
+                "timezone": "UTC",
+                "date": "2024-10-01T18:45:00+00:00",
+                "timestamp": 1727808300,
+                "periods": {
+                    "first": 1727808300,
+                    "second": 1727811900
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 9",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 37,
+                    "name": "Huddersfield",
+                    "logo": "https://media.api-sports.io/football/teams/37.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216505,
+                "referee": "B. Speedie",
+                "timezone": "UTC",
+                "date": "2024-10-05T14:00:00+00:00",
+                "timestamp": 1728136800,
+                "periods": {
+                    "first": 1728136800,
+                    "second": 1728140400
+                },
+                "venue": {
+                    "id": 518,
+                    "name": "The Valley",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 10",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1335,
+                    "name": "Charlton",
+                    "logo": "https://media.api-sports.io/football/teams/1335.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216516,
+                "referee": "D. Drysdale",
+                "timezone": "UTC",
+                "date": "2025-02-11T19:45:00+00:00",
+                "timestamp": 1739303100,
+                "periods": {
+                    "first": 1739303100,
+                    "second": 1739306700
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 11",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1370,
+                    "name": "Cambridge United",
+                    "logo": "https://media.api-sports.io/football/teams/1370.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 3,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216532,
+                "referee": "S. Mather",
+                "timezone": "UTC",
+                "date": "2024-10-19T14:00:00+00:00",
+                "timestamp": 1729346400,
+                "periods": {
+                    "first": 1729346400,
+                    "second": 1729350000
+                },
+                "venue": {
+                    "id": 10610,
+                    "name": "LNER Stadium",
+                    "city": "Lincoln, Lincolnshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 12",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216540,
+                "referee": "S. Martin",
+                "timezone": "UTC",
+                "date": "2024-10-22T18:45:00+00:00",
+                "timestamp": 1729622700,
+                "periods": {
+                    "first": 1729622700,
+                    "second": 1729626300
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 13",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216557,
+                "referee": "P. Howard",
+                "timezone": "UTC",
+                "date": "2024-10-26T11:30:00+00:00",
+                "timestamp": 1729942200,
+                "periods": {
+                    "first": 1729942200,
+                    "second": 1729945800
+                },
+                "venue": {
+                    "id": 557,
+                    "name": "One Call Stadium",
+                    "city": "Mansfield, Nottinghamshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 14",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1374,
+                    "name": "Mansfield Town",
+                    "logo": "https://media.api-sports.io/football/teams/1374.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216564,
+                "referee": "C. Brook",
+                "timezone": "UTC",
+                "date": "2024-11-09T15:00:00+00:00",
+                "timestamp": 1731164400,
+                "periods": {
+                    "first": 1731164400,
+                    "second": 1731168000
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 15",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1337,
+                    "name": "Northampton",
+                    "logo": "https://media.api-sports.io/football/teams/1337.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216575,
+                "referee": "A. Young",
+                "timezone": "UTC",
+                "date": "2025-03-11T19:45:00+00:00",
+                "timestamp": 1741722300,
+                "periods": {
+                    "first": 1741722300,
+                    "second": 1741725900
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 16",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1368,
+                    "name": "Stevenage",
+                    "logo": "https://media.api-sports.io/football/teams/1368.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216596,
+                "referee": "S. Gill",
+                "timezone": "UTC",
+                "date": "2024-11-23T12:30:00+00:00",
+                "timestamp": 1732365000,
+                "periods": {
+                    "first": 1732365000,
+                    "second": 1732368600
+                },
+                "venue": {
+                    "id": 19925,
+                    "name": "The Croud Meadow",
+                    "city": "Shrewsbury, Shropshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 12
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 17",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1352,
+                    "name": "Shrewsbury",
+                    "logo": "https://media.api-sports.io/football/teams/1352.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216599,
+                "referee": "B. Toner",
+                "timezone": "UTC",
+                "date": "2024-12-04T19:45:00+00:00",
+                "timestamp": 1733341500,
+                "periods": {
+                    "first": 1733341500,
+                    "second": 1733345100
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 18",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 4686,
+                    "name": "Stockport County",
+                    "logo": "https://media.api-sports.io/football/teams/4686.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216611,
+                "referee": "T. Parsons",
+                "timezone": "UTC",
+                "date": "2024-12-07T15:00:00+00:00",
+                "timestamp": 1733583600,
+                "periods": {
+                    "first": 1733583600,
+                    "second": 1733587200
+                },
+                "venue": {
+                    "id": 497,
+                    "name": "Oakwell",
+                    "city": "Barnsley, South Yorkshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 19",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 747,
+                    "name": "Barnsley",
+                    "logo": "https://media.api-sports.io/football/teams/747.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216623,
+                "referee": "S. Stockbridge",
+                "timezone": "UTC",
+                "date": "2024-12-14T15:00:00+00:00",
+                "timestamp": 1734188400,
+                "periods": {
+                    "first": 1734188400,
+                    "second": 1734192000
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 20",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1334,
+                    "name": "Bristol Rovers",
+                    "logo": "https://media.api-sports.io/football/teams/1334.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216640,
+                "referee": "F. Hallam",
+                "timezone": "UTC",
+                "date": "2024-12-23T20:00:00+00:00",
+                "timestamp": 1734984000,
+                "periods": {
+                    "first": 1734984000,
+                    "second": 1734987600
+                },
+                "venue": {
+                    "id": 19200,
+                    "name": "Broadfield Stadium",
+                    "city": "Crawley, West Sussex"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 21",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1362,
+                    "name": "Crawley Town",
+                    "logo": "https://media.api-sports.io/football/teams/1362.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216647,
+                "referee": "S. Mather",
+                "timezone": "UTC",
+                "date": "2024-12-26T15:00:00+00:00",
+                "timestamp": 1735225200,
+                "periods": {
+                    "first": 1735225200,
+                    "second": 1735228800
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 22",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216659,
+                "referee": "L. Smith",
+                "timezone": "UTC",
+                "date": "2024-12-29T15:00:00+00:00",
+                "timestamp": 1735484400,
+                "periods": {
+                    "first": 1735484400,
+                    "second": 1735488000
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 23",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1356,
+                    "name": "Blackpool",
+                    "logo": "https://media.api-sports.io/football/teams/1356.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216680,
+                "referee": "P. Howard",
+                "timezone": "UTC",
+                "date": "2025-01-01T15:00:00+00:00",
+                "timestamp": 1735743600,
+                "periods": {
+                    "first": 1735743600,
+                    "second": 1735747200
+                },
+                "venue": {
+                    "id": 3535,
+                    "name": "Edgeley Park",
+                    "city": "Stockport, Greater Manchester"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 24",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 4686,
+                    "name": "Stockport County",
+                    "logo": "https://media.api-sports.io/football/teams/4686.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216692,
+                "referee": "L. Swabey",
+                "timezone": "UTC",
+                "date": "2025-01-04T15:00:00+00:00",
+                "timestamp": 1736002800,
+                "periods": {
+                    "first": 1736002800,
+                    "second": 1736006400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "The Brick Community Stadium",
+                    "city": "Wigan"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 25",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 61,
+                    "name": "Wigan",
+                    "logo": "https://media.api-sports.io/football/teams/61.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216695,
+                "referee": "M. Woods",
+                "timezone": "UTC",
+                "date": "2025-02-25T19:45:00+00:00",
+                "timestamp": 1740512700,
+                "periods": {
+                    "first": 1740512700,
+                    "second": 1740516300
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 26",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1373,
+                    "name": "Leyton Orient",
+                    "logo": "https://media.api-sports.io/football/teams/1373.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216707,
+                "referee": "E. Bell",
+                "timezone": "UTC",
+                "date": "2025-01-18T15:00:00+00:00",
+                "timestamp": 1737212400,
+                "periods": {
+                    "first": 1737212400,
+                    "second": 1737216000
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 27",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1364,
+                    "name": "Exeter City",
+                    "logo": "https://media.api-sports.io/football/teams/1364.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216729,
+                "referee": "W. Finnie",
+                "timezone": "UTC",
+                "date": "2025-01-23T20:00:00+00:00",
+                "timestamp": 1737662400,
+                "periods": {
+                    "first": 1737662400,
+                    "second": 1737666000
+                },
+                "venue": {
+                    "id": null,
+                    "name": "STōK Cae Ras",
+                    "city": "Wrecsam"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 28",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1837,
+                    "name": "Wrexham",
+                    "logo": "https://media.api-sports.io/football/teams/1837.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216735,
+                "referee": "A. Herczeg",
+                "timezone": "UTC",
+                "date": "2025-01-28T20:00:00+00:00",
+                "timestamp": 1738094400,
+                "periods": {
+                    "first": 1738094400,
+                    "second": 1738098000
+                },
+                "venue": {
+                    "id": 543,
+                    "name": "John Smith's Stadium",
+                    "city": "Huddersfield, West Yorkshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 11
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 29",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 37,
+                    "name": "Huddersfield",
+                    "logo": "https://media.api-sports.io/football/teams/37.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216744,
+                "referee": "F. Hallam",
+                "timezone": "UTC",
+                "date": "2025-02-01T15:00:00+00:00",
+                "timestamp": 1738422000,
+                "periods": {
+                    "first": 1738422000,
+                    "second": 1738425600
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 30",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 73,
+                    "name": "Rotherham",
+                    "logo": "https://media.api-sports.io/football/teams/73.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216762,
+                "referee": "B. Toner",
+                "timezone": "UTC",
+                "date": "2025-04-08T18:45:00+00:00",
+                "timestamp": 1744137900,
+                "periods": {
+                    "first": 1744137900,
+                    "second": 1744141500
+                },
+                "venue": {
+                    "id": 570,
+                    "name": "Weston Homes Stadium",
+                    "city": "Peterborough"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 31",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1350,
+                    "name": "Peterborough",
+                    "logo": "https://media.api-sports.io/football/teams/1350.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216768,
+                "referee": "S. Stockbridge",
+                "timezone": "UTC",
+                "date": "2025-02-15T15:00:00+00:00",
+                "timestamp": 1739631600,
+                "periods": {
+                    "first": 1739631600,
+                    "second": 1739635200
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 32",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1335,
+                    "name": "Charlton",
+                    "logo": "https://media.api-sports.io/football/teams/1335.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216787,
+                "referee": "A. Chilowicz",
+                "timezone": "UTC",
+                "date": "2025-02-22T12:30:00+00:00",
+                "timestamp": 1740227400,
+                "periods": {
+                    "first": 1740227400,
+                    "second": 1740231000
+                },
+                "venue": {
+                    "id": 12052,
+                    "name": "Select Car Leasing Stadium",
+                    "city": "Reading, Berkshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 33",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 53,
+                    "name": "Reading",
+                    "logo": "https://media.api-sports.io/football/teams/53.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216792,
+                "referee": "B. Toner",
+                "timezone": "UTC",
+                "date": "2025-03-01T12:30:00+00:00",
+                "timestamp": 1740832200,
+                "periods": {
+                    "first": 1740832200,
+                    "second": 1740835800
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 12
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 34",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1358,
+                    "name": "Wycombe",
+                    "logo": "https://media.api-sports.io/football/teams/1358.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216804,
+                "referee": "T. Kirk",
+                "timezone": "UTC",
+                "date": "2025-03-04T19:45:00+00:00",
+                "timestamp": 1741117500,
+                "periods": {
+                    "first": 1741117500,
+                    "second": 1741121100
+                },
+                "venue": {
+                    "id": 19923,
+                    "name": "Toughsheet Community Stadium",
+                    "city": "Bolton"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 35",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 68,
+                    "name": "Bolton",
+                    "logo": "https://media.api-sports.io/football/teams/68.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 3,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 3,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216816,
+                "referee": "D. Rock",
+                "timezone": "UTC",
+                "date": "2025-03-08T15:00:00+00:00",
+                "timestamp": 1741446000,
+                "periods": {
+                    "first": 1741446000,
+                    "second": 1741449600
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 36",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216834,
+                "referee": "R. Joyce",
+                "timezone": "UTC",
+                "date": "2025-03-15T15:00:00+00:00",
+                "timestamp": 1742050800,
+                "periods": {
+                    "first": 1742050800,
+                    "second": 1742054400
+                },
+                "venue": {
+                    "id": 11881,
+                    "name": "Sixfields Stadium",
+                    "city": "Northampton, East Midlands"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 37",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1337,
+                    "name": "Northampton",
+                    "logo": "https://media.api-sports.io/football/teams/1337.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216849,
+                "referee": "L. Swabey",
+                "timezone": "UTC",
+                "date": "2025-04-24T18:45:00+00:00",
+                "timestamp": 1745520300,
+                "periods": {
+                    "first": 1745520300,
+                    "second": 1745523900
+                },
+                "venue": {
+                    "id": 21182,
+                    "name": "Lamex Stadium",
+                    "city": "Stevenage, Hertfordshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 38",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1368,
+                    "name": "Stevenage",
+                    "logo": "https://media.api-sports.io/football/teams/1368.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216851,
+                "referee": "T. Reeves",
+                "timezone": "UTC",
+                "date": "2025-03-29T15:00:00+00:00",
+                "timestamp": 1743260400,
+                "periods": {
+                    "first": 1743260400,
+                    "second": 1743264000
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 39",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1352,
+                    "name": "Shrewsbury",
+                    "logo": "https://media.api-sports.io/football/teams/1352.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216865,
+                "referee": "O. Yates",
+                "timezone": "UTC",
+                "date": "2025-04-01T19:00:00+00:00",
+                "timestamp": 1743534000,
+                "periods": {
+                    "first": 1743534000,
+                    "second": 1743537600
+                },
+                "venue": {
+                    "id": 510,
+                    "name": "Memorial Stadium",
+                    "city": "Bristol, Gloucestershire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 40",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1334,
+                    "name": "Bristol Rovers",
+                    "logo": "https://media.api-sports.io/football/teams/1334.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216875,
+                "referee": "S. Purkiss",
+                "timezone": "UTC",
+                "date": "2025-04-05T14:00:00+00:00",
+                "timestamp": 1743861600,
+                "periods": {
+                    "first": 1743861600,
+                    "second": 1743865200
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 41",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 747,
+                    "name": "Barnsley",
+                    "logo": "https://media.api-sports.io/football/teams/747.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 6,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 6,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216888,
+                "referee": "M. Woods",
+                "timezone": "UTC",
+                "date": "2025-04-30T18:45:00+00:00",
+                "timestamp": 1746038700,
+                "periods": {
+                    "first": 1746038700,
+                    "second": 1746042300
+                },
+                "venue": {
+                    "id": 501,
+                    "name": "Bloomfield Road",
+                    "city": "Blackpool, Lancashire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 42",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1356,
+                    "name": "Blackpool",
+                    "logo": "https://media.api-sports.io/football/teams/1356.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216899,
+                "referee": "R. Ricardo",
+                "timezone": "UTC",
+                "date": "2025-04-18T14:00:00+00:00",
+                "timestamp": 1744984800,
+                "periods": {
+                    "first": 1744984800,
+                    "second": 1744988400
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 43",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": null
+                },
+                "away": {
+                    "id": 1362,
+                    "name": "Crawley Town",
+                    "logo": "https://media.api-sports.io/football/teams/1362.png",
+                    "winner": null
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216914,
+                "referee": "M. Corlett",
+                "timezone": "UTC",
+                "date": "2025-04-21T14:00:00+00:00",
+                "timestamp": 1745244000,
+                "periods": {
+                    "first": 1745244000,
+                    "second": 1745247600
+                },
+                "venue": {
+                    "id": 513,
+                    "name": "Pirelli Stadium",
+                    "city": "Burton-upon-Trent, Staffordshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 44",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 748,
+                    "name": "Burton Albion",
+                    "logo": "https://media.api-sports.io/football/teams/748.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216924,
+                "referee": "J. Busby",
+                "timezone": "UTC",
+                "date": "2025-04-27T14:00:00+00:00",
+                "timestamp": 1745762400,
+                "periods": {
+                    "first": 1745762400,
+                    "second": 1745766000
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 45",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1374,
+                    "name": "Mansfield Town",
+                    "logo": "https://media.api-sports.io/football/teams/1374.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 0
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 0
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1216937,
+                "referee": "C. Breakspear",
+                "timezone": "UTC",
+                "date": "2025-05-03T14:00:00+00:00",
+                "timestamp": 1746280800,
+                "periods": {
+                    "first": 1746280800,
+                    "second": 1746284400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "Cledara Abbey Stadium",
+                    "city": "Cambridge, Cambridgeshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 4
+                }
+            },
+            "league": {
+                "id": 41,
+                "name": "League One",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/41.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Regular Season - 46",
+                "standings": true
+            },
+            "teams": {
+                "home": {
+                    "id": 1370,
+                    "name": "Cambridge United",
+                    "logo": "https://media.api-sports.io/football/teams/1370.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1218306,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2024-07-24T18:30:00+00:00",
+                "timestamp": 1721845800,
+                "periods": {
+                    "first": 1721845800,
+                    "second": 1721849400
+                },
+                "venue": {
+                    "id": null,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2024,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 257,
+                    "name": "Rangers",
+                    "logo": "https://media.api-sports.io/football/teams/257.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1218372,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2024-07-27T12:00:00+00:00",
+                "timestamp": 1722081600,
+                "periods": {
+                    "first": 1722081600,
+                    "second": 1722085200
+                },
+                "venue": {
+                    "id": 18620,
+                    "name": "Poundland Bescot Stadium",
+                    "city": "Walsall, West Midlands"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2024,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1342,
+                    "name": "Walsall",
+                    "logo": "https://media.api-sports.io/football/teams/1342.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1218716,
+                "referee": "A. Chilowicz",
+                "timezone": "UTC",
+                "date": "2024-08-13T18:45:00+00:00",
+                "timestamp": 1723574700,
+                "periods": {
+                    "first": 1723574700,
+                    "second": 1723578300
+                },
+                "venue": {
+                    "id": 518,
+                    "name": "The Valley",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1335,
+                    "name": "Charlton",
+                    "logo": "https://media.api-sports.io/football/teams/1335.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1218947,
+                "referee": "S. Purkiss",
+                "timezone": "UTC",
+                "date": "2024-09-03T18:45:00+00:00",
+                "timestamp": 1725389100,
+                "periods": {
+                    "first": 1725389100,
+                    "second": 1725392700
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "PEN",
+                    "elapsed": 120,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Group Stage - 4",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1342,
+                    "name": "Walsall",
+                    "logo": "https://media.api-sports.io/football/teams/1342.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "penalty": {
+                    "home": 3,
+                    "away": 4
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1218958,
+                "referee": "J. O'Connor",
+                "timezone": "UTC",
+                "date": "2024-10-08T18:30:00+00:00",
+                "timestamp": 1728412200,
+                "periods": {
+                    "first": 1728412200,
+                    "second": 1728415800
+                },
+                "venue": {
+                    "id": 19925,
+                    "name": "The Croud Meadow",
+                    "city": "Shrewsbury, Shropshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Group Stage - 6",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1352,
+                    "name": "Shrewsbury",
+                    "logo": "https://media.api-sports.io/football/teams/1352.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 4
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 4
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1218990,
+                "referee": "D. Baines",
+                "timezone": "UTC",
+                "date": "2024-10-29T19:45:00+00:00",
+                "timestamp": 1730231100,
+                "periods": {
+                    "first": 1730231100,
+                    "second": 1730234700
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Group Stage - 8",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 7194,
+                    "name": "Fulham U21",
+                    "logo": "https://media.api-sports.io/football/teams/7194.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 7,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 7,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1225799,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2024-08-03T14:00:00+00:00",
+                "timestamp": 1722693600,
+                "periods": {
+                    "first": 1722693600,
+                    "second": 1722697200
+                },
+                "venue": {
+                    "id": null,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2024,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 60,
+                    "name": "West Brom",
+                    "logo": "https://media.api-sports.io/football/teams/60.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 4,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 4,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1230598,
+                "referee": null,
+                "timezone": "UTC",
+                "date": "2024-07-17T18:00:00+00:00",
+                "timestamp": 1721239200,
+                "periods": {
+                    "first": 1721239200,
+                    "second": 1721242800
+                },
+                "venue": {
+                    "id": 19204,
+                    "name": "ARMCO Arena",
+                    "city": "Solihull, West Midlands"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 667,
+                "name": "Friendlies Clubs",
+                "country": "World",
+                "logo": "https://media.api-sports.io/football/leagues/667.png",
+                "flag": null,
+                "season": 2024,
+                "round": "Club Friendlies 3",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1834,
+                    "name": "Solihull Moors",
+                    "logo": "https://media.api-sports.io/football/teams/1834.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1287639,
+                "referee": "K. Stroud",
+                "timezone": "UTC",
+                "date": "2024-08-27T19:00:00+00:00",
+                "timestamp": 1724785200,
+                "periods": {
+                    "first": 1724785200,
+                    "second": 1724788800
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": null
+                }
+            },
+            "league": {
+                "id": 48,
+                "name": "League Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/48.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 36,
+                    "name": "Fulham",
+                    "logo": "https://media.api-sports.io/football/teams/36.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1311856,
+                "referee": "B. Atkinson",
+                "timezone": "UTC",
+                "date": "2024-11-03T12:30:00+00:00",
+                "timestamp": 1730637000,
+                "periods": {
+                    "first": 1730637000,
+                    "second": 1730640600
+                },
+                "venue": {
+                    "id": 12272,
+                    "name": "VBS Community Stadium",
+                    "city": "Sutton, Surrey"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "1st Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1835,
+                    "name": "Sutton Utd",
+                    "logo": "https://media.api-sports.io/football/teams/1835.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1314863,
+                "referee": "T. Nield",
+                "timezone": "UTC",
+                "date": "2024-12-01T13:00:00+00:00",
+                "timestamp": 1733058000,
+                "periods": {
+                    "first": 1733058000,
+                    "second": 1733061600
+                },
+                "venue": {
+                    "id": 501,
+                    "name": "Bloomfield Road",
+                    "city": "Blackpool, Lancashire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 9
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1356,
+                    "name": "Blackpool",
+                    "logo": "https://media.api-sports.io/football/teams/1356.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1317966,
+                "referee": "S. Mulhall",
+                "timezone": "UTC",
+                "date": "2024-12-10T19:45:00+00:00",
+                "timestamp": 1733859900,
+                "periods": {
+                    "first": 1733859900,
+                    "second": 1733863500
+                },
+                "venue": {
+                    "id": 532,
+                    "name": "St James Park",
+                    "city": "Exeter, Devon"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 6
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "2nd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1364,
+                    "name": "Exeter City",
+                    "logo": "https://media.api-sports.io/football/teams/1364.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 1
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1318862,
+                "referee": "M. Coy",
+                "timezone": "UTC",
+                "date": "2025-01-11T12:00:00+00:00",
+                "timestamp": 1736596800,
+                "periods": {
+                    "first": 1736596800,
+                    "second": 1736600400
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 7
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1379,
+                    "name": "Lincoln",
+                    "logo": "https://media.api-sports.io/football/teams/1379.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1323234,
+                "referee": "E. Duckworth",
+                "timezone": "UTC",
+                "date": "2025-01-14T19:30:00+00:00",
+                "timestamp": 1736883000,
+                "periods": {
+                    "first": 1736883000,
+                    "second": 1736886600
+                },
+                "venue": {
+                    "id": 21482,
+                    "name": "The Nigel Eady County Ground",
+                    "city": "Swindon, Wiltshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 5
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "3rd Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1353,
+                    "name": "Swindon Town",
+                    "logo": "https://media.api-sports.io/football/teams/1353.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 1,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 1,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1334967,
+                "referee": "M. Donohue",
+                "timezone": "UTC",
+                "date": "2025-02-08T17:45:00+00:00",
+                "timestamp": 1739036700,
+                "periods": {
+                    "first": 1739036700,
+                    "second": 1739040300
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 14
+                }
+            },
+            "league": {
+                "id": 45,
+                "name": "FA Cup",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/45.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "4th Round",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 34,
+                    "name": "Newcastle",
+                    "logo": "https://media.api-sports.io/football/teams/34.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 3
+            },
+            "score": {
+                "halftime": {
+                    "home": 2,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 3
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1339901,
+                "referee": "D. Bourne",
+                "timezone": "UTC",
+                "date": "2025-02-04T19:45:00+00:00",
+                "timestamp": 1738698300,
+                "periods": {
+                    "first": 1738698300,
+                    "second": 1738701900
+                },
+                "venue": {
+                    "id": 21182,
+                    "name": "Lamex Stadium",
+                    "city": "Stevenage, Hertfordshire"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 8
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Quarter-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 1368,
+                    "name": "Stevenage",
+                    "logo": "https://media.api-sports.io/football/teams/1368.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1349909,
+                "referee": "S. Oldham",
+                "timezone": "UTC",
+                "date": "2025-02-18T20:00:00+00:00",
+                "timestamp": 1739908800,
+                "periods": {
+                    "first": 1739908800,
+                    "second": 1739912400
+                },
+                "venue": {
+                    "id": 22764,
+                    "name": "St. Andrew's @ Knighthead Park",
+                    "city": "Birmingham"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 13
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Semi-finals",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": true
+                },
+                "away": {
+                    "id": 1343,
+                    "name": "Bradford",
+                    "logo": "https://media.api-sports.io/football/teams/1343.png",
+                    "winner": false
+                }
+            },
+            "goals": {
+                "home": 2,
+                "away": 1
+            },
+            "score": {
+                "halftime": {
+                    "home": 1,
+                    "away": 0
+                },
+                "fulltime": {
+                    "home": 2,
+                    "away": 1
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        },
+        {
+            "fixture": {
+                "id": 1358902,
+                "referee": "B. Speedie",
+                "timezone": "UTC",
+                "date": "2025-04-13T14:00:00+00:00",
+                "timestamp": 1744552800,
+                "periods": {
+                    "first": 1744552800,
+                    "second": 1744556400
+                },
+                "venue": {
+                    "id": 489,
+                    "name": "Wembley Stadium",
+                    "city": "London"
+                },
+                "status": {
+                    "long": "Match Finished",
+                    "short": "FT",
+                    "elapsed": 90,
+                    "extra": 14
+                }
+            },
+            "league": {
+                "id": 46,
+                "name": "EFL Trophy",
+                "country": "England",
+                "logo": "https://media.api-sports.io/football/leagues/46.png",
+                "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+                "season": 2024,
+                "round": "Final",
+                "standings": false
+            },
+            "teams": {
+                "home": {
+                    "id": 54,
+                    "name": "Birmingham",
+                    "logo": "https://media.api-sports.io/football/teams/54.png",
+                    "winner": false
+                },
+                "away": {
+                    "id": 1350,
+                    "name": "Peterborough",
+                    "logo": "https://media.api-sports.io/football/teams/1350.png",
+                    "winner": true
+                }
+            },
+            "goals": {
+                "home": 0,
+                "away": 2
+            },
+            "score": {
+                "halftime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "fulltime": {
+                    "home": 0,
+                    "away": 2
+                },
+                "extratime": {
+                    "home": null,
+                    "away": null
+                },
+                "penalty": {
+                    "home": null,
+                    "away": null
+                }
+            }
+        }
+    ]
+}
