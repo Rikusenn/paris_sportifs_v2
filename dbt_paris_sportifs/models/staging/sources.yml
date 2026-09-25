@@ -1,0 +1,10 @@
+version : 2 
+
+sources : 
+  - name : donnees_s3
+    description : "Donnes bruts sur les matchs (stats simples : score du match, home, away) stockés sur S3 --> Bronze"
+    tables : 
+      - name : matchs_bruts
+        description : "Historique des matchs au format json"
+        meta : 
+         external_location : "read_json_auto('s3://api-football-710945770560-eu-west-3-an/bronze/saisons/*/team_fixtures/*.json')"

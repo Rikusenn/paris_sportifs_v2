@@ -1,0 +1,18 @@
+dbt_paris_sportifs : 
+  target : dev
+  outputs : 
+    dev :
+      type : duckdb
+      path : 'dev.duckdb'
+      schema : main
+
+      # extensions pour la connexion à S3
+      extensions : 
+        - httpfs
+        - parquet
+
+      secrets : 
+      - type : s3
+        region : eu-west-3
+        key_id : "{{ env_var('AWS_ACCESS_KEY_ID') }}"
+        secret : "{{ env_var('AWS_SECRET_ACCESS_KEY') }}"
