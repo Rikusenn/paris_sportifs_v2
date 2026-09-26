@@ -3,14 +3,14 @@ dbt_paris_sportifs :
   outputs : 
     dev :
       type : duckdb
-      path : 'dev.duckdb'
+      path : 'dev.duckdb' # la ou sont stockés les matérialisations.
       schema : main
 
       # extensions pour la connexion à S3
       extensions : 
         - httpfs
         - parquet
-
+        - json
       secrets : 
       - type : s3
         region : eu-west-3

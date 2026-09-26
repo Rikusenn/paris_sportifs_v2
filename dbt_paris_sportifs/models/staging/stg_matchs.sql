@@ -4,7 +4,7 @@
 {{ config(materialized='view') }}
 
 
-WITH matchs_brut AS ( 
+WITH fixtures_brut AS ( 
 SELECT 
     unnest(response) AS match  {# aplatir la liste #}
 FROM {{ ref("source_matchs")}} 
@@ -40,7 +40,7 @@ fixtures_cleaned AS(
         (match.score.penalty.away)::INT as away_penalty
 
 
-        FROM matchs_brut
+        FROM fixtures_brut
 
 )
 

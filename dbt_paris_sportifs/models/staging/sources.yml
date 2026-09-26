@@ -4,7 +4,19 @@ sources :
   - name : donnees_s3
     description : "Donnes bruts sur les matchs (stats simples : score du match, home, away) stockés sur S3 --> Bronze"
     tables : 
+      
       - name : matchs_bruts
-        description : "Historique des matchs au format json"
+        description : "Historique des matchs au format json depuis 2016. Chaque .json contient la totalité des matchs d'une equipe sur une saison. "
         meta : 
          external_location : "read_json_auto('s3://api-football-710945770560-eu-west-3-an/bronze/saisons/*/team_fixtures/*.json')"
+      
+      - name : playing_team_bruts
+        description : "Equipes qui ont jouées dans la PL ou le Championship depuis 2016"
+        meta : 
+          external_location : "read_json_auto('s3://api-football-710945770560-eu-west-3-an/bronze/*_league_teams/*.json',filename=true)"
+
+      - name : matchs_stats_bruts 
+        description : "Statistiques poussées de chaque match"
+        meta : 
+          external_location : "read_json_auto('s3://api-football-710945770560-eu-west-3-an/bronze/saisons/*/fixtures_stats/*.json',ignore_errors=true)"
+
