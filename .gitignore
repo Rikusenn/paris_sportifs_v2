@@ -1,3 +1,15 @@
 
 # fichier d'environnement avec toutes les info sensibles.
 .env
+venv/
+
+
+# fichier permettant de rendre efficace dbt sur les puces macs
+dbt_core_experimental_parser-2.0.5-py3-none-macosx_11_0_arm64.whl
+
+
+
+# cache python
+*.pyc
+__pycache__/
+

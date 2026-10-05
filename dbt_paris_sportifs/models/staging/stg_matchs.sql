@@ -1,23 +1,30 @@
-{# Pour le format du json consulter un fichier dans team_fixture#}
+{{ config(
+    materialized='external',
+    location = 's3://api-football-710945770560-eu-west-3-an/silver/' ~ this.name ~ '.parquet'
+) }}
 
 
-{{ config(materialized='view') }}
+
+-- Pour le format du json consulter un fichier dans team_fixture
+
+/* Ce fichier permet d'extraire tous les matchs des equipes de PL et Championship avec les bonnes infos
+Les statistiques des matchs se trouvent dans stg_matchs_stats (jointure nécessaire) */
 
 
 WITH fixtures_brut AS ( 
 SELECT 
     unnest(response) AS match  {# aplatir la liste #}
 FROM {{ ref("source_matchs")}} 
-WHERE results > 0
+WHERE results > 0  {# Suppression des requetes avec erreur #}
 ),
 
 fixtures_cleaned AS(
 
     SELECT 
 
-        (match.fixture.id)::BIGINT AS id_fixture,
-        (match.fixture.referee)::VARCHAR AS  referee_fixture,
-        (match.fixture.timestamp)::BIGINT AS  date_fixture,
+        DISTINCT (match.fixture.id)::BIGINT AS fixture_id, -- matchs sont en doubles car on regarde tous les matchs d'une equipe 
+        split_part((match.fixture.referee)::VARCHAR,',',1) AS  referee_fixture,
+        to_timestamp((match.fixture.timestamp)::BIGINT) AS  date_fixture,
         (match.fixture.venue.name)::VARCHAR AS statdium_name,
 
         (match.league.id)::INT AS id_championnat,

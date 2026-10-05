@@ -46,7 +46,7 @@ all_stats_match AS
     MAX(CASE WHEN stats.type = 'Passes accurate' THEN (REPLACE(stats.value::VARCHAR, '%', ''))::INT END) AS passes_accurate,
         
 
-   -- On enlève d'abord le '%' puis les guillemets '"' avant de convertir en entier car ce sont des 
+   -- On enlève d'abord le '%' puis les guillemets '"' avant de convertir en entier car ce sont des STRING contrairement aux stats d'en HAUT.
     MAX(CASE WHEN stats.type = 'Ball Possession' THEN (REPLACE(REPLACE(stats.value::VARCHAR, '%', ''), '"', ''))::INT END) AS possession_percent,
     MAX(CASE WHEN stats.type = 'Passes %' THEN (REPLACE(REPLACE(stats.value::VARCHAR, '%', ''), '"', ''))::INT END) AS passes_percent,
 
@@ -63,6 +63,6 @@ all_stats_match AS
 
 )
 
-
+-- Table avec chaque fixture id (en double car 2 team) avec les stats d'une des 2 equipes pour le match par ligne 
 SELECT * 
 FROM all_stats_match
