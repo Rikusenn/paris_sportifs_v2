@@ -18,8 +18,8 @@ s3 = boto3.client("s3") # boto3 récupére dictement l'acces key et la private d
 
 
 bucket_name = 'api-football-710945770560-eu-west-3-an'
-aws_path = "33.json"
-local_path = "33.json"
+aws_path = "silver/stg_matchs.parquet"
+local_path = "stg_matchs.parquet"
 
 
 
