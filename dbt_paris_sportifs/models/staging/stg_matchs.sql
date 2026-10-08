@@ -1,7 +1,4 @@
-{{ config(
-    materialized='external',
-    location = 's3://api-football-710945770560-eu-west-3-an/silver/' ~ this.name ~ '.parquet'
-) }}
+{{ config(materialized='view') }}
 
 
 

@@ -20,3 +20,13 @@ sources :
         meta : 
           external_location : "read_json_auto('s3://api-football-710945770560-eu-west-3-an/bronze/saisons/*/fixtures_stats/*.json',ignore_errors=true)"
 
+      - name : elo_per_match_bruts
+        description : elo calculé par script python sur les matchs en PL & Championship.
+        meta : 
+          external_location : "read_parquet('s3://api-football-710945770560-eu-west-3-an/silver/source/elo_per_matchs.parquet')"
+
+      - name : odds_bruts 
+        description : Les odds des bookmakers pour chaque match. données csv telechargé via https://football-data.co.uk/englandm.php
+        meta : 
+          external_location: "read_csv('s3://api-football-710945770560-eu-west-3-an/bronze/odds/*.csv', union_by_name=true, all_varchar=true)"
+
