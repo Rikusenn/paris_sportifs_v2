@@ -3,11 +3,11 @@ import requests
 from pathlib import Path
 from dotenv import load_dotenv
 import json
+import pandas as pd
+import time
 
-# Chargement du .env depuis le répertoire parent
-current_dir = Path(__file__).resolve().parent
-env_path = current_dir.parent / '.env'
-load_dotenv(dotenv_path=env_path)
+
+load_dotenv()
 
 api_key = os.getenv('API_FOOT_KEY')
 base_url = 'https://v3.football.api-sports.io'
@@ -17,34 +17,93 @@ headers = {
 }
 
 
-# renvoie les equipes avec les id api-football des equipes qui jouent dans une league pour une sasiosn donnée
 
-def get_championship_teams(season):
+# id des 5 grands championnats ainsi que de leurs deuxième league
+LEAGUE_ID = {
+   "PL" : 39,
+   "Championship" : 40,
+   "L1" : 61,
+   "L2" : 62,
+   "Bundesliga" : 78,
+   "Bundesliga2" : 79,
+   "La Liga" : 140,
+   "Segunda División" : 141,
+   "Serie A" : 135,
+   "Serie B" : 136
+}
+
+
+
+
+
+# renvoie les equipes avec les id api-football des equipes qui jouent dans une league pour une saiosn donnée
+
+def get_playing_teams(season,league_id):
     url = f"{base_url}/teams"
     params = {
-        "league": 40,      # ID de la Championship (D2 anglaise)
+        "league": league_id,      # ID de la league 
         "season": season   # Ex: 2023, 2022, etc.
     }
+
+    try  : 
     
-    response = requests.get(url, headers=headers, params=params)
-    data = response.json()
-    
-    teams_dict = {}
-    print(f"--- Équipes de Championship (Saison {season}) ---")
-    for item in data.get('response', []):
-        team_info = item['team']
-        team_id = team_info['id']
-        team_name = team_info['name']
-        teams_dict[team_name] = team_id
-        print(f"'{team_name}': {team_id}")
+        response = requests.get(url, headers=headers, params=params)
+        response.raise_for_status()
+
+        data = response.json()
         
-    return teams_dict
+        team_list = []
+        for item in data.get('response', []):
+            team_info = item['team']
+
+            team_id = team_info['id']
+            team_name = team_info['name']
+            
+            team = {
+                "team_name" : team_name,
+                "team_id" : team_id
+            }
+            team_list.append(team)
+
+        df = pd.DataFrame(team_list,columns = ["team_name","team_id"])
+        df["league_id"] = league_id
+        df["season"]  = season
+
+        return df
+
+    except Exception as e : 
+        print(f"error {league_id} {season}  {e}")
+
+        return  pd.DataFrame(columns=["team_name", "team_id", "league_id", "season"])
+    
+
+        
 
 
+# renvoie l'id des equipes qui jouent sur une période de temps (ex : 2016 à 2026)
+def main() :
 
 
-# chosir le range des années souhaités
-for i in range(2016,2027) : 
-    file_path = f"second_league_teams/{i}.json"
-    with open(file_path,"w",encoding='utf-8') as f :
-     json.dump(get_championship_teams(i),f,ensure_ascii=False,indent=4)
+    playing_team = []
+    for league_id in LEAGUE_ID.values() : 
+        for season in range(2016,2026) :
+           time.sleep(0.3)
+           playing_team.append(get_playing_teams(season,league_id))
+
+    playing_team_df = pd.concat(playing_team)
+
+
+    print(f"tableau avec {len(playing_team_df)} lignes")
+    playing_team_df.to_parquet(
+        f"{BUCKET_NAME}/bronze/playing_team.parquet",
+        engine = 'pyarrow',
+        index = False
+    )
+
+     
+
+
+if __name__ == '__main__' :
+    main()
+
+

@@ -7,10 +7,7 @@ from pathlib import Path
 import time
 
 
-# load fichier d'env depuis le repertoire parent 
-current_dir = Path(__file__).resolve().parent
-env_path = current_dir.parent / '.env'
-load_dotenv(dotenv_path = env_path)
+load_dotenv()
 
 
 api_key =  os.getenv('API_FOOT_KEY')
@@ -24,7 +21,7 @@ headers = {'x-apisports-key' : api_key}
 
 
 # entree : league, season, team_id
-# requete api pour obtenir toutues les fixtures (id), le score et les equipes home/away
+# requete api pour obtenir toutues les fixtures (id), le score et les equipes home/away pour une equipe donnée
 # sortie : stockage en json des fixtures et récupérations des fixtures id afin d'avoir les stats des matchs via requete api 
 
 def get_fixture_id(season,team_id,base_url = base_url,headers = headers) : 

@@ -9,6 +9,7 @@ WITH odds_bruts AS (
 
 parsed_dates AS (
     SELECT 
+        -- Certains Date ne passent pas avec duckdb read_csv donc dans le profil on lit en VARCHAR puis on transforme en date
        COALESCE(
             TRY_STRPTIME(CAST(Date AS VARCHAR), '%d/%m/%Y'), -- Format complet ex: 25/12/2023
             TRY_STRPTIME(CAST(Date AS VARCHAR), '%d/%m/%y')  -- Format abrégé ex: 25/12/23
@@ -22,6 +23,7 @@ parsed_dates AS (
 
 odds AS (
     SELECT 
+        -- Si l'année est < 100 (ex: 0016), on lui ajoute 2000 ans
         CASE
           WHEN EXTRACT (YEAR FROM raw_date) < 100
           THEN raw_date + INTERVAL 2000 YEAR
