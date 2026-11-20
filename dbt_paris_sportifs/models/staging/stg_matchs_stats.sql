@@ -27,7 +27,7 @@ all_stats_match AS
     team_id,
 
     -- La possession de balle et les % de passes contiennent un symbole "%". 
-    -- Le REPLACE est appliqué partout pour sécuriser la conversion en INT car duckdb va vite et ne lit pas le when=
+    -- Le REPLACE est appliqué partout pour  la conversion en INT car duckdb va vite et ne lit pas le when=
     -- MAX sinon aurait une liste de valeur du type [5,NULL,NULL,...]
 
     MAX(CASE WHEN stats.type = 'Shots on Goal' THEN (REPLACE(stats.value::VARCHAR, '%', ''))::INT END) AS shots_on_goal,
