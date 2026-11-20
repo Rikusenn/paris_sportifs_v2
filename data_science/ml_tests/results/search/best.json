@@ -1,0 +1,32 @@
+{
+  "best_roi": {
+    "key": "goals::poisson_total",
+    "strategy": "under|edge20|mismatch1900/1750",
+    "sel_n_bets": 187,
+    "sel_roi": 0.24272727272727274,
+    "sel_t_stat": 2.214257492662348,
+    "conf_n_bets": 21,
+    "conf_roi": 0.3061904761904762,
+    "conf_roi_ci_low": -0.26099999999999995,
+    "conf_roi_ci_high": 0.876690476190476,
+    "conf_hit_rate": 0.42857142857142855,
+    "all_n_bets": 208,
+    "all_roi": 0.24913461538461534,
+    "all_t_stat": 2.3945593092112616
+  },
+  "best_volume": {
+    "key": "goals_shots::logreg",
+    "strategy": "under|edge10|min<=1750",
+    "sel_n_bets": 617,
+    "sel_roi": 0.09317666126418152,
+    "sel_t_stat": 1.8790424319137928,
+    "conf_n_bets": 117,
+    "conf_roi": 0.11213675213675214,
+    "conf_roi_ci_low": -0.07462393162393163,
+    "conf_roi_ci_high": 0.30470940170940175,
+    "conf_hit_rate": 0.46153846153846156,
+    "all_n_bets": 734,
+    "all_roi": 0.09619891008174387,
+    "all_t_stat": 2.116521690341534
+  }
+}
