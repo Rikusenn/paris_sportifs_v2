@@ -16,8 +16,8 @@ parsed_dates AS (
         ) AS raw_date,
         HomeTeam AS home_team,
         AwayTeam AS away_team,
-        COALESCE("PC>2.5", "BbAv>2.5") AS pinnacle_over_2_5,  -- coalesce nécessaire car pinnacle données manquantes
-        COALESCE("PC<2.5", "BbAv<2.5") AS pinnacle_under_2_5,
+        COALESCE("P>2.5", "BbMx>2.5","Max>2.5") AS pinnacle_over_2_5,  -- coalesce nécessaire car pinnacle données manquantes
+        COALESCE("P<2.5", "BbMx<2.5","Max<2.5") AS pinnacle_under_2_5,
     FROM odds_bruts
 ),
 
