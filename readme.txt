@@ -11,6 +11,7 @@ l'elo initial (2016) a été estimé par Claude. Puis cet elo evolue en fonction
 
 Workflow 
 
+- (PS : je crois qu'il y a pas besoin, à vérifier) Récupérer les equipes qui jouent dans les 5 grands championnats + la 2eme division.
 - Récupération data bruts matchs (matchs, matchs_stats) grace a api-football (api payante). Lancer le script data_extraction/get_matchs_stats2.py
 - dbt run -s stg_matchs stg_matchs_stats : récuperer les infos sous forme de table propres et stocké en local db
 - dbt run -s +int_matchs
