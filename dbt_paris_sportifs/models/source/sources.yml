@@ -11,7 +11,7 @@ sources :
          external_location : "read_json_auto('s3://api-football-710945770560-eu-west-3-an/bronze/saisons/*/matchs.jsonl')"
       
       - name : playing_team_bruts
-        description : "Equipes qui ont jouées dans la PL ou le Championship depuis 2016"
+        description : "Equipes qui ont jouées dans les 5 grands championnats + les 5 grandes divisions depuis 2016"
         meta : 
           external_location : "read_parquet('s3://api-football-710945770560-eu-west-3-an/bronze/playing_team.parquet')"
 
@@ -29,4 +29,9 @@ sources :
         description : Les odds des bookmakers pour chaque match. données csv telechargé via https://football-data.co.uk/englandm.php
         meta : 
           external_location: "read_csv('s3://api-football-710945770560-eu-west-3-an/bronze/odds/*/*.csv', union_by_name=true, all_varchar=true)"
+
+      - name : upcomming_matchs_bruts 
+        description : Les matchs à venir sur la semaine (intervalle de 7 jours précisement)
+        meta : 
+          external_location : "read_json_auto('s3://api-football-710945770560-eu-west-3-an/bronze/saisons/*/upcomming_matchs/latest.jsonl',ignore_errors=true)"
 
