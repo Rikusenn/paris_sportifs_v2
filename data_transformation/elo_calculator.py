@@ -71,7 +71,7 @@ def process_matchs() :
 
 
     #all_matchs.isna().sum()
-    # is_home_winner et is_away_winner sont nuls alors c'est un match nulle.
+    # is_home_winner et is_away_winner sont nuls alors c'est un match nul.
 
 
     all_matchs = all_matchs[all_matchs["id_championnat"].isin(ID_CHAMPIONAT)]  # Les 5 grands championnats et leur deuxieme league. (total 10 leagues)
@@ -128,20 +128,25 @@ def process_matchs() :
         engine = 'pyarrow',
         index=False
     )
-
     print(f"Elo uploaded in S3  s3://{bucket_name}/{PATH_AWS_ELO}")
+
+
+    current_elo_df = pd.DataFrame(list(current_elo.items()),columns=["team_id","current_elo"])
+
+    current_elo_df.to_parquet(
+        f"s3://{bucket_name}/silver/current_elo.parquet",
+        engine ='pyarrow',
+        index = False
+    )
+
+    print(f"current_elo uploaded in S3  s3://{bucket_name}/silver/current_elo.parquet")
+
 
 
 
 if __name__ == '__main__' : 
 
-    current_dir = Path(__file__).resolve().parent
-    env_path = current_dir.parent/ '.env'
-    load_dotenv(dotenv_path = env_path)
-
-    AWS_KEY = os.getenv('AWS_KEY')
-    AWS_KEY_SECRET = os.getenv('AWS_KEY_SECRET')
-    
+    load_dotenv()
     process_matchs()
     
 
