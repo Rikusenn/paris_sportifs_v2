@@ -60,7 +60,8 @@ Puis le mettre a jour et compléter les elos du df pour chaque match en se basan
 """
 
 def process_matchs() :
-    initial_elo = pd.read_json("elo_ranking_2016.json",orient='index')
+    elo_path = Path(__file__).resolve().parent / "elo_ranking_2016.json"
+    initial_elo = pd.read_json(elo_path,orient='index')
     initial_elo = initial_elo.rename(columns  ={0 : 'elo'})
     current_elo = initial_elo["elo"].to_dict()
 
@@ -144,12 +145,14 @@ def process_matchs() :
 
 
 
-if __name__ == '__main__' : 
-
+def main() : 
     load_dotenv()
     process_matchs()
     
 
+
+if __name__ == '__main__' : 
+    main()
 
 
 

@@ -3,7 +3,8 @@ import numpy as np
 from dotenv import load_dotenv
 import os
 import joblib
-from feature_engineering import get_train_df
+from data_science.feature_engineering import get_train_df
+from pathlib import Path
 
 
 load_dotenv()
@@ -12,6 +13,7 @@ BUCKET_NAME = "s3://api-football-710945770560-eu-west-3-an"
 FILE_UPCOMMING_MATCHS = f"{BUCKET_NAME}/silver/staging/stg_upcomming_matchs.parquet"
 FILE_CURRENT_ELO = f"{BUCKET_NAME}/silver/current_elo.parquet"
 FILE_MATCH_STATS = f"{BUCKET_NAME}/silver/intermediate/int_matchs.parquet"
+FILE_PREDICTION_UPCOMMING_MATCHS = f"{BUCKET_NAME}/gold/prediction_upcomming_matchs.parquet"
 
 
 
@@ -69,14 +71,15 @@ def main() :
     all_matchs = get_train_df(True,upcomming_matchs) # la fonction recupère les anciens matchs et concatene avec les nouveaux pour calculer les rollings
 
 
-    upcomming_matchs_rolling  = all_matchs[all_matchs["is_future"] ==True]
+    upcomming_matchs_rolling  = all_matchs[all_matchs["is_future"] ==True].copy()
 
 
 
 
     # Prédiction des matchs
 
-    bundle = joblib.load("logreg_over25.joblib")
+    model_path = Path(__file__).resolve().parent / "logreg_over25.joblib"
+    bundle = joblib.load(model_path)
 
     pipeline = bundle["pipeline"]
     features = bundle["features"]
@@ -99,12 +102,19 @@ def main() :
     upcomming_matchs_rolling["cote_min25"] = upcomming_matchs_rolling["cote_model25"]*1.05
     upcomming_matchs_rolling["cote_max25"] = upcomming_matchs_rolling["cote_model25"]*1.15
 
+    upcomming_matchs_rolling.to_parquet(
+        FILE_PREDICTION_UPCOMMING_MATCHS,
+        engine ='pyarrow',
+        index = False
+    )
+
+
 
     return upcomming_matchs_rolling
 
 
 if __name__ =="__main__" :
-    print(main())
+    main()
 
 
 

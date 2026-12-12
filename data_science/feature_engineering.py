@@ -182,7 +182,7 @@ def get_train_df(is_future = False,upcomming_matchs = pd.DataFrame()) :
 
 
     # et on fait une jointure sur les deux tables pour réunir toutes les infos"
-    final_df  = matchs_full_stats[["fixture_id","date_fixture","id_home_team","home_team","id_away_team","season","is_over_2.5","last_60_matchs_average_goal","diff_elo","home_elo",'away_elo',"is_late_season","is_future"]]
+    final_df  = matchs_full_stats[["fixture_id","date_fixture","id_home_team","home_team","away_team","id_away_team","season","is_over_2.5","last_60_matchs_average_goal","diff_elo","home_elo",'away_elo',"is_late_season","is_future"]]
 
     # jointure team home puis rename des variables car sinon doublons avec les variables away
 

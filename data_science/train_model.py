@@ -5,10 +5,11 @@ from dotenv import load_dotenv
 import os
 import joblib
 import json
+from pathlib import Path
 from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
 from sklearn.pipeline import Pipeline
-from feature_engineering import get_train_df
+from data_science.feature_engineering import get_train_df
 
 
 
@@ -41,7 +42,8 @@ def model_training(training_df) :
         ]
     )
     pipeline.fit(X_train,y_train)
-    joblib.dump({"pipeline" : pipeline,"features" : FEATURES},"logreg_over25.joblib")
+    model_path = Path(__file__).resolve().parent / "logreg_over25.joblib"
+    joblib.dump({"pipeline" : pipeline,"features" : FEATURES},model_path)
 
 
 
