@@ -39,7 +39,6 @@ def get_matchs_stats_asset( context : dg.AssetExecutionContext) :
 
 
 
-
 @dg.asset(deps = ["stg_matchs"],key = dg.AssetKey(["donnees_s3","elo_per_match_bruts"]))
 def elo_calculator_asset(context : dg.AssetExecutionContext) :
     """  Calculate top 5 + seconde division teams elo.  """

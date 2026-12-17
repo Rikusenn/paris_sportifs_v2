@@ -1,5 +1,8 @@
 import os
+import time
+from concurrent.futures import ThreadPoolExecutor
 import pandas as pd
+import requests
 import streamlit as st
 from dotenv import load_dotenv
 from sqlalchemy import create_engine, text
@@ -33,6 +36,9 @@ LEAGUES = {
 }
 
 RESULT_OPTIONS = ["⏳ En attente", "✅ Oui", "❌ Non"]
+INITIAL_BANKROLL = 50.0
+KELLY_FRACTION = 0.10
+MAX_STAKE_PCT = 0.03
 
 st.markdown(
     """
@@ -97,6 +103,47 @@ def load_predictions() -> pd.DataFrame:
     else:
         df["championnat"] = "—"
     return df.sort_values("date_fixture").reset_index(drop=True)
+
+
+def _fetch_one_pinnacle_odd(fixture_id: int, api_key: str):
+    for attempt in range(3):
+        try:
+            r = requests.get(
+                "https://v3.football.api-sports.io/odds",
+                headers={"x-apisports-key": api_key},
+                params={"fixture": int(fixture_id), "bet": 5, "bookmaker": 4},  # 4 = Pinnacle, 5 = Goals O/U
+                timeout=10,
+            )
+            if not r.ok:
+                time.sleep(0.6 * (attempt + 1))
+                continue
+            payload = r.json()
+            if payload.get("errors"):
+                # API-Football renvoie HTTP 200 avec errors={"rateLimit": ...} si trop rapide
+                time.sleep(1.0 * (attempt + 1))
+                continue
+            resp = payload.get("response", [])
+            if not resp:
+                return fixture_id, None
+            for bk in resp[0].get("bookmakers", []):
+                for b in bk.get("bets", []):
+                    for v in b.get("values", []):
+                        if v.get("value") == "Over 2.5":
+                            return fixture_id, float(v["odd"])
+            return fixture_id, None
+        except Exception:
+            time.sleep(0.5)
+    return fixture_id, None
+
+
+@st.cache_data(ttl=900)
+def fetch_pinnacle_odds(fixture_ids: tuple[int, ...]) -> dict[int, float | None]:
+    api_key = os.getenv("API_FOOT_KEY")
+    if not api_key or not fixture_ids:
+        return {}
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        results = list(pool.map(lambda fid: _fetch_one_pinnacle_odd(fid, api_key), fixture_ids))
+    return dict(results)
 
 
 def load_bets(engine) -> pd.DataFrame:
@@ -182,7 +229,7 @@ def label_to_is_win(label: str):
     return None
 
 
-# --- Connexion DB ---
+# --- Connexion DB & calcul Bankroll ---
 try:
     engine = get_engine()
     bets_df = load_bets(engine)
@@ -192,8 +239,18 @@ except Exception as e:
     bets_df = pd.DataFrame()
     st.error(f"Connexion Supabase impossible : {e}")
 
+settled_pnl = float(bets_df["gain_perte"].dropna().sum()) if len(bets_df) > 0 and "gain_perte" in bets_df.columns else 0.0
+current_bankroll = round(INITIAL_BANKROLL + settled_pnl, 2)
+
 # --- Sidebar ---
 with st.sidebar:
+    st.header("💰 Ma Bankroll")
+    st.metric(
+        "Bankroll actuelle",
+        f"{current_bankroll:.2f} €",
+        delta=f"{settled_pnl:+.2f} €" if settled_pnl != 0 else "Départ 50.00 €",
+    )
+    st.divider()
     st.header("⚙️ Filtres")
     if st.button("🔄 Rafraîchir depuis S3", use_container_width=True):
         st.cache_data.clear()
@@ -250,16 +307,31 @@ with tab_upcoming:
             else {}
         )
 
+        pinnacle_odds = fetch_pinnacle_odds(tuple(int(x) for x in df["fixture_id"].tolist()))
+        df["cote_pinnacle"] = df["fixture_id"].map(lambda fid: pinnacle_odds.get(int(fid)))
+
+        def get_signal(r) -> str:
+            c = r["cote_pinnacle"]
+            if pd.isna(c):
+                return "—"
+            if float(r["cote_min25"]) <= c <= float(r["cote_max25"]):
+                return "🔥 VALUE BET"
+            if c > float(r["cote_max25"]):
+                return "⚠️ Edge >15%"
+            return "❌ Trop basse"
+
         df_table = pd.DataFrame(
             {
                 "Statut": [bets_map.get(int(fid), "⏳ À voir") for fid in df["fixture_id"]],
+                "Signal": [get_signal(r) for _, r in df.iterrows()],
                 "Date": df["date_fixture"].dt.strftime("%d/%m · %H:%M"),
                 "Championnat": df["championnat"],
                 "Domicile": df["home_team"],
                 "Extérieur": df["away_team"],
                 "Proba Over 2.5": df["proba_over25"] * 100,
                 "Cote Modèle": df["cote_model25"],
-                "Fourchette à jouer (5-15%)": df.apply(lambda r: f"{r['cote_min25']:.2f} – {r['cote_max25']:.2f}", axis=1),
+                "Fourchette (5-15%)": df.apply(lambda r: f"{r['cote_min25']:.2f} – {r['cote_max25']:.2f}", axis=1),
+                "Cote Pinnacle": df["cote_pinnacle"],
                 "Elo Dom": df["home_elo"],
                 "Elo Ext": df["away_elo"],
             }
@@ -275,6 +347,7 @@ with tab_upcoming:
                     "Proba Over 2.5", format="%.1f %%", min_value=0, max_value=100
                 ),
                 "Cote Modèle": st.column_config.NumberColumn("Cote Modèle", format="%.2f"),
+                "Cote Pinnacle": st.column_config.NumberColumn("Cote Pinnacle", format="%.2f"),
                 "Elo Dom": st.column_config.NumberColumn("Elo Dom", format="%.0f"),
                 "Elo Ext": st.column_config.NumberColumn("Elo Ext", format="%.0f"),
             },
@@ -294,32 +367,55 @@ with tab_upcoming:
             fid_sel = int(match_sel["fixture_id"])
 
             existing = bets_df[bets_df["fixture_id"] == fid_sel] if len(bets_df) > 0 else pd.DataFrame()
-            default_cote = float(existing["cote_jouee"].iloc[0]) if len(existing) > 0 else round(float(match_sel["cote_min25"]), 2)
-            default_mise = float(existing["mise"].iloc[0]) if len(existing) > 0 else 5.0
-            bookmakers = ["Polymarket", "Pinnacle", "Winamax", "Betclic", "Unibet", "Autre"]
+            pin_val = match_sel["cote_pinnacle"]
+            if len(existing) > 0:
+                default_cote = float(existing["cote_jouee"].iloc[0])
+            elif pd.notna(pin_val):
+                default_cote = round(float(pin_val), 2)
+            else:
+                default_cote = round(float(match_sel["cote_min25"]), 2)
+            bookmakers = ["Winamax", "Unibet", "Betclic", "Parions Sport", "Pinnacle (Paper)", "Polymarket (Paper)", "Autre"]
             default_bk_idx = (
                 bookmakers.index(existing["bookmaker"].iloc[0])
                 if len(existing) > 0 and existing["bookmaker"].iloc[0] in bookmakers
                 else 0
             )
 
-            with st.form("form_pari"):
-                f1, f2, f3 = st.columns(3)
-                cote_jouee = f1.number_input("Cote réelle jouée", min_value=1.01, value=default_cote, step=0.01, format="%.2f")
-                mise = f2.number_input("Mise (€ / $)", min_value=0.5, value=default_mise, step=0.5, format="%.2f")
-                bookmaker = f3.selectbox("Plateforme", bookmakers, index=default_bk_idx)
+            # Calcul en direct de l'edge et de la mise conseillée (1/10 Kelly, cap 3%)
+            f1, f2, f3 = st.columns(3)
+            cote_jouee = f1.number_input("Cote réelle vue sur le marché", min_value=1.01, value=default_cote, step=0.01, format="%.2f", key=f"cote_{fid_sel}")
+            edge_reel = float(match_sel["proba_over25"]) * cote_jouee - 1.0
+            in_range = float(match_sel["cote_min25"]) <= cote_jouee <= float(match_sel["cote_max25"])
+            mise_conseillee = (
+                round(current_bankroll * min(max(KELLY_FRACTION * edge_reel / (cote_jouee - 1.0), 0.0), MAX_STAKE_PCT), 2)
+                if in_range and current_bankroll > 0
+                else 0.0
+            )
+            default_mise = float(existing["mise"].iloc[0]) if len(existing) > 0 else max(mise_conseillee, 0.50)
 
-                edge_reel = float(match_sel["proba_over25"]) * cote_jouee - 1.0
-                st.caption(
-                    f"Edge estimé à @{cote_jouee:.2f} : **{edge_reel * 100:+.1f}%** "
-                    f"(fourchette recommandée : {match_sel['cote_min25']:.2f} – {match_sel['cote_max25']:.2f})"
+            mise = f2.number_input("Mise (€)", min_value=0.10, value=default_mise, step=0.25, format="%.2f", key=f"mise_{fid_sel}")
+            bookmaker = f3.selectbox("Plateforme", bookmakers, index=default_bk_idx, key=f"bk_{fid_sel}")
+
+            if in_range:
+                st.success(
+                    f"✅ **Dans la fourchette [{match_sel['cote_min25']:.2f} – {match_sel['cote_max25']:.2f}]** "
+                    f"| Edge : **+{edge_reel * 100:.1f}%** | Mise conseillée (1/10 Kelly sur {current_bankroll:.2f}€) : **{mise_conseillee:.2f} €**"
+                )
+            elif cote_jouee > float(match_sel["cote_max25"]):
+                st.warning(
+                    f"⚠️ **Au-dessus de la cote max ({match_sel['cote_max25']:.2f})** "
+                    f"| Edge : +{edge_reel * 100:.1f}% — vérifie les blessures/compos avant de jouer."
+                )
+            else:
+                st.error(
+                    f"❌ **Sous la cote min ({match_sel['cote_min25']:.2f})** "
+                    f"| Edge : {edge_reel * 100:+.1f}% — ne pas jouer."
                 )
 
-                submitted = st.form_submit_button("💾 Enregistrer dans Supabase", type="primary")
-                if submitted:
-                    upsert_bet(engine, match_sel, cote_jouee, mise, bookmaker)
-                    st.success(f"Pari enregistré : {match_sel['home_team']} vs {match_sel['away_team']} @{cote_jouee:.2f} ({mise:.2f}€)")
-                    st.rerun()
+            if st.button("💾 Enregistrer dans Supabase", type="primary"):
+                upsert_bet(engine, match_sel, cote_jouee, mise, bookmaker)
+                st.success(f"Pari enregistré : {match_sel['home_team']} vs {match_sel['away_team']} @{cote_jouee:.2f} ({mise:.2f}€)")
+                st.rerun()
 
 # =====================================================================
 # ONGLET 2 : HISTORIQUE DES PARIS & SAISIE DES RÉSULTATS (is_win / gain_perte)

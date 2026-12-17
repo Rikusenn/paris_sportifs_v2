@@ -1,0 +1,41 @@
+Running with dbt=1.12.5
+Registered adapter: duckdb=1.11.0
+[[33mWARNING[0m]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.dbt_paris_sportifs.example
+Found 14 models, 1 analysis, 1 seed, 6 sources, 500 macros
+
+Concurrency: 1 threads (target='dev')
+
+1 of 8 START sql table model main.source_matchs ................................ [RUN]
+1 of 8 OK created sql table model main.source_matchs ........................... [[32mOK[0m in 1.32s]
+2 of 8 START sql table model main.source_matchs_stats .......................... [RUN]
+2 of 8 OK created sql table model main.source_matchs_stats ..................... [[32mOK[0m in 1.29s]
+3 of 8 START sql table model main.source_upcomming_matchs ...................... [RUN]
+3 of 8 OK created sql table model main.source_upcomming_matchs ................. [[32mOK[0m in 0.22s]
+4 of 8 START sql external model main.stg_matchs ................................ [RUN]
+4 of 8 OK created sql external model main.stg_matchs ........................... [[32mOK[0m in 0.38s]
+5 of 8 START sql view model main.stg_matchs_stats .............................. [RUN]
+5 of 8 OK created sql view model main.stg_matchs_stats ......................... [[32mOK[0m in 0.02s]
+6 of 8 START sql external model main.stg_upcomming_matchs ...................... [RUN]
+6 of 8 ERROR creating sql external model main.stg_upcomming_matchs ............. [[31mERROR[0m in 0.04s]
+7 of 8 START sql external model main.int_odds .................................. [RUN]
+7 of 8 OK created sql external model main.int_odds ............................. [[32mOK[0m in 0.56s]
+8 of 8 START sql external model main.int_matchs ................................ [RUN]
+8 of 8 OK created sql external model main.int_matchs ........................... [[32mOK[0m in 0.54s]
+
+Finished running 4 external models, 3 table models, 1 view model in 0 hours 0 minutes and 4.46 seconds (4.46s).
+
+[31mCompleted with 1 error, 0 partial successes, and 0 warnings:[0m
+
+[[31mERROR[0m]: in model stg_upcomming_matchs (models/staging/stg_upcomming_matchs.sql)
+  Runtime Error in model stg_upcomming_matchs (models/staging/stg_upcomming_matchs.sql)
+  Binder Error: Referenced column "response" not found in FROM clause!
+  Candidate bindings: "json"
+  
+  LINE 20:  SELECT unnest(response) as data
+                          ^
+
+  compiled code at /Users/uthayan/Desktop/paris_sportifs2/dbt_paris_sportifs/target/dbt_paris_sportifs_assets_2-c7eb321-bb783c0/compiled/dbt_paris_sportifs/models/staging/stg_upcomming_matchs.sql
+
+Done. PASS=7 WARN=0 ERROR=1 SKIP=0 NO-OP=0 REUSED=0 TOTAL=8

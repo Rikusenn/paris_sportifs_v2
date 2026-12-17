@@ -13,7 +13,7 @@ daily_job =   dg.define_asset_job(
 # un job pour le train
 train_model_job = dg.define_asset_job(
     name = "train_model_job",
-    selection = ["train_model_asset"]
+    selection = ["train_model_asset"],
 )
 
 

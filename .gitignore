@@ -1,6 +1,7 @@
 
 # fichier d'environnement avec toutes les info sensibles.
 .env
+.venv/
 venv/
 
 
@@ -12,8 +13,24 @@ dbt_core_experimental_parser-2.0.5-py3-none-macosx_11_0_arm64.whl
 # cache python
 *.pyc
 __pycache__/
-
-
 .DS_STORE
 
 
+
+data_science/test_model/*
+
+*.ipynb
+
+
+
+*.parquet
+*.jsonl
+*.joblib
+*.pkl
+*.csv
+
+dbt_paris_sportifs/target/
+dbt_paris_sportifs/dbt_packages/
+dbt_paris_sportifs/logs/
+*.duckdb
+*.duckdb.wal
