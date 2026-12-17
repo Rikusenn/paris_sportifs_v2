@@ -110,7 +110,7 @@ paris_sportifs2/
 
 ---
 
-## 🚀 Lancer le projet soi-même
+## Lancer le projet 
 
 ### Prérequis
 - **Python 3.11+** (recommandé : `3.11`)
@@ -191,12 +191,13 @@ streamlit run interface.py
 ```
 
 Ouvrez `http://localhost:8501` :
-- **Onglet `Matchs à venir & Saisie`** : affiche les matchs filtrés par le modèle, les cotes **Pinnacle** en direct, le signal (`🔥 VALUE BET`, `⚠️ Edge > 15 %`, `❌ Trop basse`) et pré-remplit la mise Kelly conseillée pour enregistrer un pari.
-- **Onglet `Mes paris`** : tableau éditable pour renseigner les résultats (`✅ Oui` / `❌ Non`), calculer automatiquement le gain/perte, suivre le ROI/winrate et supprimer un pari en un clic.
+- **Onglet `Matchs à venir & Saisie`** : affiche les matchs filtrés par le modèle, les cotes **Pinnacle** en direct, le signal (`VALUE BET`, 
+`Edge > 15 %`, `Trop basse`) et pré-remplit la mise Kelly conseillée pour enregistrer un pari.
+- **Onglet `Mes paris`** : tableau éditable pour renseigner les résultats (`Oui` / `Non`), calculer automatiquement le gain/perte, suivre le ROI/winrate et supprimer un pari en un clic.
 
 ---
 
-## ⚠️ Avertissement & limites
+## Avertissement & limites
 
 - Ce projet est réalisé à des fins **d'apprentissage**  il ne constitue pas un conseil financier ou de pari.
 - Les marchés de paris sportifs (en particulier Pinnacle) sont très efficients car les statistiques historiques seules ne capturent pas les compositions d'équipe de dernière minute, les blessures ou les enjeux spécifiques.
